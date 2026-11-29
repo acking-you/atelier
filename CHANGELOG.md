@@ -5,6 +5,13 @@ here; each work's page says which version was delivered when.
 
 ## Unreleased
 
+- **Toolchain chosen per work.** `AGENTS.md` › Choosing a toolchain compares
+  Python, Motion Canvas (and Remotion), Three.js and Blender; the README shows
+  one scene made all four ways (`assets/readme/four-toolchains.gif`). The
+  "every pixel in skia" rule is now "the picture is made by code in the work's
+  toolchain"; the repository-must-stay-private rule is removed.
+- **System ffmpeg first.** `mv/encode.py` uses `ffmpeg` from `PATH` and falls
+  back to `imageio-ffmpeg`; `gx/gen.py` reuses it.
 - **Renders archived in Google Drive** under `atelier/<work>/` through the rclone
   remote `gdrive:` (`AGENTS.md` › Assets and storage): 《好想爱这个世界啊》 in
   `atelier/haoxiang/`, the earlier 《我离孤单几公里》 films in `atelier/woligudan/`.

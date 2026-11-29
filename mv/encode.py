@@ -1,8 +1,8 @@
 """Encoding helpers shared by the films: x264 settings, chunk planning, container checks.
 
-Every film renders frames as raw RGBA, pipes them into ffmpeg (the static binary that ships
-with `imageio-ffmpeg`, so no system ffmpeg or ffprobe is needed), joins GOP-aligned chunks with
-a stream copy and checks the result before calling it done.
+Every film renders frames as raw RGBA, pipes them into ffmpeg (the system one on `PATH`, else the
+static binary that ships with `imageio-ffmpeg`; ffprobe is never needed), joins GOP-aligned
+chunks with a stream copy and checks the result before calling it done.
 
 Final:  1920x1080, 30 fps, libx264 yuv420p crf 16 preset slow, aq-mode 3, closed GOP 60, bt709.
 Draft:  960x540, 15 fps, preset veryfast, crf 23.
@@ -10,12 +10,13 @@ Draft:  960x540, 15 fps, preset veryfast, crf 23.
 from __future__ import annotations
 
 import math
+import shutil
 import subprocess
 from pathlib import Path
 
 import imageio_ffmpeg
 
-FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+FFMPEG = shutil.which("ffmpeg") or imageio_ffmpeg.get_ffmpeg_exe()
 MAX_DEFAULT_WORKERS = 8          # each final worker also runs an x264 slow encoder (about 0.6 to 0.9 GB)
 
 

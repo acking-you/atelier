@@ -122,8 +122,7 @@ def run(kind: str, only, jobs: int, force: bool) -> None:
 
 def sheet(kind: str, cols: int = 6) -> None:
     from PIL import Image, ImageDraw
-    import imageio_ffmpeg
-    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    from mv.encode import FFMPEG as ff
     tw, th = 480, 270
     tiles = []
     if kind == "refs":

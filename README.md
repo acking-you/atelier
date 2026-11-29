@@ -12,16 +12,11 @@
   <a href="CHANGELOG.md"><img alt="status: work in progress" src="https://img.shields.io/badge/status-WIP-626C7E"></a>
   <a href="https://www.python.org"><img alt="python 3.14" src="https://img.shields.io/badge/python-3.14-355ACF.svg"></a>
   <a href="https://github.com/kyamagu/skia-python"><img alt="drawn with skia" src="https://img.shields.io/badge/drawn%20with-skia-355ACF.svg"></a>
-  <img alt="visibility: private" src="https://img.shields.io/badge/repo-private-355ACF.svg">
 </p>
 
 <p align="center">
   <strong>English</strong> · <a href="README.zh-CN.md">中文</a>
 </p>
-
-> [!WARNING]
-> This repository holds third-party recordings and lyric files as reference
-> material. Keep it private.
 
 Every work here is source, not footage: the code that draws it, the notes that
 decide it, and the material it answers to. A film renders again from this
@@ -47,13 +42,36 @@ in Google Drive under `atelier/<work>/`.
 
 ## How a film is made
 
+### Choose the toolchain first
+
+With the same agent, one film comes out looking like an animated feature and
+another like a slide deck. The toolchain decides most of that. Below, one scene
+is made four ways, from left to right:
+
+<p align="center">
+  <img src="assets/readme/four-toolchains.gif" alt="One scene of clouds, hills and a paper plane made four ways: Python, Motion Canvas, Three.js, Blender" width="100%" />
+</p>
+
+| Toolchain | Look | Best for |
+| --- | --- | --- |
+| **Python** (skia + numpy) | any style, hand-drawn texture | art animation, maths demos, data visualisation |
+| **Motion Canvas** | clean frames, smooth animation | explainers and technical tutorials; **Remotion** (React) suits batches of templated videos |
+| **Three.js** | real-time 3D in the browser | interactive 3D scenes, immersive effects |
+| **Blender** | full modelling, cinematic light and camera moves | film-grade shots, product showcases; the longest renders |
+
+Each work names its toolchain on its page; the rules are in
+[AGENTS.md › Choosing a toolchain](AGENTS.md#choosing-a-toolchain).
+《好想爱这个世界啊》 is drawn in Python, as chalk.
+
+### The steps
+
 - **Materials first.** The recording and its time-stamped lyrics are fetched
   into `reference/<work>/`, then measured once into a timeline: sections, line
   stamps, beats and attacks (`hx/data/timeline.json`).
 - **Story tied to the lyrics.** Each line gets an image, addressed by line
   index and time ([storyboard](hx/STORYBOARD.md)).
-- **Drawn by code.** skia and numpy draw every pixel; figures act on a pose
-  rig; a frame is a pure function of the recording's time.
+- **Drawn by code** in the chosen toolchain (for `hx/`, skia and numpy);
+  figures act on a rig; a frame is a pure function of the recording's time.
 - **Rendered in chunks.** Worker processes pipe raw frames into ffmpeg; the
   recording is muxed untouched from time zero.
 
@@ -87,4 +105,4 @@ how to work with agents) are in [AGENTS.md](AGENTS.md).
 ## License
 
 All rights reserved. The recordings and lyrics under `reference/` belong to
-their rights holders and are kept here for private reference only.
+their rights holders and are kept here as reference material.

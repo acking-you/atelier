@@ -6,7 +6,7 @@ here). Before changing a work, also read its own design docs (listed in
 
 ## What atelier is
 
-atelier is one private workshop for everything made with agents: music films,
+atelier is one workshop for everything made with agents: music films,
 articles, posters and whatever comes next. Each work keeps its source, its
 design notes and its reference material here, so that it can be rendered again
 and continued later. Finished renders (videos, large exports) are produced from
@@ -15,7 +15,7 @@ the source and stay out of git.
 ## Repository map
 
 ```
-mv/                       shared code: colour (OKLab), drawing primitives, x264 encoding helpers
+mv/                       shared Python code: colour (OKLab), drawing primitives, x264 encoding helpers
 hx/                       《好想爱这个世界啊》 film, version 4: code-drawn chalk, one continuous drawing
   chalk/                  the drawing kit (figures, gloom, weather, sets, colour world); doc/ per part
   scenes/                 eleven scene modules s01 ... s11, one time span each
@@ -26,7 +26,7 @@ gx/                       《好想爱这个世界啊》 anime cut: generated sh
   frames/ refs/ logs/     key frames, character and place references, generation logs (clips not kept)
 reference/<work>/         source material of a work: the recording, its LRC, metadata
 docs/                     index and one page per work (docs/works/)
-assets/readme/            images used by the READMEs
+assets/readme/            images used by the READMEs (four-toolchains.gif: one scene, four toolchains)
 ```
 
 | Work | Package | Status | Page |
@@ -34,8 +34,32 @@ assets/readme/            images used by the READMEs
 | 《好想爱这个世界啊》 (华晨宇) | `hx/`, `gx/` | v4 delivered 2026-11-17 | [docs/works/haoxiang.md](docs/works/haoxiang.md) |
 
 A new work gets one top-level folder named by a short id (`hx` style), its
-source material under `reference/<slug>/`, and a page in `docs/works/`. Shared
-code moves into `mv/` only once a second work needs it.
+source material under `reference/<slug>/`, and a page in `docs/works/` that
+names its toolchain. Shared code moves into `mv/` (or a sibling for another
+toolchain) only once a second work needs it.
+
+## Choosing a toolchain
+
+Given the same agent, one film looks like an animated feature and another like
+a slide deck mostly because of the toolchain. Choose it per work, from the look
+the work needs, before writing code; [four-toolchains.gif](assets/readme/four-toolchains.gif)
+shows one scene made all four ways.
+
+| Toolchain | Strong at | Use for | Cost |
+| --- | --- | --- | --- |
+| **Python** (skia + numpy, `mv/`) | any style, hand-drawn texture, control of every pixel | art animation, maths demos, data visualisation | everything is drawn in code; slowest to write |
+| **Motion Canvas** (TypeScript) | clean frames, smooth eased animation | explainers, technical tutorials | a flat, tidy look; **Remotion** (React) instead for batches of templated videos |
+| **Three.js** | real-time 3D in the browser, shaders, particles | interactive 3D scenes, immersive visuals | capture must step a fixed clock |
+| **Blender** (`bpy` scripts) | modelling, physically based light, camera moves | cinematic shots, product showcases | the longest renders |
+
+- The project lives inside the work's folder: Python as a package run with
+  `python -m`, Node toolchains with their own `package.json` and lockfile,
+  Blender as `bpy` scripts that build the scene and render headless
+  (`blender -b -P <script>.py`).
+- Every toolchain renders frames by number from the recording's time and hands
+  them to ffmpeg, which muxes the recording untouched from zero.
+- Mixing is allowed when it earns its place (a Blender background under
+  Python-drawn figures), with one owner of each layer.
 
 ## Creative rules
 
@@ -51,10 +75,10 @@ Contracts: changing one needs the owner's explicit decision, never a side effect
   recording bar by bar: sections, line stamps and beats are measured from that
   file (`hx/data/timeline.json`), never guessed. Picture, lyric timing and
   emotional arc all follow the same recording.
-- **Every pixel is drawn by code** (skia + numpy): simplified, stylised figures
-  acting on a real pose rig, with continuity first. Generated video and
-  generated pictures composited by code were both tried (`gx/`, `hx/art/`) and
-  rejected by the owner; they stay as reference, not as a direction.
+- **The picture is made by code** in the work's toolchain: stylised figures
+  acting on a real rig, with continuity first. Generated video and generated
+  pictures composited by code were both tried (`gx/`, `hx/art/`) and rejected
+  by the owner; they stay as reference, not as a direction.
 - **Restraint and craft over effects.** No noise-made fake sounds or textures,
   no programmer-art (uniform sizes, even spacing, ruled lines, outlines
   everywhere); one clear darkest shape for the protagonist.
@@ -63,19 +87,17 @@ Contracts: changing one needs the owner's explicit decision, never a side effect
   villain, no magic cure; relief is gradual and partly relational, endings warm
   and open.
 - **Determinism.** A frame is a pure function of the recording's time: no
-  state carried between frames, no wall clock, no unseeded randomness, so any
-  slice renders the same in any order or chunk.
-- **Private.** The repository holds third-party recordings and lyric files
-  for reference. It stays private; never publish it or push it to a public
-  remote while they are in it.
+  state carried between frames, no wall clock (`requestAnimationFrame` time,
+  `Date.now()`), no unseeded randomness or simulation caches baked at random,
+  so any slice renders the same in any order or chunk.
 
 ## Engineering principles
 
 - Understand the whole flow and who owns the data first; fix the structure, not
   the symptom; delete code and files the change makes obsolete.
 - KISS / YAGNI: a shared helper needs two real users, a knob a real need.
-- Prefer a proven library when it clearly beats ours (skia, librosa, ffmpeg
-  through `imageio-ffmpeg`).
+- Prefer a proven library when it clearly beats ours (skia, librosa, Motion
+  Canvas, Remotion, three.js, Blender, ffmpeg).
 - Checks cover what a viewer or listener would notice (sync, pops, flicker,
   legibility, loudness), not wording or glue.
 
@@ -91,6 +113,15 @@ Contracts: changing one needs the owner's explicit decision, never a side effect
   larger, split them by responsibility when you work in them.
 - Scratch goes to the package's `_tmp/`, review stills to its `_review/`
   (both ignored by git); delete scratch when done.
+
+## Other toolchains
+
+- TypeScript for Motion Canvas, Remotion and Three.js: strict mode, versions
+  pinned by the lockfile, `node_modules/` and build output out of git.
+- Blender: the scene is rebuilt from `bpy` scripts; a `.blend` file is
+  committed only when it is hand-made source and under 50 MB.
+- ffmpeg is installed system-wide (`brew install ffmpeg`); Python code may
+  still reach it through `imageio-ffmpeg`.
 
 ## Verification
 
@@ -151,4 +182,4 @@ change, verify, then hand off what changed (`path:line`), what was checked and
 what was not. Reply in the owner's language (Chinese), outcome first, with
 decisions taken rather than options offered. Code, comments, docs in this file
 and commits (Conventional Commits) are English. Stop and ask before anything
-that could lose work or publish the repository.
+that could lose work.

@@ -12,15 +12,11 @@
   <a href="CHANGELOG.md"><img alt="status: work in progress" src="https://img.shields.io/badge/status-WIP-626C7E"></a>
   <a href="https://www.python.org"><img alt="python 3.14" src="https://img.shields.io/badge/python-3.14-355ACF.svg"></a>
   <a href="https://github.com/kyamagu/skia-python"><img alt="drawn with skia" src="https://img.shields.io/badge/drawn%20with-skia-355ACF.svg"></a>
-  <img alt="visibility: private" src="https://img.shields.io/badge/repo-private-355ACF.svg">
 </p>
 
 <p align="center">
   <a href="README.md">English</a> · <strong>中文</strong>
 </p>
-
-> [!WARNING]
-> 本仓库存有第三方的录音和歌词文件作为参考资料，请保持私有。
 
 这里存的每件作品都是源头而不是成片：画出它的代码、决定它的设计笔记，以及它所回应的素材。影片可以从本仓库逐帧重新渲染出来；视频本身不入库，而是归档在谷歌云盘的 `atelier/<作品>/` 下。
 
@@ -41,9 +37,28 @@
 
 ## 一部影片怎么做出来
 
+### 先选工具链
+
+同样是用智能体做视频，有人做出来像动画电影，有人做出来却像 PPT，差别主要在工具链。下面用同一个场景展示四种常见的制作方案，从左到右：
+
+<p align="center">
+  <img src="assets/readme/four-toolchains.gif" alt="同一个场景（云、山坡和纸飞机）的四种做法：Python、Motion Canvas、Three.js、Blender" width="100%" />
+</p>
+
+| 工具链 | 画面 | 适合 |
+| --- | --- | --- |
+| **Python**（skia + numpy） | 风格自由，可实现手绘质感 | 艺术动画、数学演示、数据可视化 |
+| **Motion Canvas** | 画面干净、动画流畅 | 知识科普、技术教程；同类的 **Remotion** 基于 React，更适合批量生成模板化视频 |
+| **Three.js** | 网页实时渲染 | 交互式 3D 场景、沉浸式视觉效果 |
+| **Blender** | 完整的 3D 建模与渲染 | 电影级光影、运镜和产品展示；渲染时间最长 |
+
+每件作品在自己的作品页写明所用工具链，规则见 [AGENTS.md › Choosing a toolchain](AGENTS.md#choosing-a-toolchain)。《好想爱这个世界啊》用 Python 画成粉笔画。
+
+### 步骤
+
 - **先备齐素材。** 录音和带时间轴的歌词下载到 `reference/<作品>/`，然后测量一次，得到时间线：段落、每句歌词的时间点、拍子和起音（`hx/data/timeline.json`）。
 - **故事贴着歌词。** 每一句歌词都有对应的画面，用行号和时间来指代（[分镜](hx/STORYBOARD.md)）。
-- **全部由代码绘制。** skia 和 numpy 画出每一个像素；人物在姿态骨架上表演；每一帧都只取决于录音的时间。
+- **全部由代码绘制。** 用选定的工具链绘制（`hx/` 用 skia 和 numpy）；人物在骨架上表演；每一帧都只取决于录音的时间。
 - **分块渲染。** 多个进程把原始帧送进 ffmpeg 编码；录音原样从 0 秒开始合入。
 
 ## 快速开始
@@ -72,4 +87,4 @@ python3.14 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 ## 版权
 
-保留所有权利。`reference/` 下的录音和歌词归其权利人所有，仅作私人参考保存于此。
+保留所有权利。`reference/` 下的录音和歌词归其权利人所有，作为参考资料保存于此。

@@ -1,7 +1,8 @@
 # atelier docs
 
 One page per work in `works/`; each work's design docs live beside its code.
-Rules for people and agents are in [AGENTS.md](../AGENTS.md).
+Rules for people and agents, including how to choose a toolchain (Python,
+Motion Canvas or Remotion, Three.js, Blender), are in [AGENTS.md](../AGENTS.md).
 
 ## Works
 
@@ -27,4 +28,4 @@ Rules for people and agents are in [AGENTS.md](../AGENTS.md).
 | --- | --- |
 | `mv/engine/palette.py` | sRGB colours, OKLab mixes, `sk()` for skia |
 | `mv/engine/prims.py` | hashing, noise, paints, cached sprites, text with asserted glyph coverage |
-| `mv/encode.py` | x264 settings, GOP-aligned chunk planning, container checks |
+| `mv/encode.py` | x264 settings, GOP-aligned chunk planning, container checks (system ffmpeg first) |

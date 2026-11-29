@@ -5,6 +5,9 @@ from the point of view of a child living with depression, from the gloom
 toward light in steps. This page is the work's record: what exists, what was
 tried, how to render it. The film's own rules are in [hx/DESIGN.md](../../hx/DESIGN.md).
 
+**Toolchain:** Python (skia + numpy, shared code in `mv/`), chosen for the
+hand-drawn chalk texture ([AGENTS.md › Choosing a toolchain](../../AGENTS.md#choosing-a-toolchain)).
+
 ## Material
 
 | File | What |
