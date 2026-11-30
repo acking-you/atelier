@@ -33,6 +33,17 @@
       <a href="docs/works/haoxiang.md">作品页</a></sub>
     </td>
   </tr>
+  <tr>
+    <td width="34%"><img src="assets/readme/buchongfeng-arc.jpg" alt=""></td>
+    <td>
+      <b>《不重逢》</b> · 华晨宇 · 音乐影片，5 分 37 秒<br>
+      用漫画风格的小人和手绘布景，讲一条路上的一生：乡下的童年、县城的中学、离家的火车、大学和大城市。
+      每长大一段，他都把八岁的自己落得更远一点；直到一个夜晚，在天桥上，那个小男孩把草帽还给他，
+      沿着他们走过的路一路跑回了家。<br>
+      <sub><code>bc/</code>（Motion Canvas，TypeScript 在 Canvas 2D 上绘制）·
+      <a href="docs/works/buchongfeng.md">作品页</a></sub>
+    </td>
+  </tr>
 </table>
 
 ## 一部影片怎么做出来
@@ -52,7 +63,7 @@
 | **Three.js** | 网页实时渲染 | 交互式 3D 场景、沉浸式视觉效果 |
 | **Blender** | 完整的 3D 建模与渲染 | 电影级光影、运镜和产品展示；渲染时间最长 |
 
-每件作品在自己的作品页写明所用工具链，规则见 [AGENTS.md › Choosing a toolchain](AGENTS.md#choosing-a-toolchain)。《好想爱这个世界啊》用 Python 画成粉笔画。
+每件作品在自己的作品页写明所用工具链，规则见 [AGENTS.md › Choosing a toolchain](AGENTS.md#choosing-a-toolchain)。《好想爱这个世界啊》用 Python 画成粉笔画，《不重逢》用 Motion Canvas 画成手绘布景上的漫画小人。
 
 ### 步骤
 
@@ -75,8 +86,9 @@ python3.14 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 | | |
 | --- | --- |
-| **作品** | [《好想爱这个世界啊》](docs/works/haoxiang.md) · [《我离孤单几公里》](docs/works/woligudan.md) |
+| **作品** | [《好想爱这个世界啊》](docs/works/haoxiang.md) · [《不重逢》](docs/works/buchongfeng.md) · [《我离孤单几公里》](docs/works/woligudan.md) |
 | **hx 影片** | [设计](hx/DESIGN.md) · [分镜](hx/STORYBOARD.md) · [粉笔工具包](hx/chalk/README.md) · [场景编写指南](hx/scenes/README.md) |
+| **bc 影片** | [设计](bc/DESIGN.md) · [分镜](bc/STORYBOARD.md) · [运行与渲染](bc/README.md) |
 | **共享代码** | [`mv/engine`](mv/engine/__init__.py) 颜色与绘图基础 · [`mv/encode.py`](mv/encode.py) 编码 |
 
 全部页面见[文档索引](docs/README.md)。

@@ -13,3 +13,7 @@ _tmp/
 *.webm
 *.mkv
 *.wav
+
+# Node toolchains (bc/): dependencies and builds come from the lockfile
+node_modules/
+dist/

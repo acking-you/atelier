@@ -10,6 +10,7 @@ Motion Canvas or Remotion, Three.js, Blender), are in [AGENTS.md](../AGENTS.md).
 | --- | --- |
 | [《好想爱这个世界啊》](works/haoxiang.md) | material, versions tried, render commands, public video links |
 | [《我离孤单几公里》](works/woligudan.md) | the first films (source outside this repository), public video links |
+| [《不重逢》](works/buchongfeng.md) | material, toolchain, render commands |
 
 ## 《好想爱这个世界啊》 film (`hx/`)
 
@@ -21,6 +22,14 @@ Motion Canvas or Remotion, Three.js, Blender), are in [AGENTS.md](../AGENTS.md).
 | [Kit parts](../hx/chalk/doc/) | figure, acting (child, pair), people, gloom, weather, sets, things, land, day |
 | [Scene guide](../hx/scenes/README.md) | scene modules, the joining rule, checks |
 | [Version 3 notes](../hx/_attic/v3_pictures/README.md) · [Version 1-2 kit](../hx/_attic/kit_procedural/README.md) | archived earlier versions |
+
+## 《不重逢》 film (`bc/`)
+
+| Page | Covers |
+| --- | --- |
+| [README](../bc/README.md) | running the editor, stills, renders, checks |
+| [Design](../bc/DESIGN.md) | the idea, each stage's joy and pain, hard rules, the art bible, how it is built |
+| [Storyboard](../bc/STORYBOARD.md) | the film shot by shot with measured times, the hand-offs between parts |
 
 ## Shared code (`mv/`)
 

@@ -5,6 +5,13 @@ here; each work's page says which version was delivered when.
 
 ## Unreleased
 
+- **《不重逢》, version 1** (`bc/`, [work page](docs/works/buchongfeng.md)): the second work, a
+  5:37 music film for 华晨宇's song in Motion Canvas (TypeScript on Canvas 2D). A life on one road
+  in five parts (village, school, the train and the campus, the city, the run back and the field),
+  manga-style figures on painted sets, the owner's caption in the outro. The recording, its LRC and
+  metadata are in `reference/buchongfeng/`; the clock is measured into `bc/data/timeline.json`.
+  The parts load independently (`bc/src/film/registry.ts`), so a broken part never stops the others
+  and a final render refuses to start while any part has a problem.
 - **Toolchain chosen per work.** `AGENTS.md` › Choosing a toolchain compares
   Python, Motion Canvas (and Remotion), Three.js and Blender; the README shows
   one scene made all four ways (`assets/readme/four-toolchains.gif`). The

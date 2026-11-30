@@ -24,6 +24,9 @@ hx/                       《好想爱这个世界啊》 film, version 4: code-d
   _attic/                 earlier versions' code; archived, does not run in place
 gx/                       《好想爱这个世界啊》 anime cut: generated shots assembled on the same clock
   frames/ refs/ logs/     key frames, character and place references, generation logs (clips not kept)
+bc/                       《不重逢》 film: Motion Canvas (TypeScript, Canvas 2D), manga figures on painted sets
+  src/kit/                the drawing kit (people, world, sets, fx); src/acts/ the five parts; tools/ render
+  data/timeline.json      the recording's measured clock (bc/analyze.py, the work's one Python file)
 reference/<work>/         source material of a work: the recording, its LRC, metadata
 docs/                     index and one page per work (docs/works/)
 assets/readme/            images used by the READMEs (four-toolchains.gif: one scene, four toolchains)
@@ -32,6 +35,7 @@ assets/readme/            images used by the READMEs (four-toolchains.gif: one s
 | Work | Package | Status | Page |
 | --- | --- | --- | --- |
 | 《好想爱这个世界啊》 (华晨宇) | `hx/`, `gx/` | v4 delivered 2026-11-17 | [docs/works/haoxiang.md](docs/works/haoxiang.md) |
+| 《不重逢》 (华晨宇) | `bc/` | v1 rendered 2026-11-30 | [docs/works/buchongfeng.md](docs/works/buchongfeng.md) |
 
 A new work gets one top-level folder named by a short id (`hx` style), its
 source material under `reference/<slug>/`, and a page in `docs/works/` that

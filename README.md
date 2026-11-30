@@ -38,6 +38,19 @@ in Google Drive under `atelier/<work>/`.
       <a href="docs/works/haoxiang.md">work page</a></sub>
     </td>
   </tr>
+  <tr>
+    <td width="34%"><img src="assets/readme/buchongfeng-arc.jpg" alt=""></td>
+    <td>
+      <b>《不重逢》</b> · 华晨宇 · music film, 5:37<br>
+      A life on one road, in manga-style figures on painted sets: a village
+      childhood, a county-town school, the train, a university and a big city.
+      At each stage the man leaves his eight-year-old self a little further
+      behind, until a night on a footbridge, when the boy hands him back his
+      straw hat and runs home down the road of their life.<br>
+      <sub><code>bc/</code> (Motion Canvas, TypeScript on Canvas 2D) ·
+      <a href="docs/works/buchongfeng.md">work page</a></sub>
+    </td>
+  </tr>
 </table>
 
 ## How a film is made
@@ -61,7 +74,8 @@ is made four ways, from left to right:
 
 Each work names its toolchain on its page; the rules are in
 [AGENTS.md › Choosing a toolchain](AGENTS.md#choosing-a-toolchain).
-《好想爱这个世界啊》 is drawn in Python, as chalk.
+《好想爱这个世界啊》 is drawn in Python, as chalk; 《不重逢》 in Motion Canvas, as manga
+figures on painted sets.
 
 ### The steps
 
@@ -91,8 +105,9 @@ in the lyric lines.
 
 | | |
 | --- | --- |
-| **Works** | [《好想爱这个世界啊》](docs/works/haoxiang.md) · [《我离孤单几公里》](docs/works/woligudan.md) |
+| **Works** | [《好想爱这个世界啊》](docs/works/haoxiang.md) · [《不重逢》](docs/works/buchongfeng.md) · [《我离孤单几公里》](docs/works/woligudan.md) |
 | **hx film** | [Design](hx/DESIGN.md) · [Storyboard](hx/STORYBOARD.md) · [Chalk kit](hx/chalk/README.md) · [Scene guide](hx/scenes/README.md) |
+| **bc film** | [Design](bc/DESIGN.md) · [Storyboard](bc/STORYBOARD.md) · [Running and rendering](bc/README.md) |
 | **Shared code** | [`mv/engine`](mv/engine/__init__.py) colour and primitives · [`mv/encode.py`](mv/encode.py) encoding |
 
 All pages: [docs index](docs/README.md).
