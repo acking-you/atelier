@@ -1,10 +1,13 @@
-// The shoulder ride for the fireworks (worker vil): _vil_kit shoulderRide in a few views and seats.
+// The shoulder ride turning (_vil_kit shoulderRide): front, three-quarter both ways, near profile,
+// the film's own angle (0.5) in the middle; the top row with the arms flung up, the bottom row calm.
 //   node tools/still.mjs --proof vil_ride --t 1 --scale 0.6 --out _review/vil_ride.jpg
 import {Frame} from '../kit/frame';
 import {LIGHTS} from '../kit/light';
 import {H, W, vgrad} from '../kit/core';
 import {DAD, FACES, hero, idle, lookUp, over, shouldersRider} from '../kit/people';
 import {shoulderRide} from '../acts/_vil_kit';
+
+const YAWS = [-1.45, -0.8, 0, 0.5, 0.9, 1.45];
 
 export function draw(F: Frame): void {
   F.light = LIGHTS.afternoon;
@@ -17,17 +20,13 @@ export function draw(F: Frame): void {
   });
   const t = F.t;
   const boy = hero(8.3, {costume: 'winter'});
-  const hD = 520;
-  const hB = boy.h * (hD / DAD.h);
-  const legs = {lH: 0.6, rH: 0.6, lK: 0.7, rK: 0.7, lW: 0.65, rW: 0.65};
-  const v = (x: number, yaw: number, back: number, up: number, wonder: number, leg = 1) =>
-    shoulderRide(F, DAD, {x, y: 1000, h: hD, yaw, pose: over(idle(t, 4), lookUp(0.4)), face: FACES.smile, t}, boy,
-      {h: hB, yaw, pose: over(shouldersRider(t, wonder), legs, leg), face: FACES.wonder, t}, {back, up});
+  const hD = 330;
   F.layer(1, () => {
-    v(200, 0.5, 1.0, 0.4, 0.3);
-    v(560, 0.5, 1.0, 0.7, 0.3);
-    v(920, 0.5, 1.0, 0.7, 1);
-    v(1280, 0.8, 1.0, 0.6, 1);
-    v(1660, 0.3, 1.0, 0.6, 0.3);
+    [[1, 520], [0.25, 1060]].forEach(([wonder, y]) => {
+      YAWS.forEach((yaw, i) => {
+        shoulderRide(F, DAD, {x: 170 + i * 316, y, h: hD, yaw, pose: over(idle(t, 4), lookUp(0.4)), face: FACES.smile, t},
+          boy, {h: boy.h * (hD / DAD.h), pose: shouldersRider(t, wonder), face: FACES.wonder, t});
+      });
+    });
   });
 }

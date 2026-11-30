@@ -5,6 +5,14 @@ here; each work's page says which version was delivered when.
 
 ## Unreleased
 
+- **《不重逢》, version 2** (`bc/`, [work page](docs/works/buchongfeng.md)): the soft spots of
+  version 1 fixed. The shoulder ride is posed in body space and reads at every angle; the run back
+  changes place on the bar lines behind things passing the lens; the bicycle race is two shots
+  (from behind toward the low sun, then side on as the Teen overtakes); the office floor, the
+  tower's windows and the rented room are furnished rooms in depth; `pops.mjs` also reports holds,
+  and the one real stutter (the Boy's steps back on the overpass) is fixed. A lanyard is now drawn
+  under a forearm held in front of the chest. Rendered as `output/buchongfeng-mv-v2.mp4`; version 1
+  is kept.
 - **《不重逢》, version 1** (`bc/`, [work page](docs/works/buchongfeng.md)): the second work, a
   5:37 music film for 华晨宇's song in Motion Canvas (TypeScript on Canvas 2D). A life on one road
   in five parts (village, school, the train and the campus, the city, the run back and the field),

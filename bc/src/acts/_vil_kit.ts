@@ -16,7 +16,8 @@ import {
   groundY, tree, village, wildflowers, wind,
 } from '../kit/world';
 import {
-  Anchors, DogOpts, FACES, Face, Limb, MOM, DAD, GRANDMA, PersonOpts, Spec, bodyOf, dog, idle, person, shoulderSeat,
+  Anchors, DogOpts, FACES, Face, Limb, MOM, DAD, GRANDMA, PersonOpts, Pose, STAND, Spec, V3, armTo, bodyOf, bodyPoints,
+  dog, idle, legTo, person, solve,
 } from '../kit/people';
 import {strawHatFree} from '../kit/people/props';
 import type {Rect} from '../kit/sets/paint';
@@ -307,72 +308,117 @@ function paperCut(F: Frame, x: number, y: number, R: number, seed: number): void
 export const FAMILY = {MOM, DAD, GRANDMA};
 
 // ---- the shoulder ride -------------------------------------------------------------------------------
-/** A child on a parent's shoulders, drawn so that it reads. The kit's shoulderSeat sets the rider on
- *  the parent's neck and the rider, drawn after, covers the parent's face; here the rider sits
- *  behind the parent's head (moved back along the facing by `back` head radii and up by `up`) and is
- *  drawn first, the parent over him with both hands on his shins, then the rider's legs again over
- *  the parent's chest and the parent's hands again over the shins. rO has no x, y: the seat sets
- *  them. Returns both figures' anchors. */
+/** A child on a parent's shoulders, posed in the parent's body space so that it holds from the front,
+ *  in three-quarter and in profile (src/proofs/vil_ride.ts shows the turn). The rider's seat is at the
+ *  back of the parent's neck (`back` parent head radii behind it), the thighs go over the shoulders,
+ *  the knees end just in front of them and the shins hang down the chest; the parent holds each shin
+ *  low (`hold`: 0 the knee, 1 the ankle) with the elbows down and out, so the arms read as arms from
+ *  the front and from the side. The rider's leg keys and the parent's arm keys are set here, the rest
+ *  of each pose is the caller's (pO.pose: idle, a look up; rO.pose: shouldersRider). rO has no x, y:
+ *  the seat sets them; the rider takes the parent's yaw. Layers, back to front: the rider (behind the
+ *  parent's head); the parent; the rider's legs from mid-thigh down (the far one from the knee as the
+ *  view turns), never over the parent's head; the parent's forearms and hands over the shins (a far
+ *  arm only near its hand, and never over the near shin). Returns both figures' anchors. */
 export function shoulderRide(F: Frame, parent: Spec, pO: PersonOpts, rider: Spec, rO: Omit<PersonOpts, 'x' | 'y'>,
-  o: {back?: number; up?: number} = {}): {parent: Anchors; rider: Anchors} {
+  o: {back?: number; hold?: number} = {}): {parent: Anchors; rider: Anchors} {
   const c = F.ctx;
-  // where the parent's neck is: a dry run far off the canvas
-  c.save();
-  c.translate(-1e5, 0);
-  const d0 = person(F, parent, pO);
-  c.restore();
-  const B = bodyOf(rider.heads, rO.h ?? rider.h, rider.build ?? 1);
-  const s = shoulderSeat(d0.skel.neck, B);
-  const yaw = rO.yaw ?? pO.yaw ?? 0;
-  const rOpts: PersonOpts = {...rO, x: s[0] - Math.sin(yaw) * d0.R * (o.back ?? 1), y: s[1] - d0.R * (o.up ?? 0.3)};
-  const a = person(F, rider, rOpts);
-  const shin = (l: Limb): Pt => [lerp(l.b.x, l.c.x, 0.5), lerp(l.b.y, l.c.y, 0.5)];
-  const pOpts: PersonOpts = {...pO, reach: {l: shin(a.skel.ll), r: shin(a.skel.rl)}};
-  const d = person(F, parent, pOpts);
-  const clipped = (path: Path2D, fn: () => void) => {
-    c.save();
-    c.clip(path);
-    fn();
-    c.restore();
-  };
-  // the legs from below mid-thigh down, as capsules round the bones (higher up they would bring the
-  // rider's coat hem over the parent's chest)
-  const legs = new Path2D();
-  const r = B.legR * 1.35;
-  for (const l of [a.skel.ll, a.skel.rl]) {
-    const p0 = {x: lerp(l.a.x, l.b.x, 0.55), y: lerp(l.a.y, l.b.y, 0.55)};
-    for (const [p, q] of [[p0, l.b], [l.b, l.c], [l.c, l.e]] as const) {
-      const ang = Math.atan2(q.y - p.y, q.x - p.x);
-      legs.moveTo(p.x + Math.cos(ang + Math.PI / 2) * r, p.y + Math.sin(ang + Math.PI / 2) * r);
-      legs.arc(p.x, p.y, r, ang + Math.PI / 2, ang - Math.PI / 2);
-      legs.arc(q.x, q.y, r, ang - Math.PI / 2, ang + Math.PI / 2);
-      legs.closePath();
-    }
+  const yaw = pO.yaw ?? 0;
+  const Bp = bodyOf(parent.heads, pO.h ?? parent.h, parent.build ?? 1, parent.headScale ?? 1);
+  const Br = bodyOf(rider.heads, rO.h ?? rider.h, rider.build ?? 1, rider.headScale ?? 1);
+  const pPose = pO.pose ?? STAND;
+  const bp = bodyPoints(Bp, pPose);
+  // the seat: the rider's hip a little above the base of the parent's neck, behind it
+  const seat: V3 = [bp.neck[0], bp.neck[1] - Br.legR * 0.3, bp.neck[2] - Bp.R * (o.back ?? 0.5)];
+  const rel = (v: V3): V3 => [v[0] - seat[0], v[1] - seat[1], v[2] - seat[2]];
+  const thigh = Br.L * 0.5;
+  const rLegs: Partial<Pose> = {};
+  const arms: Partial<Pose> = {lO: 0.15, rO: 0.15};
+  for (const side of ['l', 'r'] as const) {
+    const sg = side === 'l' ? 1 : -1;
+    const sh = bp.shoulder[side];
+    // in the parent's body space: the rider's hip joint; the knee on the shoulder's top just in front
+    // of it (a thigh's length along the line to there); the shin hanging forward of the chest
+    const hj: V3 = [seat[0] + sg * Br.hw * 0.62, seat[1], seat[2]];
+    const aim: V3 = [sg * Bp.sw * 0.66, sh[1] - Bp.armR * 1.3 - Br.legR * 0.3, Bp.bd * 0.9];
+    const dn = Math.hypot(aim[0] - hj[0], aim[1] - hj[1], aim[2] - hj[2]) || 1;
+    const kn: V3 = [hj[0] + ((aim[0] - hj[0]) * thigh) / dn, hj[1] + ((aim[1] - hj[1]) * thigh) / dn,
+      hj[2] + ((aim[2] - hj[2]) * thigh) / dn];
+    const an: V3 = [kn[0] - sg * 0.04 * thigh, kn[1] + 0.95 * thigh, kn[2] + 0.38 * thigh];
+    Object.assign(rLegs, legTo(Br, side, rel(kn), rel(an)));
+    // the parent's hand round the shin, low on it, the wrist on its outer side so that the mitten
+    // lies over the shin; the elbow down and out
+    const u = o.hold ?? 0.62;
+    const hold: V3 = [lerp(kn[0], an[0], u) + sg * Br.legR * 0.3, lerp(kn[1], an[1], u) + Bp.handR * 0.2,
+      lerp(kn[2], an[2], u) + Br.legR * 0.6];
+    Object.assign(arms, armTo(Bp, pPose, side, hold, [sg * 0.55, 0.82, -0.12]));
   }
-  // ...but never over the parent's head and neck (one stadium from the head's centre to the neck's
-  // base, cut out of the frame with even-odd)
-  const hx = d.head[0];
-  const hy = d.head[1];
-  const nx = d.skel.neck.x;
-  const ny = d.skel.neck.y;
-  const ang = Math.atan2(ny - hy, nx - hx);
-  const R = d.R * 1.08;
+  const pOpts: PersonOpts = {...pO, yaw, reach: undefined, pose: {...pPose, ...arms}};
+  const skP = solve(Bp, pOpts.pose as Pose, pO.x, pO.y, yaw);
+  const hip = skP.P(seat[0], seat[1], seat[2]);
+  const rOpts: PersonOpts = {...rO, yaw, x: hip.x, y: hip.y + Br.legR * 0.9,
+    pose: {...(rO.pose ?? STAND), ...rLegs, sit: 1, hipH: 0}};
+  const a = person(F, rider, rOpts);
+  const d = person(F, parent, pOpts);
+  const capsule = (path: Path2D, p: {x: number; y: number}, q: {x: number; y: number}, r: number, flat = false) => {
+    const ang = Math.atan2(q.y - p.y, q.x - p.x);
+    const nx = Math.cos(ang + Math.PI / 2) * r;
+    const ny = Math.sin(ang + Math.PI / 2) * r;
+    path.moveTo(p.x + nx, p.y + ny);
+    if (flat) path.lineTo(p.x - nx, p.y - ny);
+    else path.arc(p.x, p.y, r, ang + Math.PI / 2, ang - Math.PI / 2);
+    path.arc(q.x, q.y, r, ang - Math.PI / 2, ang + Math.PI / 2);
+    path.closePath();
+  };
+  // the legs alone (not the coat's hem hanging from the seat) from mid-thigh down, cut flat there;
+  // the far leg's thigh slides behind the neck as the view turns
+  const legs = new Path2D();
+  const r = Br.legR * 1.35;
+  const turn = clamp(Math.abs(Math.sin(yaw)) / 0.7);
+  const nearLeg: Limb = a.skel.ll.a.d >= a.skel.rl.a.d ? a.skel.ll : a.skel.rl;
+  for (const l of [a.skel.ll, a.skel.rl]) {
+    const u0 = l === nearLeg ? 0.45 : lerp(0.45, 0.92, turn);
+    capsule(legs, {x: lerp(l.a.x, l.b.x, u0), y: lerp(l.a.y, l.b.y, u0)}, l.b, r, true);
+    capsule(legs, l.b, l.c, r);
+    capsule(legs, l.c, l.e, r);
+  }
+  // ...but never over the parent's head (hair included): the face stays clear
   const keep = new Path2D();
   keep.rect(-1e5, -1e5, 2e5, 2e5);
-  keep.moveTo(hx + Math.cos(ang + Math.PI / 2) * R, hy + Math.sin(ang + Math.PI / 2) * R);
-  keep.arc(hx, hy, R, ang + Math.PI / 2, ang - Math.PI / 2);
-  keep.arc(nx, ny, R * 0.7, ang - Math.PI / 2, ang + Math.PI / 2);
-  keep.closePath();
+  keep.moveTo(d.head[0] + d.R * 1.12, d.head[1]);
+  keep.arc(d.head[0], d.head[1], d.R * 1.12, 0, TAU);
   c.save();
   c.clip(keep, 'evenodd');
-  clipped(legs, () => person(F, rider, rOpts));
+  c.clip(legs);
+  person(F, rider, {...rOpts, only: 'legs'});
   c.restore();
-  const hands = new Path2D();
-  for (const h of d.hands) {
-    hands.moveTo(h[0] + d.R * 0.42, h[1]);
-    hands.arc(h[0], h[1], d.R * 0.42, 0, TAU);
+  // the parent's forearms and hands over the shins: an arm across the view from just past the elbow;
+  // an arm whose forearm comes at the camera (the far one in a turned view, its hand in front of the
+  // shoulder) only its hand, over its own sleeve, and never over the near shin
+  const nearShin = new Path2D();
+  capsule(nearShin, nearLeg.b, nearLeg.e, Br.legR * 1.05);
+  const ra = Math.max(Bp.armR * 1.45, Bp.handR * 1.3);
+  for (const side of ['l', 'r'] as const) {
+    const l = side === 'l' ? d.skel.la : d.skel.ra;
+    const toward = (l.c.d - l.b.d) / (Bp.arm * 0.5);
+    const clip = new Path2D();
+    c.save();
+    if (toward < 0.45) {
+      capsule(clip, {x: lerp(l.b.x, l.c.x, 0.15), y: lerp(l.b.y, l.c.y, 0.15)}, l.e, ra);
+      c.clip(clip);
+      person(F, parent, {...pOpts, only: side});
+    } else {
+      const h = d.hands[side === 'l' ? 0 : 1];
+      clip.moveTo(h[0] + Bp.handR * 1.6, h[1]);
+      clip.arc(h[0], h[1], Bp.handR * 1.6, 0, TAU);
+      c.clip(clip);
+      const notNear = new Path2D();
+      notNear.rect(-1e5, -1e5, 2e5, 2e5);
+      notNear.addPath(nearShin);
+      c.clip(notNear, 'evenodd');
+      person(F, parent, {...pOpts, only: side === 'l' ? 'lHand' : 'rHand'});
+    }
+    c.restore();
   }
-  clipped(hands, () => person(F, parent, pOpts));
   return {parent: d, rider: a};
 }
 

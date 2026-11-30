@@ -4,8 +4,8 @@
  *   229.75  the video call: his phone in his hand, Grandma's face on it far too close (she holds her
  *           new phone, bought with his first pay, right up to her nose), laughing; his small face in
  *           the corner. Joy, colour.
- *   231.97  the rented room at dusk: he leans at the window, the cat on the sill; the city's lights
- *           coming on outside. Joy, colour.
+ *   231.97  the rented room at dusk (_cty_room): he sits on the end of the bed by the window and the cat
+ *           on the sill leans its head into his hand; the city's lights coming on outside. Joy, colour.
  *   233.08  the rooftop: he and a colleague at the rail (a parapet and a rail), the city at dusk; their
  *           cans clink on 233.64. Joy, colour.
  *   234.19  overtime: his window at midnight, the takeaway gone cold. Pain, screentone; from 235.30 it
@@ -15,17 +15,17 @@
 import {Cam, Frame} from '../kit/frame';
 import {LIGHTS} from '../kit/light';
 import {Pt, css, hex, lerp, mix, rnd, smooth, smoother} from '../kit/core';
-import {FACES, GRANDMA, SKIN, blendFace, cat, commuter, idle, over, person, talkMouth, wave} from '../kit/people';
+import {FACES, GRANDMA, SKIN, blendFace, commuter, idle, over, person, talkMouth, wave} from '../kit/people';
 import {phone} from '../kit/people/props';
 import {Pen} from '../kit/people/paint';
 import {Panel, Rect, panels} from '../kit/fx';
-import {rentedRoom} from '../kit/sets/interiors_city';
 import {ROOM_LIGHTS} from '../kit/sets/interiors';
 import {glowAt} from '../kit/sets/paint';
 import {skyline} from '../kit/sets/city';
 import {sky, world} from '../kit/world';
 import type {Clock} from '../film/shots';
 import {MAN, MAN_DESK, MAN_M, win} from './_cty_common';
+import {roomWithCat} from './_cty_room';
 import {overtime} from './_cty_tower';
 
 const T_CALL = 229.75;
@@ -154,74 +154,6 @@ function grandmaOnScreen(G: Frame, c: CanvasRenderingContext2D, w: number, h: nu
   c.beginPath();
   c.roundRect(ix, iy, iw, ih, w * 0.03);
   c.stroke();
-}
-
-// ---- the rented room with the cat -------------------------------------------------------------------------
-/** Side on at the window of his small room: the city at dusk outside, the cat on the sill, he sits
- *  with his arm along the sill and strokes it; the bulb warm on the wall. */
-function roomWithCat(G: Frame): void {
-  const t = G.t;
-  const c = G.ctx;
-  G.light = {...LIGHTS.dusk, front: 0.4};
-  G.cam = new Cam();
-  world(G, {hor: 700});
-  // outside: the dusk sky and the towers coming on
-  sky(G);
-  G.layer(0.2, () => skyline(G, -2400, 4400, 712, {m: 9, seed: 61, floors: 16, lit: 0.4, kind: 'glass', warm: 0.7, gap: 5}));
-  G.layer(0.4, () => skyline(G, -1400, 3400, 730, {m: 15, seed: 62, floors: 9, lit: 0.5, kind: 'grid', warm: 0.7, gap: 7}));
-  // the wall with the window cut out of it, warm from the bulb on the left
-  const room = ROOM_LIGHTS.dusk;
-  const W0: [number, number, number, number] = [470, 240, 1280, 800];
-  const wallC = mix(hex('#E4D4BC'), room.key, 0.25);
-  const wg = c.createLinearGradient(0, 0, 1920, 0);
-  wg.addColorStop(0, css(mix(wallC, hex('#FFE2B0'), 0.3)));
-  wg.addColorStop(1, css(mix(wallC, hex('#5A4A66'), 0.45)));
-  c.fillStyle = wg;
-  c.beginPath();
-  c.rect(0, 0, 1920, 1080);
-  c.rect(W0[0], W0[1], W0[2] - W0[0], W0[3] - W0[1]);
-  c.fill('evenodd');
-  // the frame, a mullion, curtains gathered at both sides
-  const frame = hex('#F0ECE4');
-  c.fillStyle = css(mix(frame, hex('#7A6A86'), 0.25));
-  c.fillRect(W0[0] - 18, W0[1] - 18, W0[2] - W0[0] + 36, 18);
-  c.fillRect(W0[0] - 18, W0[1], 18, W0[3] - W0[1]);
-  c.fillRect(W0[2], W0[1], 18, W0[3] - W0[1]);
-  c.fillRect((W0[0] + W0[2]) / 2 - 7, W0[1], 14, W0[3] - W0[1]);
-  const curtain = hex('#D8C090');
-  for (const [x0, x1, s] of [[W0[0] - 120, W0[0] + 70, 1], [W0[2] - 60, W0[2] + 110, -1]] as const) {
-    const cg = c.createLinearGradient(x0, 0, x1, 0);
-    for (let k = 0; k <= 6; k++) cg.addColorStop(k / 6, css(mix(curtain, hex('#6A5060'), (k % 2 ? 0.35 : 0.1) + (s < 0 ? 0.2 : 0))));
-    c.fillStyle = cg;
-    c.beginPath();
-    c.moveTo(x0, W0[1] - 30);
-    c.lineTo(x1, W0[1] - 30);
-    c.quadraticCurveTo(x1 - s * 30, (W0[1] + W0[3]) / 2, x1 + s * 10, W0[3] + 40);
-    c.lineTo(x0, W0[3] + 40);
-    c.closePath();
-    c.fill();
-  }
-  // the sill: a ledge in the light
-  const sillY = W0[3];
-  c.fillStyle = css(mix(frame, hex('#FFD8A8'), 0.25));
-  c.fillRect(W0[0] - 40, sillY, W0[2] - W0[0] + 80, 22);
-  c.fillStyle = css(mix(frame, hex('#5A4A66'), 0.45));
-  c.fillRect(W0[0] - 40, sillY + 22, W0[2] - W0[0] + 80, 14);
-  // the bulb's warmth on the wall (left, out of the picture)
-  glowAt(c, 260, 330, 520, hex('#FFC890'), 0.28);
-  G.light = {...room, front: 0.55};
-  G.layer(1, () => {
-    // the cat sits on the sill, turns its head to him, leans into his hand
-    const look = 0.35 + 0.55 * win(t, T_ROOM + 0.8, T_ROOM + 1.2);
-    cat(G, {x: 840, y: sillY + 2, h: 250, act: 'sit', facing: 1, look, t});
-    // he sits by the window, forearm along the sill, stroking the cat's back
-    const m = 520;
-    const stroke = Math.sin((t - T_ROOM) * 3.2);
-    const hand: Pt = [930 + 40 * stroke, sillY - 150 + 12 * Math.abs(stroke)];
-    const rest: Pt = [1100, sillY - 8];
-    person(G, MAN_DESK, {x: 1360, y: sillY + 0.52 * m, h: MAN_M * m, yaw: -0.95, t, pose: over(idle(t, 4), {sit: 1, hipH: 0, lean: 0.18, tilt: 0.12, turn: -0.15}),
-      face: blendFace(FACES.smile, FACES.peaceful, 0.35), look: [-0.4, 0.15], reach: {l: hand, r: rest, w: 1, z: 0.45}});
-  });
 }
 
 // ---- the rooftop ------------------------------------------------------------------------------------------

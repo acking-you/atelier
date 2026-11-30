@@ -109,4 +109,5 @@ Each stage carries its own joy and its own pain (STORYBOARD.md has them beat by 
 - `src/mc/`: the Motion Canvas scene (one Stage node whose draw() is the film's frame function).
 - `tools/`: `still.mjs` (stills and contact sheets), `render.mjs` (the film or a slice, chunked
   over headless Edge pages, x264, the recording muxed, the container checked), `pops.mjs` (jumps in
-  an encoded clip that are not declared cuts).
+  an encoded clip that are not declared cuts, and holds: frames that hardly change while the
+  picture around them moves, a stutter in the motion).

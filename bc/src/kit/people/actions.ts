@@ -325,22 +325,12 @@ export const holdHat = (): Keys => ({rS: 2.45, rA: 0.55, rE: 2.0, rF: 0.4});
 
 /** A child riding on a parent's shoulders: astride the neck, the thighs over the shoulders and the
  *  shins hanging straight down in front of them (the shin width V undoes the thighs' spread, so it
- *  holds when a caller changes H, K or W); hands on the parent's head or up in wonder. */
+ *  holds when a caller changes H, K or W), the feet dangling toes down; the arms forward or up in
+ *  wonder. The village's shoulderRide aims the legs at the parent it sits on. */
 export function shouldersRider(t: number, wonder = 0): Pose {
   const br = Math.sin(t * 1.7);
   return pose({sit: 1, hipH: 0, breath: br, lH: 1.3, lK: 1.45, rH: 1.3, rK: 1.45, lW: 0.72, rW: 0.72, lV: -0.74,
-    rV: -0.74, lP: -0.25, rP: -0.3,
+    rV: -0.74, lP: -0.8, rP: -0.9,
     lS: lerp(1.0, 2.6, wonder), rS: lerp(1.0, 2.5, wonder), lE: lerp(1.2, 0.3, wonder), rE: lerp(1.2, 0.3, wonder),
     lA: lerp(0.35, 0.6, wonder), rA: lerp(0.35, 0.6, wonder), lO: wonder, rO: wonder, tilt: -0.3 * wonder});
-}
-
-/** The parent under a shoulder rider: elbows down, the hands up in front of the shoulders holding the
- *  child's shins (for an exact hold pass the shins as person's reach targets). */
-export const shouldersParent = (): Keys => ({lS: 0.55, rS: 0.55, lA: 0.42, rA: 0.42, lE: 2.15, rE: 2.15, lF: -0.3,
-  rF: -0.3, lO: 0.4, rO: 0.4});
-
-/** Where the rider's hip goes on a parent: the base of the parent's neck (pass the parent's
- *  anchors.skel.neck), seated with y as the seat line for shouldersRider. */
-export function shoulderSeat(neck: {x: number; y: number}, riderB: Body): Pt {
-  return [neck.x, neck.y + riderB.legR * 0.9];
 }

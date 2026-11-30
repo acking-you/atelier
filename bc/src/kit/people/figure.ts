@@ -77,6 +77,11 @@ export interface PersonOpts {
    *  default) and the elbow always keeps a bend. open 0..1 opens the reaching hands (a palm on glass,
    *  on a back) instead of the gripping mitten. */
   reach?: {l?: Pt | null; r?: Pt | null; w?: number; z?: number; lat?: number; lean?: number; open?: number};
+  /** Draw only one arm ('l' or 'r'), one hand ('lHand', 'rHand': a hand coming at the camera is in
+   *  front of its own sleeve) or both legs ('legs', without the hips and the top's hem) as the full
+   *  figure draws them: to lay a hand, a forearm or a shin over something in front of the body (clip
+   *  it to the part wanted). */
+  only?: 'l' | 'r' | 'lHand' | 'rHand' | 'legs';
 }
 
 export interface Anchors {
@@ -132,14 +137,28 @@ export function person(F: Frame, spec: Spec, o: PersonOpts): Anchors {
   const R = body.R;
   const headRot = p.roll + Math.sin(yaw) * (p.lean * 0.55 + p.tilt);
   const anchors = anchorsOf(sk, headRot, spec);
-  if (self > 0.01) halo(F.ctx, sk.chest.x, lerp(sk.hip.y, sk.head.y, 0.55), h, self);
   const pen = new Pen(F, body.u, {selfLight: self});
+  pen.lw = Math.max(body.u * 0.03, pen.px1 * (screenH < 120 ? 0.9 : 1.2));
+  pen.cheap = screenH < 110 && o.lod === undefined;
+  if (o.only === 'legs') {
+    const legs = [sk.ll, sk.rl].sort((a, b) => a.a.d - b.a.d);
+    for (const l of legs) leg(pen, sk, l, spec.outfit, spec, l === legs[0] && Math.abs(Math.sin(yaw)) > 0.5);
+    return anchors;
+  }
+  if (o.only === 'lHand' || o.only === 'rHand') {
+    const l = o.only === 'lHand' ? sk.la : sk.ra;
+    hand(pen, l, body, skinTones(pen, spec.head.skin), sk, clamp(p[o.only === 'lHand' ? 'lO' : 'rO']));
+    return anchors;
+  }
+  if (o.only) {
+    arm(pen, sk, o.only === 'l' ? sk.la : sk.ra, spec.outfit, spec, false);
+    return anchors;
+  }
+  if (self > 0.01) halo(F.ctx, sk.chest.x, lerp(sk.hip.y, sk.head.y, 0.55), h, self);
   if (screenH < 40 && o.lod === undefined) {
     simple(pen, spec, sk);
     return anchors;
   }
-  pen.lw = Math.max(body.u * 0.03, pen.px1 * (screenH < 120 ? 0.9 : 1.2));
-  pen.cheap = screenH < 110 && o.lod === undefined;
   o.behind?.(anchors);
   const fit = spec.outfit;
   const cosY = Math.cos(yaw);
@@ -165,16 +184,25 @@ export function person(F: Frame, spec: Spec, o: PersonOpts): Anchors {
   const torsoP = torso(pen, sk, fit, spec, o.wind ?? 0, o.sway ?? 0, lod);
   if (fit.back && backD >= 0) drawBack(pen, sk, fit, true);
   else if (fit.back && cosY > 0.2) straps(pen, sk, fit);
-  o.between?.(anchors);
-  for (const a of arms) if (!behindArm(a)) arm(pen, sk, a, fit, spec, false, torsoP);
-  // neck and head
   const skin = skinTones(pen, spec.head.skin);
   const nk = sk.neck;
   const hc = sk.head;
   // the neck; from behind its lower end stays inside the collar
   const nb = R * (0.1 - 0.34 * clamp(-cosY * 3));
-  if (body.neck > 0.01 * h) pen.tube([[nk.x, nk.y + nb], [lerp(nk.x, hc.x, 0.6), lerp(nk.y, hc.y, 0.6)]], R * 0.42,
-    skin, 0.8);
+  const neck = () => {
+    if (body.neck > 0.01 * h) pen.tube([[nk.x, nk.y + nb], [lerp(nk.x, hc.x, 0.6), lerp(nk.y, hc.y, 0.6)]], R * 0.42,
+      skin, 0.8);
+  };
+  // a lanyard hangs on the chest: over the neck, under a prop or a forearm in front of the chest
+  const lanyard = fit.neck === 'lanyard' && cosY >= -0.2;
+  if (lanyard) {
+    neck();
+    drawNeckwear(pen, sk, fit, spec);
+  }
+  o.between?.(anchors);
+  for (const a of arms) if (!behindArm(a)) arm(pen, sk, a, fit, spec, false, torsoP);
+  // neck and head
+  if (!lanyard) neck();
   const c = F.ctx;
   // seen from behind, the collar and what is worn round the neck are in front of the neck and under
   // the hair's nape: the head draws them (`under`); otherwise they go before the head
@@ -203,7 +231,7 @@ export function person(F: Frame, spec: Spec, o: PersonOpts): Anchors {
     } : undefined};
   drawHead(pen, headSpec, hp);
   c.restore();
-  if (fit.neck && cosY >= -0.2) drawNeckwear(pen, sk, fit, spec);
+  if (fit.neck && cosY >= -0.2 && !lanyard) drawNeckwear(pen, sk, fit, spec);
   if (fit.hat) {
     drawHat(pen, fit.hat, anchors.hat, R, headRot, sk.headYaw, o.sway ?? 0, fit.topCol);
     // the identity mark pokes out above the hat's crown

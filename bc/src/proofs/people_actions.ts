@@ -154,7 +154,7 @@ export function draw(F: Frame): void {
     // layered the way the film draws it (_vil_kit shoulderRide): the rider behind the head, his shins
     // down in front of the shoulders, the parent's hands on them
     shoulderRide(F, DAD, {x, y, h: 190, yaw: 0.3, pose: over(A.idle(t, 4), {tilt: -0.1}), face: FACES.smile, t},
-      boy, {h: 190 * boy.h / DAD.h, yaw: 0.3, pose: A.shouldersRider(t, 0.7), face: FACES.wonder, t}, {back: 1, up: 0.7});
+      boy, {h: 190 * boy.h / DAD.h, yaw: 0.3, pose: A.shouldersRider(t, 0.7), face: FACES.wonder, t});
     [x, y] = cell('hug');
     {
       const mb = bodyOf(MOM.heads, 200, MOM.build ?? 1);

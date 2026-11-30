@@ -214,6 +214,25 @@ function limbDir(s: number, a: number, side: number): [number, number, number] {
   return [side * Math.sin(a), ca * Math.cos(s), ca * Math.sin(s)];
 }
 
+/** A point or direction in body space: x to the figure's left, y down, z forward, from the hip centre. */
+export type V3 = [number, number, number];
+
+/** The torso's points in body space, as solve() places them (bodyPoints exports them). */
+function torsoPoints(B: Body, p: Readonly<Pose>): {up: V3; chest: V3; neck: V3; head: V3; sh: (side: 1 | -1) => V3} {
+  const up: V3 = [0, -Math.cos(p.lean), Math.sin(p.lean)];
+  const T = B.T * (1 + 0.012 * p.breath);
+  const kc = T * 0.9;
+  const chest: V3 = [up[0] * kc, up[1] * kc, up[2] * kc];
+  const neck: V3 = [up[0] * T, up[1] * T, up[2] * T];
+  const q = p.lean * 0.55 + p.tilt;
+  const nl = B.neck + B.R * 0.86;
+  const head: V3 = [neck[0], neck[1] - Math.cos(q) * nl, neck[2] + Math.sin(q) * nl];
+  // shoulders sit just inside the torso's edge and dip with the roll (one shoulder down)
+  const sh = (side: 1 | -1): V3 => [chest[0] + side * (B.sw - B.armR * 0.55),
+    chest[1] + B.armR * 0.6 + side * p.roll * B.sw * 0.9, chest[2]];
+  return {up, chest, neck, head, sh};
+}
+
 /** Pose a body at ground point (x, y) seen from yaw: the skeleton in screen (world) units. */
 export function solve(body: Body, p0: Readonly<Pose>, x: number, y: number, yaw: number): Skel {
   const p = p0;
@@ -232,21 +251,10 @@ export function solve(body: Body, p0: Readonly<Pose>, x: number, y: number, yaw:
   const P = (bx: number, by: number, bz: number): J => ({
     x: rootX + bx * cy + bz * sy, y: rootY + by, d: bz * cy - bx * sy,
   });
-  const up: [number, number, number] = [0, -Math.cos(p.lean), Math.sin(p.lean)];
-  const breathe = 1 + 0.012 * p.breath;
-  const T = B.T * breathe;
-  const at = (k: number): [number, number, number] => [up[0] * k, up[1] * k, up[2] * k];
-  const chest = at(T * 0.9);
-  const neckB = at(T);
-  const q = p.lean * 0.55 + p.tilt;
-  const hd: [number, number, number] = [0, -Math.cos(q), Math.sin(q)];
-  const nl = B.neck + B.R * 0.86;
-  const headC: [number, number, number] = [neckB[0] + hd[0] * nl, neckB[1] + hd[1] * nl, neckB[2] + hd[2] * nl];
+  const {up, chest, neck: neckB, head: headC, sh: shoulder} = torsoPoints(B, p);
 
   const arm = (side: 1 | -1, S: number, A: number, E: number, Fa: number): Limb => {
-    // shoulders sit just inside the torso's edge and dip with the roll (one shoulder down)
-    const sh: [number, number, number] = [chest[0] + side * (B.sw - B.armR * 0.55), chest[1] + B.armR * 0.6 +
-      side * p.roll * B.sw * 0.9, chest[2]];
+    const sh = shoulder(side);
     const u1 = limbDir(S + p.lean, A, side);
     const u2 = limbDir(S + p.lean + E, A + Fa, side);
     const l1 = B.arm * 0.5;
@@ -276,6 +284,73 @@ export function solve(body: Body, p0: Readonly<Pose>, x: number, y: number, yaw:
     ll: leg(1, p.lH, p.lK, p.lW, p.lV, p.lP), rl: leg(-1, p.rH, p.rK, p.rW, p.rV, p.rP),
     P, up, fwdX: sy,
   };
+}
+
+// ---------------------------------------------------------------------------------------------
+// posing in body space: one figure against another (a child on a parent's shoulders)
+// ---------------------------------------------------------------------------------------------
+/** Where solve() puts the torso's joints of pose p, in body space: the shoulder joints, the hip
+ *  joints, the base of the neck and the head's centre. A point placed against these can be put on
+ *  the screen with the figure's Skel.P, and limbs aimed at it with armTo and legTo. */
+export function bodyPoints(B: Body, p: Readonly<Pose>): {shoulder: {l: V3; r: V3}; hip: {l: V3; r: V3}; neck: V3;
+  head: V3; chest: V3} {
+  const tp = torsoPoints(B, p);
+  return {shoulder: {l: tp.sh(1), r: tp.sh(-1)}, hip: {l: [B.hw * 0.62, 0, 0], r: [-B.hw * 0.62, 0, 0]},
+    neck: tp.neck, head: tp.head, chest: tp.chest};
+}
+
+const sub = (a: V3, b: V3): V3 => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+const add = (a: V3, b: V3, k = 1): V3 => [a[0] + b[0] * k, a[1] + b[1] * k, a[2] + b[2] * k];
+const dot = (a: V3, b: V3): number => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const unit = (a: V3): V3 => {
+  const n = Math.hypot(a[0], a[1], a[2]) || 1;
+  return [a[0] / n, a[1] / n, a[2] / n];
+};
+
+/** limbDir inverted: the swing (from straight down toward forward) and the abduction of a direction. */
+function dirAngles(u: V3, side: 1 | -1): [number, number] {
+  return [Math.atan2(u[2], u[1]), Math.asin(clamp(side * u[0], -1, 1))];
+}
+
+/** Two equal bones of length l from root a toward end w: the middle joint on the circle of all
+ *  possible ones, at the point nearest the pole direction. An end out of reach is pulled in along
+ *  the line, so the limb keeps a small bend. */
+function bend2(a: V3, w: V3, l: number, pole: V3): {j: V3; end: V3} {
+  let d = Math.hypot(...sub(w, a));
+  const n = d > 1e-9 ? unit(sub(w, a)) : ([0, 1, 0] as V3);
+  d = Math.min(d, 2 * l * REACH);
+  let across = sub(pole, [n[0] * dot(pole, n), n[1] * dot(pole, n), n[2] * dot(pole, n)]);
+  if (Math.hypot(...across) < 1e-6) across = Math.abs(n[2]) < 0.9 ? [0, 0, 1] : [1, 0, 0];
+  const r = Math.sqrt(Math.max(0, l * l - (d / 2) * (d / 2)));
+  return {j: add(add(a, n, d / 2), unit(across), r), end: add(a, n, d)};
+}
+
+/** The arm keys that put the wrist of arm `side` on body-space point w with the elbow bent toward
+ *  `pole` (a body-space direction; out and down for hands held in front of the chest, which reads
+ *  from the front and from the side). Unlike armIK this is exact in depth, for points placed in
+ *  body space (bodyPoints); past REACH the hand stops short on the line to w. */
+export function armTo(B: Body, p: Readonly<Pose>, side: 'l' | 'r', w: V3, pole: V3): Partial<Pose> {
+  const sg = side === 'l' ? 1 : -1;
+  const sh = torsoPoints(B, p).sh(sg);
+  const {j, end} = bend2(sh, w, B.arm * 0.5, pole);
+  const [s1, a1] = dirAngles(unit(sub(j, sh)), sg);
+  const [s2, a2] = dirAngles(unit(sub(end, j)), sg);
+  // the elbow folds forward: E in [-PI/2, 3PI/2), the same direction whichever way it is written
+  let E = s2 - s1;
+  E -= 2 * Math.PI * Math.floor((E + Math.PI / 2) / (2 * Math.PI));
+  return {[side + 'S']: s1 - p.lean, [side + 'A']: a1, [side + 'E']: E, [side + 'F']: a2 - a1};
+}
+
+/** The leg keys that aim the thigh of leg `side` at body-space point k (the knee lands a thigh's
+ *  length along that line) and the shin at point a (sitting astride: a shin hanging over a chest). */
+export function legTo(B: Body, side: 'l' | 'r', k: V3, a: V3): Partial<Pose> {
+  const sg = side === 'l' ? 1 : -1;
+  const hp: V3 = [sg * B.hw * 0.62, 0, 0];
+  const u1 = unit(sub(k, hp));
+  const kn = add(hp, u1, B.L * 0.5);
+  const [h1, w1] = dirAngles(u1, sg);
+  const [h2, w2] = dirAngles(unit(sub(a, kn)), sg);
+  return {[side + 'H']: h1, [side + 'W']: w1, [side + 'K']: h1 - h2, [side + 'V']: w2 - w1};
 }
 
 // ---------------------------------------------------------------------------------------------

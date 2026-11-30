@@ -6,34 +6,28 @@
  *   shadowShot    96.12 - 100.36  sunset: the teaching building looms over the court; its shadow creeps
  *                                 toward the two friends and takes the Teen; the Pal pulls him up into the
  *                                 light
- *   bikes         100.36 - 106.32 the race along the river road into the orange light: the Pal leads on
- *                                 the far lane, the Teen stands on the pedals on the bar (103.08) and
- *                                 passes him (about 104.2)
- *   lookBack      106.32 - 107.53 he brakes and looks back over his shoulder into the lens; focus lines
  *   windowShot    118.64 - 120.86 the corridor of the top floor: the Teen (18) and the Pal throw their
  *                                 papers into the sky, laughing; panes fly open all along; the camera
  *                                 tilts up after the sheets and lands on the sky as it cuts
  *   flock         120.86 - 127.527 the building wide: the papers flood the blue sky like a flock of birds,
  *                                 the camera rises with them; a sheet flies into the lens; white by 127.48
+ *
+ * The bicycle race and the look back (100.36 - 107.53) are in _sch_bikes.
  */
 import {Cam, Frame} from '../kit/frame';
 import {LIGHTS, Light, lightPath, mixLight} from '../kit/light';
-import {CX, H, LB_BOT, LB_TOP, Pt, RGB, TAU, W, clamp, css, easeOut, hex, keys, lerp, mix, ramp, rnd, rsym, shade, smooth,
+import {H, LB_BOT, LB_TOP, Pt, RGB, TAU, W, clamp, css, easeOut, hex, keys, lerp, mix, ramp, rnd, rsym, shade, smooth,
   smoother} from '../kit/core';
 import type {Clock} from '../film/shots';
 import {BEAT0, BEAT_S} from '../kit/timeline';
-import {clouds, godRays, grass, groundY, hills, range, reeds, sky, tree, water, world} from '../kit/world';
+import {clouds, godRays, hills, range, sky, world} from '../kit/world';
 import {papers as flockOf} from '../kit/world/weather';
-import {FACES, Face, Pose, blendFace, bodyOf, exercise, hero, holdOut, idle, over, pal, person, ride, sitGround, solve,
-  student, take, throwUp} from '../kit/people';
-import type {Body} from '../kit/people';
+import {FACES, Face, Pose, blendFace, exercise, hero, holdOut, idle, over, pal, person, sitGround, student, take,
+  throwUp} from '../kit/people';
 import type {Spec} from '../kit/people';
 import {papers as heldPapers} from '../kit/people/props';
-import {focusLines} from '../kit/fx';
 import {C, emit, faceW, glowAt, surf} from '../kit/sets/paint';
-import {road} from '../kit/sets/build';
 import {hoop, teachingBuilding} from '../kit/sets/school';
-import {townStreet} from '../kit/sets/town';
 import {bicycle} from '../kit/sets/vehicles';
 import {Persp, V3} from '../kit/sets/persp';
 
@@ -43,7 +37,6 @@ const TEEN18 = hero(18, {costume: 'school', backpack: false});
 const PAL18: Spec = {...pal(18), outfit: {...hero(18, {costume: 'school'}).outfit, back: null}};
 /** People are drawn 210 world units a metre at parallax 1 (cast.ts HEIGHT_AT); sets take m per metre. */
 const PX_M = 210;
-const BIKE_M = 158; // bicycles a little smaller than real, to fit the figures' short legs
 
 // ---- morning exercises ---------------------------------------------------------------------------------
 const MORNING: Light = {...LIGHTS.morning, sunX: 0.9, sunAlt: 220, front: 0.55, fogMax: 0.55};
@@ -524,166 +517,6 @@ function blendPose(a: Pose, b: Pose, w: number): Pose {
   const out = {...a};
   for (const k of Object.keys(a) as (keyof Pose)[]) out[k] = lerp(a[k], b[k], clamp(w));
   return out;
-}
-
-// ---- the race along the river ---------------------------------------------------------------------------
-const RIVER: Light = {...LIGHTS.golden, sunX: 0.8, sunAlt: 95, front: 0.3, rimA: 0.95, warm: 0.3,
-  horizon: hex('#FFB070'), key: hex('#FFC98E')};
-const RIVER_SHADE: Light = inShade(RIVER);
-const T0B = 100.36;
-const V = 640; // world units a second
-
-/** Where each rider is (road units): the Pal leads; the Teen stands on the pedals on the bar 103.08,
- *  passes him in under a second (about 104.2) and pulls clear. */
-function riders(t: number): {xT: number; xP: number; standT: number; standP: number} {
-  const b = V * (t - T0B);
-  const surge = keys(t, [[103.0, 0], [105.4, 820], [106.32, 900], [107.6, 960]]);
-  const xT = b + surge;
-  const xP = b + 330 + keys(t, [[100.36, 0], [106.32, 60]]);
-  return {xT, xP, standT: ramp(t, 103.0, 103.3) * (1 - ramp(t, 105.2, 105.7)), standP: 0.35 * ramp(t, 103.6, 104.2)};
-}
-/** The Pal's lane: the far side of the road, so the pass reads in depth (he is smaller and higher). */
-const PAL_P = 0.84;
-/** His size there: a little larger than the lane depth alone gives (a long lens flattens depth). */
-const PAL_K = 0.92;
-
-/** The crank: half a turn a beat (a full turn a beat when standing to sprint). */
-function crankAt(t: number, k: number, phase: number): number {
-  const kb = (t - BEAT0) / BEAT_S;
-  return Math.PI * kb * (1 + k) + phase;
-}
-
-/** A rider in the current layer at layer x; k scales figure and bicycle for a lane further back. Layer
- *  x runs F.p times slower than road x there, so the wheels take dist = x * k / F.p to roll true. */
-function riderOn(F: Frame, spec: Spec, x: number, yG: number, t: number, o: {stand: number; phase: number; face: Face;
-  turn?: number; look?: Pt; brake?: number; k?: number}): void {
-  const k = o.k ?? 1;
-  const h = spec.h * k;
-  const bk = bicycle(F, x, yG, {m: BIKE_M * k, dir: 1, dist: (x * k) / F.p, speed: V * k,
-    crank: crankAt(t, o.stand, o.phase),
-    frame: spec === TEEN16 ? C('#2F5E8E') : C('#B8423A')});
-  const B = bodyOf(spec.heads, h, spec.build ?? 1, spec.headScale ?? 1);
-  const r = ride(B, bk, 1, o.stand);
-  const P = {...r.pose};
-  P.turn = o.turn ?? 0;
-  P.lean += 0.08 * o.stand - 0.1 * (o.brake ?? 0);
-  // the rocking of a sprint: the bike side to side is not drawn, the body rolls instead
-  P.roll = 0.06 * o.stand * Math.sin(crankAt(t, o.stand, o.phase));
-  reachArms(P, B, r.x, r.y, Math.PI / 2, [bk.bar[0] - 0.06 * BIKE_M * k, bk.bar[1]]);
-  person(F, spec, {x: r.x, y: r.y, h, yaw: Math.PI / 2, pose: P, face: o.face, t, sway: 0.6, wind: -0.5, look: o.look});
-}
-
-/** Both arms reaching a point (the handlebar) in a side view: two equal segments, the elbows bent
- *  down and back. Sets the swing and elbow keys of P. */
-function reachArms(P: Pose, B: Body, x: number, y: number, yaw: number, target: Pt): void {
-  const sk = solve(B, P, x, y, yaw);
-  const sh = sk.ra.a;
-  const fwd = Math.sin(yaw) >= 0 ? 1 : -1;
-  const dz = (target[0] - sh.x) * fwd;
-  const dy = target[1] - sh.y;
-  const l = B.arm * 0.5;
-  const d = Math.min(Math.hypot(dz, dy), 2 * l * 0.995);
-  const phi = Math.atan2(dz, dy); // from hanging toward forward
-  const beta = Math.acos(clamp(d / (2 * l), -1, 1));
-  for (const k of ['l', 'r'] as const) {
-    P[(k + 'S') as keyof Pose] = phi - beta - P.lean;
-    P[(k + 'E') as keyof Pose] = 2 * beta;
-    P[(k + 'A') as keyof Pose] = 0.1;
-    P[(k + 'F') as keyof Pose] = 0;
-  }
-}
-
-/** The river road: far mountains and the town over the water, willows, the near verge, the road. */
-function riverWorld(F: Frame): void {
-  sky(F, {p: 0.03});
-  clouds(F, {p: 0.04, kind: 'stratus', n: 4, y0: 330, y1: 460, size: 1.4, seed: 51, alpha: 0.85});
-  clouds(F, {p: 0.05, kind: 'cumulus', n: 2, y0: 300, y1: 380, size: 1.1, tower: 0.4, seed: 52});
-  range(F, 0.08, {height: 170, seed: 21, mist: 0.75, rim: 0.8});
-  hills(F, 0.15, {height: 80, seed: 23, trees: 0.6});
-  F.layer(0.15, () => {
-    townStreet(F, -6000, 30000, groundY(F, 0.15), {m: 9, seed: 61, scooters: 0, lamps: false, wires: false,
-      pavement: false});
-  });
-  F.layer(0.17, () => {
-    const [l, , r] = F.view(0.17, 300);
-    for (let k = Math.floor(l / 200); k * 200 < r; k++) {
-      if (rnd(k, 71) < 0.4) continue;
-      tree(F, k * 200 + rnd(k, 72) * 120, groundY(F, 0.17) + 3, {kind: 'willow', h: 60 + 40 * rnd(k, 73), seed: k});
-    }
-  });
-  // the river, from the far bank to the near verge; the road two lanes deep (the far one at PAL_P)
-  const yAt = (p: number): number => F.lcam(p).toScreen(0, groundY(F, p))[1];
-  const yFar = F.lcam(0.175).toScreen(0, groundY(F, 0.175))[1];
-  water(F, {y: yFar, y1: yAt(0.74), glint: 'sun', ripple: 0.45, clarity: 0.25, seed: 5});
-  F.layer(0.76, () => reeds(F, -4000, 60000, groundY(F, 0.76), {h: 80, density: 0.6, seed: 7}));
-  F.layer(0.79, () => {
-    const c = F.ctx;
-    const [l, , r] = F.view(0.79, 100);
-    const y = groundY(F, 0.79);
-    c.fillStyle = css(F.tone(C('#7FA05A'), 0.79, 0.7));
-    c.fillRect(l, y - 6, r - l, 80);
-    grass(F, l, r, y, {h: 30, seed: 9});
-  });
-  F.layer(1, () => {
-    const [l, , r] = F.view(1, 100);
-    const yR = F.lcam(1).toWorld(0, yAt(0.81))[1];
-    road(F, F.ctx, l, r, yR, groundY(F, 1) + 300, {kind: 'concrete', m: 150, seed: 13});
-  });
-}
-
-export function bikes(F: Frame, s: Clock): void {
-  const t = F.t;
-  // out of the school's shadow into the orange light in the first second
-  F.light = mixLight(RIVER_SHADE, RIVER, ramp(t, 100.36, 101.1));
-  world(F, {hor: 520, g: 380, season: 'summer', wind: 0.45});
-  const R = riders(t);
-  const cx = lerp((R.xT + R.xP) / 2, R.xT, ramp(t, 103.3, 105.2)) + 60;
-  F.cam = Cam.at(cx, 760, 1.55).shake(t, 1.2, 4, 1.1);
-  riverWorld(F);
-  // the Pal on the far lane (road x mapped into his layer, so both keep the same ground speed); he
-  // looks back at the Teen while he leads, then laughs as he is overtaken
-  F.layer(PAL_P, () => {
-    const lookP = ramp(t, 101.3, 101.6) * (1 - ramp(t, 102.4, 102.8));
-    riderOn(F, PAL16, CX + PAL_P * (R.xP - CX), groundY(F, PAL_P), t, {stand: R.standP, phase: 1.1, k: PAL_K,
-      turn: -1.3 * lookP, face: blendFace(FACES.smile, FACES.laugh, 0.5 + 0.5 * Math.max(lookP, ramp(t, 104.1, 104.5))),
-      look: [-0.6 * lookP, 0]});
-  });
-  F.layer(1, () => {
-    const fcT = blendFace(blendFace(FACES.smile, FACES.determined, ramp(t, 102.6, 103.1) * (1 - ramp(t, 104.4, 104.8))),
-      FACES.laugh, ramp(t, 104.6, 105.0));
-    riderOn(F, TEEN16, R.xT, groundY(F, 1), t, {stand: R.standT, phase: 0, face: fcT,
-      turn: -0.5 * ramp(t, 104.5, 104.8) * (1 - ramp(t, 105.3, 105.6))});
-  });
-  // the near verge streaming past
-  F.layer(1.3, () => grass(F, F.view(1.3, 100)[0], F.view(1.3, 100)[2], groundY(F, 1.3) + 40, {h: 70, seed: 17}));
-  F.post.vignette = 0.38;
-  F.post.warm = 0.1;
-  void s;
-}
-
-export function lookBack(F: Frame, s: Clock): void {
-  const t = F.t;
-  F.light = RIVER;
-  world(F, {hor: 520, g: 380, season: 'summer', wind: 0.45});
-  // he brakes: the bike runs on, slowing, the camera slowing with him
-  const tt = t - 106.32;
-  const R0 = riders(106.32);
-  const x = R0.xT + V * (tt - 0.5 * tt * tt / 1.3 * (tt < 1.3 ? 1 : 0)) * (tt < 1.3 ? 1 : 0) + (tt >= 1.3 ? V * 0.65 : 0);
-  F.cam = Cam.at(x + 10, 610, 2.5, 880, 500);
-  riverWorld(F);
-  const look = ramp(t, 106.42, 106.7);
-  F.layer(1, () => {
-    const fc: Face = blendFace(FACES.laugh, {...FACES.neutral, open: 1.08, shine: 0.6, smile: 0.25, low: 0.1}, look);
-    riderOn(F, TEEN16, x, groundY(F, 1), t, {stand: 0, phase: 0, face: fc, turn: -1.55 * look, look: [-0.55 * look, 0],
-      brake: 1 - look * 0.5});
-  });
-  // the lines come in on his look and hold still (a held panel: no boil)
-  const fa = ramp(t, 106.42, 106.72);
-  const held = Object.create(F, {t: {value: 106.5}}) as Frame;
-  focusLines(held, fa * 0.62, 880, 470, 340, 5);
-  F.post.vignette = 0.45;
-  F.post.warm = 0.1;
-  void s;
 }
 
 // ---- the papers --------------------------------------------------------------------------------------------

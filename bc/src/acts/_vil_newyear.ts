@@ -13,7 +13,7 @@ import {
 } from '../kit/world';
 import {
   BOY, DAD, FACES, GRANDMA, MOM, Pose, Spec, blend, blendFace, bodyOf, carry, crouch, dog, faceAt, gaitAt, hero, hug,
-  idle, lookUp, over, person, shoulderSeat, shouldersParent, shouldersRider, sitPose, stumble, turnHead, wave,
+  idle, lookUp, over, person, shouldersRider, sitPose, stumble, turnHead, wave,
 } from '../kit/people';
 import {bedroll, sparkler, washbasin} from '../kit/people/props';
 import {bus} from '../kit/sets/vehicles';
@@ -296,7 +296,7 @@ export function fireworksShot(F: Frame): void {
     shoulderRide(F, DAD, {x: H_DAD_X, y: yG, h: hD, yaw: 0.5, pose: dadP,
       face: blendFace(FACES.smile, FACES.laugh, 0.6 * glance), t, look: [0.4 - 0.5 * glance, -0.5]},
     BOY_W, {h: BOY_W.h * H_K, yaw: 0.5, pose: shouldersRider(t, 0.25 + 0.75 * up),
-      face: blendFace(FACES.wonder, FACES.laugh, 0.45 * up), t, look: [0.55, -0.6]}, {back: 1, up: 0.7});
+      face: blendFace(FACES.wonder, FACES.laugh, 0.45 * up), t, look: [0.55, -0.6]});
   }));
   fireLight(F, fl, 0.16);
 }

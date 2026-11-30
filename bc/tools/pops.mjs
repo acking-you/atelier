@@ -4,6 +4,9 @@
 // round it): the whole picture over 3x the local median and over 3 levels, or the worst block over
 // 3.5x its local median and over 30 levels. Steps within a frame of a declared cut (the parts'
 // CUTS and part starts) are marked "cut"; everything else is a pop to look at.
+// It also lists holds: while the picture moves (a local median step over 1.5 levels), a step under
+// a third of it is a frame that hardly changed, a stutter in the motion (a time quantised too coarse,
+// a doubled frame); those should not exist outside a cut.
 //
 //   node tools/pops.mjs ../output/draft.mp4 [--t0 S] [--top 20]
 //   (--t0: the --t0 the slice was rendered with; render.mjs starts a slice on the frame
@@ -70,5 +73,14 @@ console.log(`${file}: ${n} frames at ${fps} fps from t=${t0}; ${rows.length} jum
 for (const r of rows.slice(0, Number(a.top || 40))) {
   console.log(`  ${r.cut ? 'cut' : 'POP'}  t ${r.t.toFixed(3)}  mean ${r.mean}  worst block ${r.worst}`);
 }
+const holds = [];
+for (let i = 0; i < mean.length; i++) {
+  const t = t0 + (i + 1) / fps;
+  const m = median(mean, i);
+  if (m > 1.5 && mean[i] < m / 3 && !cutList.some((c) => Math.abs(c - t) <= 2.5 / fps)) {
+    holds.push(`${t.toFixed(3)} (${mean[i].toFixed(2)} of ${m.toFixed(2)})`);
+  }
+}
+console.log(`  ${holds.length} holds in moving picture${holds.length ? ': ' + holds.slice(0, Number(a.top || 40)).join(', ') : ''}`);
 const quiet = mean.slice().sort((x, y) => x - y);
 console.log(`  median step ${quiet[Math.floor(quiet.length / 2)].toFixed(2)} levels, 99th percentile ${quiet[Math.floor(quiet.length * 0.99)].toFixed(2)}`);

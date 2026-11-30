@@ -16,7 +16,7 @@ node tools/still.mjs --t 61.2 --scale 0.5 --out _review/x.png               # on
 node tools/still.mjs --sheet 0:72 --n 24 --cols 6 --out _review/act1.jpg    # a contact sheet
 node tools/still.mjs --proof people_sheet --t 1 --scale 1 --out _review/p.png   # a kit proof (src/proofs/)
 node tools/render.mjs --out ../output/bc-draft.mp4 --draft --audio --t0 60 --t1 80   # a draft slice with sound
-node tools/pops.mjs ../output/bc-draft.mp4 --t0 60                          # jumps that are not declared cuts
+node tools/pops.mjs ../output/bc-draft.mp4 --t0 60                          # jumps outside declared cuts, holds
 node tools/render.mjs --out ../output/buchongfeng-mv.mp4 --audio            # the whole film, final quality
 ```
 

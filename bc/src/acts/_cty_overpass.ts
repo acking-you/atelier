@@ -20,7 +20,7 @@
  *                    the wind rises toward the left, hair and shirts, the lights blooming, to the hit
  */
 import {Cam, Frame} from '../kit/frame';
-import {CX, Pt, clamp, css, hex, lerp, mix, rnd, shade, smoother} from '../kit/core';
+import {CX, Pt, clamp, css, hex, lerp, mix, rnd, shade, smooth, smoother} from '../kit/core';
 import {FACES, Face, Pose, blendFace, gaitAt, idle, kneel, legIK, lookUp, over, person, take} from '../kit/people';
 import {bodyOf} from '../kit/people';
 import {WARM, emit, glowAt} from '../kit/sets/paint';
@@ -144,7 +144,9 @@ export function boyAt(t: number): BoyNow {
 }
 
 /** Two steps backward (the far foot, then the near one), each 0.42 m, the feet planted, the hip
- *  following: legs by IK in the figure's own forward frame (he faces right, moves left). */
+ *  following: legs by IK in the figure's own forward frame (he faces right, moves left). Each foot
+ *  lands on its beat; the hip moves on one ease through both steps, so the body does not stop dead
+ *  between them (the feet's own eases both rest at the middle beat). */
 function stepsBack(t: number, L: number): {dx: number; legs: Partial<Pose>} {
   const step = 0.42 * M;
   const dur = (T_BACK[1] - T_BACK[0]) / 2;
@@ -153,7 +155,8 @@ function stepsBack(t: number, L: number): {dx: number; legs: Partial<Pose>} {
   // feet in world x (relative to the start): left (far) steps first
   const lf = -step * u1 * 2 + 0.06 * M;
   const rf = -step * u2 * 2 - 0.04 * M;
-  const hip = (lf + rf) / 2 + 0.01 * M;
+  // the feet's middle at the start, the middle beat and the end, through one smooth ease
+  const hip = -2 * step * smooth(clamp((t - T_BACK[0]) / (2 * dur))) + 0.02 * M;
   const lift = (u: number) => 0.12 * L * Math.sin(Math.PI * u);
   const hh = 0.97 - 0.03 * (Math.sin(Math.PI * u1) + Math.sin(Math.PI * u2));
   const [lH, lK] = legIK((lf - hip) / L, hh - lift(u1) / L);

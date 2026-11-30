@@ -3,8 +3,7 @@
 import {Frame} from '../kit/frame';
 import {LIGHTS} from '../kit/light';
 import {H, W, css, vgrad} from '../kit/core';
-import {FACES, bodyOf, hero, idle, lieBack, over, person, shoulderSeat, shouldersParent, shouldersRider, DAD,
-  crouch} from '../kit/people';
+import {FACES, hero, idle, lieBack, over, person, crouch} from '../kit/people';
 
 export function draw(F: Frame): void {
   F.light = LIGHTS.afternoon;
@@ -34,25 +33,12 @@ export function draw(F: Frame): void {
     // the lying boy, the near arm raised to the sky: rS tries
     [-1.6, -0.6, 0.6, 1.6].forEach((s, i) => person(F, boy, {x: 1350 + i * 150, y: 300 + (i % 2) * 180, h: 200,
       view: 'side', facing: -1, pose: over(lieBack(t, 0.9), {rS: s, rA: 0.2, rE: 0.3}), face: FACES.peaceful, t}));
-    // row 2: top-down lying (front view, arms out), the shoulder ride with the head drawn again
+    // row 2: top-down lying (front view, arms out); the shoulder ride has its own proof (vil_ride)
     F.ctx.save();
     F.ctx.translate(300, 800);
     F.ctx.rotate(-1.3);
     person(F, boy, {x: 0, y: 160, h: 330, yaw: 0, pose: over(idle(t, 1), {lA: 1.25, rA: 1.1, lE: 0.35, rE: 0.5,
       lS: 0.1, rS: 0.1, lW: 0.18, rW: 0.12}), face: FACES.peaceful, t});
-    F.ctx.restore();
-    const hD = 420;
-    const d = person(F, DAD, {x: 900, y: 1030, h: hD, yaw: 0.85, pose: over(idle(t, 4), shouldersParent()),
-      face: FACES.smile, t});
-    const hB = 300;
-    const seat = shoulderSeat(d.skel.neck, bodyOf(boy.heads, hB));
-    person(F, boy, {x: seat[0], y: seat[1], h: hB, yaw: 0.8, pose: over(shouldersRider(t, 0.8), {lW: 0.4, rW: 0.4}),
-      face: FACES.wonder, t});
-    F.ctx.save();
-    F.ctx.beginPath();
-    F.ctx.arc(d.head[0], d.head[1], d.R * 1.12, 0, Math.PI * 2);
-    F.ctx.clip();
-    person(F, DAD, {x: 900, y: 1030, h: hD, yaw: 0.85, pose: over(idle(t, 4), shouldersParent()), face: FACES.smile, t});
     F.ctx.restore();
     // the crouching hug sizes
     person(F, hero(8, {costume: 'winter'}), {x: 1400, y: 1030, h: 200, yaw: 1.5, pose: idle(t, 1), face: FACES.crying, t});

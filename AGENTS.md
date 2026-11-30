@@ -35,7 +35,7 @@ assets/readme/            images used by the READMEs (four-toolchains.gif: one s
 | Work | Package | Status | Page |
 | --- | --- | --- | --- |
 | 《好想爱这个世界啊》 (华晨宇) | `hx/`, `gx/` | v4 delivered 2026-11-17 | [docs/works/haoxiang.md](docs/works/haoxiang.md) |
-| 《不重逢》 (华晨宇) | `bc/` | v1 rendered 2026-11-30 | [docs/works/buchongfeng.md](docs/works/buchongfeng.md) |
+| 《不重逢》 (华晨宇) | `bc/` | v2 rendered 2026-11-30 | [docs/works/buchongfeng.md](docs/works/buchongfeng.md) |
 
 A new work gets one top-level folder named by a short id (`hx` style), its
 source material under `reference/<slug>/`, and a page in `docs/works/` that

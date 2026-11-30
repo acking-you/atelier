@@ -15,7 +15,9 @@
  *   89.80  exercise   LRC 29 stamp: morning exercises on the beat; the camera pulls back (16)
  *   96.12  shadow     LRC 30 stamp: sunset; the building, dark against the sun from a low lens; its
  *                     shadow sweeps across the court and takes the Teen; the Pal pulls him up into the sun
- *  100.36  bikes      LRC 31 stamp: out of the gate along the river road into the orange light
+ *  100.36  bikes      LRC 31 stamp: from behind and low, the two race down the river road toward the low sun,
+ *                     out of the school building's shadow into the orange light (_sch_bikes)
+ *  103.08  overtake   bar: side on, tracking; he stands on the pedals and passes the Pal (about 104.1)
  *  106.32  lookback   LRC 32 stamp: he brakes and looks back into the lens; focus lines
  *  107.53  exam       bar: the exam hall in June (18); the clock ticks on the beats
  *  111.97  examClose  bar: close on the Teen, sweat, the pen
@@ -31,7 +33,8 @@ import {PART} from '../film/story';
 import {arrive, panelsShot} from './_sch_town';
 import {street} from './_sch_street';
 import {clockShot, dormClose, dormShot, exam, examBell, examClose, studyShot} from './_sch_rooms';
-import {bikes, exerciseShot, flock, lookBack, shadowShot, windowShot} from './_sch_yard';
+import {exerciseShot, flock, shadowShot, windowShot} from './_sch_yard';
+import {bikes, lookBack, overtake} from './_sch_bikes';
 
 export const SPAN: [number, number] = [PART.school[0], PART.school[1]];
 
@@ -45,6 +48,7 @@ const SHOTS: Shot[] = [
   {t0: 89.8, draw: exerciseShot, name: 'exercise'},
   {t0: 96.12, draw: shadowShot, name: 'shadow', enter: {kind: 'dissolve', dur: 0.6}},
   {t0: 100.36, draw: bikes, name: 'bikes'},
+  {t0: 103.0828, draw: overtake, name: 'overtake'},
   {t0: 106.32, draw: lookBack, name: 'lookback'},
   {t0: 107.53, draw: exam, name: 'exam'},
   {t0: 111.97, draw: examClose, name: 'examClose'},

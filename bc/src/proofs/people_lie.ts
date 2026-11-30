@@ -43,7 +43,7 @@ export function draw(F: Frame): void {
     [[0.5, 1180], [1.2, 1650]].forEach(([yaw, x]) => {
       const hD = 440;
       shoulderRide(F, DAD, {x, y: 1040, h: hD, yaw, pose: idle(t, 4), face: FACES.smile, t},
-        BOY, {h: hD * BOY.h / DAD.h, yaw, pose: shouldersRider(t, 0.6), face: FACES.wonder, t}, {back: 1, up: 0.7});
+        BOY, {h: hD * BOY.h / DAD.h, yaw, pose: shouldersRider(t, 0.6), face: FACES.wonder, t});
     });
   });
   void lerp;

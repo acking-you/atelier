@@ -8,35 +8,25 @@
  *   overtime(G)         the same picture at the shot's first frame, for the panel that grows into it
  *   gridShot   243.14   LRC 51: one wall of identical windows; in screentone they become rows of
  *                       identical little figures, then windows again on the hit (246.97)
+ *
+ * The facade up close and the rooms behind its windows are in _cty_cell.
  */
 import {Cam, Frame} from '../kit/frame';
-import {LB_BOT, LB_TOP, Pt, TAU, W, canvas, clamp, css, ctx2d, hex, lerp, mix, rnd, smoother} from '../kit/core';
-import {FACES, Pose, Spec, blend, blendFace, bodyOf, commuter, gaitAt, idle, over, person, typingAt} from '../kit/people';
-import {ROOM_LIGHTS} from '../kit/sets/interiors';
-import {C, Rect, emit, glowAt} from '../kit/sets/paint';
+import {LB_BOT, LB_TOP, Pt, W, canvas, clamp, css, ctx2d, hex, lerp, mix, rnd, smoother} from '../kit/core';
+import {FACES, Spec, bodyOf, commuter, person, typingAt} from '../kit/people';
+import {emit, glowAt} from '../kit/sets/paint';
 import {skyline, tower} from '../kit/sets/city';
 import {sky, world} from '../kit/world';
 import {screentone} from '../kit/fx';
 import type {Clock} from '../film/shots';
 import {CITY_NIGHT, MAN_DESK, win} from './_cty_common';
+import {HERO, OFFICE_IN, ST, officeCell, wallDepth, winRect} from './_cty_cell';
 
 const LENS = 1500; // px per metre at 1 m
 const M = 100;
-// the Man's tower: 34 floors of 13 glass bays; his window is column 6, floor 9 from the top
-const HERO = {seed: 2, floors: 34, cols: 13, bay: 2.6, floorH: 3.6, i: 6, j: 9};
-const HERO_H = (HERO.floors * HERO.floorH + 1.5) * M;
-const winRect = (i: number, j: number): Rect => ({
-  x: 0.6 * M + i * HERO.bay * M + 0.06 * M,
-  y: -HERO_H + 1.5 * M + j * HERO.floorH * M + 0.35 * M,
-  w: HERO.bay * M - 0.12 * M,
-  h: HERO.floorH * M - 0.9 * M,
-});
 const HW = winRect(HERO.i, HERO.j);
 const HX = HW.x + HW.w / 2;
 const HY = HW.y + HW.h / 2;
-
-/** The office seen through the glass at night (the room's own light: cool tubes). */
-const OFFICE_IN = {...ROOM_LIGHTS.office, key: hex('#E2EEF8'), shade: hex('#3A4664'), front: 0.65, sunX: 0.3};
 
 // the camera: distance from the hero facade (m) and the axis point, through the shot
 const T0 = 236.416;
@@ -78,8 +68,6 @@ export function standsShot(F: Frame, s: Clock): void {
   void s;
 }
 
-/** The Man's times in the stands shot. */
-const ST = {see: 256.42, lean: 257.0, up: 257.53, turn: 258.08, run: 258.5};
 
 function drawTowers(F: Frame, t: number, cam: {C: number; x: number; y: number}): void {
   F.light = CITY_NIGHT;
@@ -117,263 +105,12 @@ function drawTowers(F: Frame, t: number, cam: {C: number; x: number; y: number})
         if (a <= 0.01) continue;
         officeCell(F, r, i * 37 + j * 11, t, man, a, {ax: cam.x, ay: cam.y, C: cam.C}, i, j);
       }
+      wallDepth(F, {ax: cam.x, ay: cam.y, C: cam.C});
     }
   });
-}
-
-/** The camera as an office cell needs it: the axis point on the facade and the distance (m). */
-interface View {ax: number; ay: number; C: number}
-
-/** One lit office window from outside, close: the open-plan floor behind the glass in its own cool
- *  light, drawn in depth (each plane at D metres behind the glass is scaled about the camera's axis
- *  by C / (C + D), so the room's perspective changes as the camera pulls back). A worker sits side on
- *  at a desk that runs along the window, typing on the beat, the monitor's glow on the face; rows of
- *  desks and tubes go back into the room. The Man's desk has the takeaway gone cold. */
-function officeCell(F: Frame, r: Rect, seed: number, t: number, man: boolean, alpha: number, v: View, ci = -1, cj = -1): void {
-  const c = F.ctx;
-  const L = F.light;
-  const m = M;
-  const floorY = r.y + r.h + 0.35 * m; // the sill is 0.35 m above the floor
-  const ceilY = floorY - 2.95 * m;
-  const kD = (D: number) => v.C / (v.C + D);
-  const q = (x: number, y: number, D: number): Pt => [v.ax + (x - v.ax) * kD(D), v.ay + (y - v.ay) * kD(D)];
-  const at = (D: number, fn: () => void) => {
-    c.save();
-    c.translate(v.ax, v.ay);
-    c.scale(kD(D), kD(D));
-    c.translate(-v.ax, -v.ay);
-    fn();
-    c.restore();
-  };
-  const quad = (a: Pt, b: Pt, cc: Pt, d: Pt, fill: string | CanvasGradient) => {
-    c.fillStyle = fill;
-    c.beginPath();
-    c.moveTo(a[0], a[1]);
-    c.lineTo(b[0], b[1]);
-    c.lineTo(cc[0], cc[1]);
-    c.lineTo(d[0], d[1]);
-    c.closePath();
-    c.fill();
-  };
-  /** A horizontal plane at height y between depths D0 and D1. */
-  const plane = (x0: number, x1: number, y: number, D0: number, D1: number, fill: string | CanvasGradient) =>
-    quad(q(x0, y, D0), q(x1, y, D0), q(x1, y, D1), q(x0, y, D1), fill);
-  const flip = man ? 1 : rnd(seed, 1) < 0.55 ? 1 : -1; // which way the worker faces along the window
-  const X0 = r.x - 4 * m;
-  const X1 = r.x + r.w + 4 * m;
-  const DB = 8; // the back wall
-  c.save();
-  c.beginPath();
-  c.rect(r.x, r.y, r.w, r.h);
-  c.clip();
-  c.globalAlpha = alpha;
-  F.light = OFFICE_IN;
-  const room = emit(F, hex('#DCEAF2'));
-  const deep = hex('#1C2436');
-  const tone = (k: number, a = 1) => css(mix(room, deep, k), a);
-  // the back wall (a door, a whiteboard of marks), the ceiling bright near the tubes, the carpet
-  at(DB, () => {
-    c.fillStyle = tone(0.58);
-    c.fillRect(X0, ceilY, X1 - X0, floorY - ceilY);
-    c.fillStyle = tone(0.7);
-    c.fillRect(X0, floorY - 1.0 * m, X1 - X0, 1.0 * m);
-    c.fillStyle = tone(0.75);
-    c.fillRect(r.x + r.w * rnd(seed, 2), floorY - 2.1 * m, 0.9 * m, 2.1 * m);
-    const wx = r.x + r.w * (0.2 + 0.6 * rnd(seed, 3));
-    c.fillStyle = tone(0.3);
-    c.fillRect(wx, floorY - 2.0 * m, 1.6 * m, 0.9 * m);
-    c.fillStyle = tone(0.7, 0.5);
-    for (let k = 0; k < 4; k++) c.fillRect(wx + 0.15 * m, floorY - (1.85 - 0.18 * k) * m, (0.5 + 0.8 * rnd(k, seed + 4)) * m, 0.04 * m);
-  });
-  const cg = c.createLinearGradient(0, q(0, ceilY, 0)[1], 0, q(0, ceilY, DB)[1]);
-  cg.addColorStop(0, tone(0.12));
-  cg.addColorStop(1, tone(0.5));
-  plane(X0, X1, ceilY, 0, DB, cg);
-  const fg = c.createLinearGradient(0, q(0, floorY, DB)[1], 0, q(0, floorY, 0)[1]);
-  fg.addColorStop(0, tone(0.72));
-  fg.addColorStop(1, tone(0.86));
-  plane(X0, X1, floorY, 0, DB, fg);
-  // the tubes: three rows going back, each with its pool of light
-  for (const [ri, D] of [[0, 1.4], [1, 3.6], [2, 5.8]] as const) {
-    for (let k = -1; k <= 1; k++) {
-      const xt = r.x + r.w * (0.5 + 0.1 * (rnd(seed + ri, 5) - 0.5)) + k * 3.2 * m;
-      plane(xt - 0.65 * m, xt + 0.65 * m, ceilY + 0.02 * m, D - 0.09, D + 0.09, css(mix(room, [1, 1, 1], 0.8)));
-      const p = q(xt, ceilY + 0.3 * m, D);
-      glowAt(c, p[0], p[1], 1.3 * m * kD(D), room, 0.22 * alpha, 0.5);
-    }
-  }
-  // rows of desks further back: partitions, the glow of screens, a few heads still there
-  const sc = emit(F, hex('#A6D2F6'));
-  for (const [ri, D] of [[0, 5.4], [1, 3.4]] as const) {
-    at(D, () => {
-      const top = floorY - 1.12 * m;
-      c.fillStyle = tone(0.62 - 0.08 * ri);
-      c.fillRect(X0, top, X1 - X0, 0.36 * m);
-      c.fillStyle = tone(0.8 - 0.06 * ri);
-      c.fillRect(X0, top + 0.36 * m, X1 - X0, 0.76 * m);
-      for (let k = 0; k < 7; k++) {
-        const x = r.x + (k - 2) * 1.5 * m + 0.8 * m * rnd(k + ri * 9, seed + 6);
-        if (rnd(k + ri * 9, seed + 7) < 0.35) continue;
-        c.fillStyle = css(sc, 0.8);
-        c.fillRect(x, top - 0.36 * m, 0.5 * m, 0.32 * m);
-        glowAt(c, x + 0.25 * m, top - 0.2 * m, 0.7 * m, sc, 0.18 * alpha);
-        if (rnd(k + ri * 9, seed + 8) < 0.5) {
-          c.fillStyle = tone(0.88);
-          c.beginPath();
-          c.ellipse(x + 0.65 * m, top - 0.12 * m, 0.11 * m, 0.13 * m, 0, 0, TAU);
-          c.fill();
-          c.fillRect(x + 0.45 * m, top, 0.4 * m, 0.2 * m);
-        }
-      }
-    });
-  }
-  // the worker's desk runs along the window: its top (seen from a little above), its front edge
-  const sx = r.x + r.w * (man ? 0.34 : 0.3 + 0.4 * rnd(seed, 9)) + (flip < 0 ? 0.3 * m : 0);
-  const deskY = floorY - 0.74 * m;
-  const ends = [sx + flip * 0.28 * m, sx + flip * 2.4 * m];
-  const xa = Math.min(ends[0], ends[1]);
-  const xb = Math.max(ends[0], ends[1]);
-  const desk = mix(hex('#D4D2CC'), deep, 0.3);
-  plane(xa, xb, deskY, 0.45, 1.35, css(emit(F, desk)));
-  at(0.45, () => {
-    c.fillStyle = css(mix(desk, deep, 0.55));
-    c.fillRect(xa, deskY, xb - xa, 0.05 * m);
-    c.fillStyle = css(mix(desk, deep, 0.75));
-    c.fillRect(xa, deskY + 0.05 * m, xb - xa, 0.69 * m);
-  });
-  // the monitor side on, on its stand: its screen faces the worker, so only a sliver of light shows
-  const mx = sx + flip * 0.86 * m;
-  const scr = emit(F, hex('#BFE0FF'));
-  at(0.9, () => {
-    c.fillStyle = css(hex('#20242E'));
-    c.fillRect(mx - 0.03 * m, deskY - 0.16 * m, 0.06 * m, 0.16 * m);
-    c.fillRect(mx - 0.14 * m, deskY - 0.02 * m, 0.28 * m, 0.02 * m);
-  });
-  quad(q(mx, deskY - 0.13 * m, 0.62), q(mx, deskY - 0.13 * m, 1.18), q(mx, deskY - 0.5 * m, 1.18), q(mx, deskY - 0.5 * m, 0.62),
-    css(hex('#1A1E28')));
-  at(0.9, () => {
-    const w = 0.035 * m;
-    c.fillStyle = css(scr, 0.9);
-    c.fillRect(flip > 0 ? mx - 0.03 * m - w : mx + 0.03 * m, deskY - 0.48 * m, w, 0.33 * m);
-  });
-  const gp = q(mx - flip * 0.25 * m, deskY - 0.3 * m, 0.9);
-  glowAt(c, gp[0], gp[1], 0.9 * m * kD(0.9), scr, 0.35 * alpha);
-  // the chair behind the worker, then the worker typing (the Man stops, sits back and looks out)
-  const empty = !man && rnd(seed, 10) < 0.12;
-  const spec = man ? MAN_DESK : commuter(300 + seed, 3);
-  const seatY = floorY - 0.47 * m;
-  // the Man running off along the aisle behind the desks, through his window and the next
-  const heroSx = winRect(HERO.i, HERO.j).x + winRect(HERO.i, HERO.j).w * 0.34;
-  if (cj === HERO.j && (ci === HERO.i || ci === HERO.i - 1) && t >= ST.turn) {
-    at(lerp(0.95, 1.6, win(t, ST.turn, ST.run + 0.25)), () => runner(F, heroSx, floorY, t));
-  }
-  const roll = man ? -0.38 * m * win(t, ST.up + 0.05, ST.up + 0.5) : 0;
-  at(1.05, () => {
-    const bx = sx - flip * 0.3 * m + roll;
-    c.fillStyle = css(hex('#262A34'));
-    c.beginPath();
-    c.roundRect(bx - 0.07 * m, seatY - 0.62 * m, 0.14 * m, 0.6 * m, 0.05 * m);
-    c.fill();
-    c.fillRect(sx + roll - 0.28 * m, seatY, 0.56 * m, 0.07 * m);
-    c.fillRect(sx + roll - 0.025 * m, seatY + 0.07 * m, 0.05 * m, 0.34 * m);
-    c.fillRect(sx + roll - 0.3 * m, floorY - 0.06 * m, 0.6 * m, 0.04 * m);
-    if (empty) {
-      // a jacket left over the chair's back
-      c.fillStyle = css(mix(hex('#3A4458'), deep, 0.3));
-      c.beginPath();
-      c.roundRect(bx - 0.12 * m, seatY - 0.6 * m, 0.24 * m, 0.48 * m, 0.08 * m);
-      c.fill();
-    }
-  });
-  if (!empty && !(man && t >= ST.turn)) {
-    at(0.95, () => {
-      const back = man ? win(t, 237.55, 238.2) : 0;
-      const lookOut = man ? win(t, 237.9, 238.8) : 0;
-      // the hands on the keyboard (drawn first, in the worker's plane)
-      const h = (spec.h / 210) * m;
-      const yaw = flip * (Math.PI / 2 - 0.42);
-      const key: Pt = [sx + flip * 0.4 * m, deskY - 0.03 * m];
-      c.fillStyle = css(hex('#2C303A'));
-      c.fillRect(key[0] - 0.13 * m, deskY - 0.025 * m, 0.26 * m, 0.025 * m);
-      let pose = typingAt(bodyOf(spec.heads, h, spec.build ?? 1, spec.headScale ?? 1), t, sx, seatY, yaw, key, seed);
-      if (back > 0) {
-        pose = over(pose, {lean: lerp(0.26, -0.04, back), tilt: lerp(0.16, 0.02, back), lS: lerp(0.95, 0.5, back),
-          rS: lerp(0.95, 0.45, back), lE: lerp(0.9, 1.3, back), rE: lerp(0.9, 1.2, back), turn: -0.75 * lookOut * flip}, 1);
-      }
-      let face = man ? blendFace({...FACES.tired, lid: 0.8, open: 0.55}, FACES.wistful, lookOut) : FACES.tired;
-      let y = seatY;
-      let yw = yaw;
-      if (man && t >= ST.see) {
-        // he has seen the Boy: still, looking down; leans in, stands, the chair rolls back
-        const lean = win(t, ST.lean, ST.up);
-        const up = win(t, ST.up, ST.turn);
-        pose = over(pose, {tilt: 0.3 - 0.2 * lean, turn: -0.7 * (1 - up), lean: lerp(-0.04, 0.32, lean)}, 1);
-        const stand: Pose = over(idle(t, 3, 0.3), {lean: lerp(0.3, 0.05, up), tilt: 0.12, turn: -0.4}, 1);
-        pose = blend(pose, stand, up);
-        y = lerp(seatY, floorY, up);
-        yw = lerp(yaw, 0.35, up);
-        face = blendFace({...FACES.surprised, mouth: 0.15}, {...FACES.determined, open: 1}, lean);
-      }
-      const a = person(F, spec, {x: sx, y, h, yaw: yw, pose, t, face,
-        look: [0.15 * flip * (1 - lookOut), 0.3 * (1 - lookOut)]});
-      glowAt(c, a.head[0] + flip * a.R * 0.6, a.head[1] + a.R * 0.3, a.R * 2.2, scr, 0.32 * alpha);
-    });
-  }
-  // a cup, and on the Man's desk the takeaway gone cold (an open box, chopsticks)
-  at(0.8, () => {
-    const cx = sx + flip * (man ? 1.45 : 1.3 + 0.6 * rnd(seed, 11)) * m;
-    if (man) {
-      const bw = 0.26 * m;
-      c.fillStyle = css(mix(hex('#F2F0EA'), deep, 0.25));
-      c.beginPath();
-      c.moveTo(cx - bw / 2, deskY);
-      c.lineTo(cx - bw * 0.6, deskY - 0.13 * m);
-      c.lineTo(cx + bw * 0.6, deskY - 0.13 * m);
-      c.lineTo(cx + bw / 2, deskY);
-      c.fill();
-      c.fillStyle = css(mix(hex('#C8352B'), deep, 0.35));
-      c.fillRect(cx - bw * 0.3, deskY - 0.085 * m, bw * 0.6, 0.025 * m);
-      c.strokeStyle = css(mix(hex('#D8B888'), deep, 0.25));
-      c.lineWidth = Math.max(1 / F.px(), 0.012 * m);
-      c.beginPath();
-      c.moveTo(cx - bw * 0.7, deskY - 0.16 * m);
-      c.lineTo(cx + bw * 0.75, deskY - 0.12 * m);
-      c.moveTo(cx - bw * 0.62, deskY - 0.19 * m);
-      c.lineTo(cx + bw * 0.8, deskY - 0.14 * m);
-      c.stroke();
-    } else if (rnd(seed, 12) < 0.6) {
-      c.fillStyle = css(mix(hex(rnd(seed, 13) < 0.5 ? '#E8E4DA' : '#C84A3A'), deep, 0.3));
-      c.fillRect(cx, deskY - 0.11 * m, 0.08 * m, 0.11 * m);
-    }
-  });
-  F.light = L;
-  // the glass: the city's lights faint in it, a soft sheen
-  c.globalCompositeOperation = 'screen';
-  c.fillStyle = css(L.upper, 0.18);
-  c.beginPath();
-  c.moveTo(r.x + r.w * 0.62, r.y);
-  c.lineTo(r.x + r.w * 0.86, r.y);
-  c.lineTo(r.x + r.w * 0.4, r.y + r.h);
-  c.lineTo(r.x + r.w * 0.16, r.y + r.h);
-  c.fill();
-  for (let k = 0; k < 6; k++) {
-    glowAt(c, r.x + r.w * rnd(k, seed + 5), r.y + r.h * rnd(k, seed + 6), 0.06 * m, hex('#FFD9A0'), 0.25);
-  }
-  c.restore();
 }
 
 // ---- the grid: windows into identical figures --------------------------------------------------------
-/** The Man turning from his desk and running off to the left along the aisle (in the plane he
- *  is drawn in by the caller): a step back, then a run that leaves the window and crosses the next. */
-function runner(F: Frame, x0: number, floorY: number, t: number): void {
-  const h = (MAN_DESK.h / 210) * M;
-  const g = gaitAt(t, {t0: ST.run, x0, h, heads: MAN_DESK.heads, dir: -1, onBeat: true,
-    keys: [[ST.run, 0], [ST.run + 0.12, 60], [ST.run + 0.5, 520]]});
-  const turn = win(t, ST.turn, ST.run + 0.15);
-  person(F, MAN_DESK, {x: g.x, y: floorY, h, yaw: lerp(0.35, -Math.PI / 2 - 0.35, turn), pose: over(g.pose, {lean: g.pose.lean + 0.1 * turn}, 1),
-    t, sway: g.sway, face: {...FACES.determined, open: 1}});
-}
-
 const BAY = 2.6 * M;
 const FLOOR = 3.6 * M;
 const G_T0 = 243.14;
