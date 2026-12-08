@@ -1,0 +1,11 @@
+{
+ "assets": {
+  "bird_fly": {
+   "kind": "strip",
+   "people": false,
+   "n": 8,
+   "rows": 2,
+   "prompt": "Eight drawings of one small wild bird flying to the LEFT, seen from the side and a little from below, for hand-drawn animation: a plain small songbird of the fields (a compact body, a short pointed beak at the left end, a short tail at the right, no long neck, no long legs: the feet tucked away), all of it in ONE dark colour, a deep violet-brown, as a bird is seen against a low morning sun, with one slightly lighter tone on the upper edge of its wings and back and no other detail: no eye highlight, no feather lines. The eight drawings are ONE complete beat of its wings, in even steps: 1 the wings raised high above its back, their tips together; 2 coming down, half raised; 3 level, spread wide to both sides (the near wing toward us, large; the far wing behind it, smaller); 4 below level, sweeping down; 5 fully down under its body, the tips nearly together; 6 coming up again, folded a little at the wrist, close to the body; 7 half raised, opening; 8 almost fully raised, leading back into the first. The body, the head and the tail stay exactly the same size and shape in all eight; only the wings move. The wings are broad and pointed, each a full, clear shape, never a thin line. All eight at exactly the same size, the bird with its wings spread filling most of its drawing's width; each drawing separate, with clear space around it."
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "assets": {
+  "leg_man": {
+   "kind": "strip",
+   "n": 1,
+   "rows": 1,
+   "anchor": "origin",
+   "who": ["man"],
+   "refs": [
+    {
+     "id": "walk3_man_00",
+     "as": "the young man whose leg this is: the same dark charcoal-brown trousers, the same dark leather shoe, the same line and the same flat colours"
+    }
+   ],
+   "prompt": "One drawing of the young man's leg by itself, and nothing else of him: one single leg, from the top of the trouser leg at the hip down to the shoe. At the top the trouser leg ends in a plain, smoothly rounded top, as if cut off just below the belt: no belt, no waistband, no shirt, no body. The leg is perfectly straight and perfectly vertical, the knee neither bent nor locked back, seen exactly from the side, with the toe of the shoe pointing to the LEFT. Plain straight trousers in his dark charcoal-brown, one soft shadow tone along the back of the leg and at most one quiet crease line; the trouser hem rests on the top of the shoe. Below it his dark leather shoe stands flat on the ground, seen from the side: a rounded toe on the left, a low heel on the right, a flat sole along the bottom, the laces only hinted. Drawn large, about 85 percent of the picture's height, centred, with a clean outline of even weight. Only one leg: no second leg behind it, no body, no belt, no ground line, no cast shadow. Lit by soft, even daylight from the upper left; plain colours."
+  }
+ }
+}

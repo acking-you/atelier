@@ -1,0 +1,22 @@
+{
+ "assets": {
+  "man_turn": {
+   "kind": "strip",
+   "n": 8,
+   "rows": 2,
+   "anchor": "feet",
+   "who": ["man"],
+   "refs": [
+    {
+     "id": "fd_m16",
+     "as": "this same young man seen from behind, standing in the field with the straw hat with the red band on his head and both arms down: the FIRST drawing is this figure seen straight from behind, and every drawing keeps his clothes, his hat, his colours and his size"
+    },
+    {
+     "id": "walk3_man_00",
+     "as": "this same young man seen exactly in profile (ignore that one shoe is red there: both his shoes are dark brown); that drawing faces LEFT and has no arms: the LAST drawing is him with these same proportions (head size, leg length, height) but facing RIGHT, standing still with both arms hanging at his sides"
+    }
+   ],
+   "prompt": "Eight drawings of the young man (twenty-five: untidy brown hair under the straw hat with the red band, thin glasses, light-blue shirt with the sleeves rolled up to the elbows, a dark lanyard round his neck with a white card on his chest, dark charcoal trousers, dark brown shoes), turning slowly on the spot from a back view to a profile facing RIGHT, one moment after another, the turn spread evenly over the eight drawings so that each is a little further round than the one before and no two are alike. Read in order: (1) seen straight from behind, standing upright and relaxed, feet a little apart, both arms hanging loosely at his sides, hands empty, looking ahead; (2) only his head begins to turn toward our right: the edge of his cheek and the rim of his glasses just show at the right side of his head; shoulders, body, arms and feet exactly as in 1; (3) his head turned well toward our right, so that we see most of his face in profile (the tip of his nose, his glasses, his ear), and his shoulders begin to follow; his weight shifts onto his left foot; (4) his whole body turned about a third of the way round, his right foot lifted a little off the ground, its toe pivoting outward to our right; (5) his body turned half way: a three-quarter view from behind, his left shoulder nearer to us, his right foot set down again pointing to our right; (6) turned about three quarters of the way, his weight now on the right foot, his left foot lifting and coming round; (7) almost in profile, his left foot arriving beside the right, his arms settling at his sides; (8) exactly in profile facing RIGHT: standing upright and relaxed, feet together, both arms hanging at his sides with the hands loose, looking calmly ahead to the right. The head leads the turn, the shoulders follow, the hips and feet come last; his arms always hang naturally with a slight bend at the elbow, never stiff, and never come anywhere near his head. Every drawing at exactly the same size and height, the hat always on his head, nothing in his hands, both feet planted on the row's ground line except the one foot lifted in 4 and 6. Natural proportions exactly as on the model sheet, not a big-headed cartoon; hands and feet drawn simply but correctly; exactly two arms and two legs. Lit by soft, even daylight from the upper left; plain colours, no cast shadows."
+  }
+ }
+}

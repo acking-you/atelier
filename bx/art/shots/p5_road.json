@@ -1,0 +1,169 @@
+{
+ "shots": {
+  "road_dawn": {
+   "t0": 3,
+   "t1": 9.75,
+   "tail": 1,
+   "first": "road_dawn_a",
+   "last": "road_dawn_b",
+   "camera": "The camera tilts down slowly and steadily from the sky to the rice fields below, easing in at the start and easing to rest at the end; it does not pan or zoom.",
+   "say": "Before sunrise. At first the camera holds on the sky, its pink-lit clouds drifting very slowly; from <3.4>s it tilts down, gently gathering speed, past the low clouds and the glowing horizon, and by <9.75>s it comes to rest on the rice fields: the ridge path running straight away from the bottom middle, the willows at the left, the big round tree at the right, thin mist over the far fields. As the field comes into view the young rice sways softly in the wind in slow waves, the water glimmers, and a thin column of chimney smoke rises far off. No people and no birds."
+  },
+  "road_sta": {
+   "t0": 127.527,
+   "t1": 131.97,
+   "tail": 0.1,
+   "first": "road_sta_a",
+   "last": "road_sta_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "A small station in the late-summer afternoon sun. The green train is already rolling and pulls away to the right along its rails, gathering speed, its wheels turning on the rails; it never leaves the rails and keeps its size. The young man in the olive hoodie rides in the last carriage: he stays inside it, framed by his window, waving to the grandmother with one hand and smiling as his window carries him to the right, and at about <129.6>s his window passes out of the picture at the right. The grandmother in the blue flowered jacket stands on the same spot on the platform, waving with her raised right arm and turning her head to follow his window; her left arm stays down at her side. The end of the last carriage passes out of the picture at the right at <131.3>s, and the empty track and the fields beyond it lie open in the low gold sun; she lowers her right arm and lays her hand on her chest, looking after the train. Her feet do not move. The lamp post stays where it is."
+  },
+  "road_win": {
+   "t0": 131.97,
+   "t1": 137.29,
+   "tail": 0.1,
+   "first": "road_win_a",
+   "last": "road_win_b",
+   "camera": "The camera is locked off inside the carriage and does not move; only the view through the window moves.",
+   "say": "Inside the moving train on a late-summer afternoon. Through the window the country slides steadily past from right to left: the near grass fast, the rice paddies slower, the far trees and village roofs slowest; the green rice ripples in the wind. Out in the rice the small boy in the straw hat runs to the left along a raised earth ridge, holding his hat on with one hand, in a warm glow of his own; he runs a little faster than the field drifts, crosses the window from right to left and runs out of it at its left edge at about <135.6>s. The young man in the olive hoodie sits on his seat and watches him; at <133.1>s he leans toward the glass, and at <133.8>s he lays his left hand flat on the glass and keeps it there; he does not call out. At about <136.3>s a grassy cutting slope rises close beside the train and rushes past, filling the lower part of the window. The carriage, the table, the thermos and the oranges do not move; he stays seated, his feet on the floor."
+  },
+  "road_tun_1": {
+   "t0": 137.29,
+   "t1": 140.39,
+   "tail": 0,
+   "first": "road_tun_a",
+   "last": "road_tun_m",
+   "camera": "The camera is locked off inside the carriage and does not move.",
+   "say": "Inside the carriage in a dark tunnel, in dim, steady warm lamp light. The window is black glass. In the glass the faint reflection of the small boy in the straw hat looks back at the young man, softly glowing; at <138.65>s it fades and becomes the young man's own faint reflection, with his glasses. The young man in the olive hoodie sits on his seat looking into the glass; at <139.4>s he leans toward the window, and at <140.3>s he lays his left hand flat on the glass, quietly. He stays seated; nothing else moves."
+  },
+  "road_tun_2": {
+   "t0": 140.39,
+   "t1": 147.527,
+   "tail": 0.1,
+   "first": "road_tun_m",
+   "last": "road_tun_b",
+   "camera": "The camera is locked off inside the carriage and does not move.",
+   "say": "Inside the carriage in the dark tunnel, in dim, steady warm lamp light. The young man in the olive hoodie keeps his left hand flat on the black glass, looking at his own faint reflection, breathing slowly; he stays seated and nothing else moves. At <144.75>s he lowers his head and his eyes, his hand still on the glass. From <146.3>s the end of the tunnel comes: pale daylight grows in the glass and floods into the carriage, washing everything brighter and paler, until the window is a glowing white."
+  },
+  "road_op": {
+   "t0": 278.083,
+   "t1": 280.858,
+   "tail": 0.76,
+   "first": "road_op_a",
+   "camera": "The camera starts wide and moves in toward the two as they run down the stair, then tracks to the left beside them at their pace, side on. The camera never cuts or jumps, and the place stays the same place throughout: nothing in the background changes except by sliding past.",
+   "say": "A city footbridge at night after rain. On <278.083>s the bareheaded boy in the yellow T-shirt, in a warm glow of his own, skips away to the left, laughing, a game of tag, and runs along the walkway to the top of the stair; at <278.6>s the man in the light-blue shirt, laughing too, jogs after him to play along, the straw hat swinging in his right hand. The boy trots down the stair holding the handrail, every foot landing on a step, the man following; at <280.3>s the boy reaches the wet pavement at the bottom and runs on to the left, the man two strides behind. They run in side view to the left, their feet striking the ground and pushing off; nobody slides. The bridge, the stair and the towers stay as painted; the lamps' reflections shimmer on the wet ground."
+  },
+  "road_gk": {
+   "t0": 280.26,
+   "t1": 283.08,
+   "tail": 0.2,
+   "first": "road_gk_a",
+   "camera": "The camera tracks to the left beside them at their pace, side on, at their hip height. The camera never cuts or jumps, and the place stays the same place throughout: nothing in the background changes except by sliding past.",
+   "say": "An avenue of golden ginkgo trees at dusk. The bareheaded boy in the yellow T-shirt and the man in the light-blue shirt run to the left, side on, at a steady pace from the first moment to the last; the camera tracks with them, so they stay in the same places in the picture while the thick trunks, the lawn and the campus buildings slide past to the right, the nearer the faster. The boy runs light and bounding, laughing, in a warm glow of his own, his steps quicker than the man's; the man runs heavily, leaning forward, mouth open, the straw hat swinging in his right hand, and stays the same distance behind him. Every foot strikes the ground under the body and pushes off; nobody slides, nobody turns round. The fallen leaves lie still on the path."
+  },
+  "road_sc": {
+   "t0": 282.98,
+   "t1": 285.302,
+   "tail": 0.94,
+   "first": "road_sc_a",
+   "camera": "The camera tracks to the left beside them at their pace, side on, at their hip height. The camera never cuts or jumps, and the place stays the same place throughout: nothing in the background changes except by sliding past.",
+   "say": "A county-town school on a bright afternoon. The bareheaded boy in the yellow T-shirt and the man in the light-blue shirt run to the left, side on, at a steady pace from the first moment to the last; the camera tracks with them, so they stay in the same places in the picture while the wall, its railings, the gate and the school building slide past to the right, the nearer the faster. The boy runs light and bounding, laughing, in a warm glow of his own, his steps quicker than the man's; the man runs heavily, leaning forward, mouth open, the straw hat swinging in his right hand, and stays the same distance behind him. Every foot strikes the ground under the body and pushes off; nobody slides, nobody turns round."
+  },
+  "road_vr": {
+   "t0": 284.56,
+   "t1": 288.36,
+   "tail": 0.1,
+   "first": "road_vr_a",
+   "camera": "The camera tracks to the left beside them at their pace, side on, at their hip height. The camera never cuts or jumps, and the place stays the same place throughout: nothing in the background changes except by sliding past.",
+   "say": "The village road in the early morning. The bareheaded boy in the yellow T-shirt and the man in the light-blue shirt run to the left, side on, at a steady pace from the first moment to the last; the camera tracks with them, so they stay in the same places in the picture while the grass verge, the paddies and the ridge paths slide past to the right, the nearer the faster. The boy runs light and bounding, laughing, in a warm glow of his own, his steps quicker than the man's; the man runs heavily, leaning forward, mouth open, the straw hat swinging in his right hand, and stays the same distance behind him. Every foot strikes the ground under the body and pushes off; nobody slides, nobody turns round. The far hills barely move. The young rice sways in the wind in slow waves and the water glitters."
+  },
+  "road_p1": {
+   "t0": 288.36,
+   "t1": 291.46,
+   "tail": 0,
+   "first": "@road_vr",
+   "camera": "The camera tracks to the left with the man, slows down with him and comes to rest as he stops; from then on it does not move. The camera never cuts or jumps, and the place stays the same place throughout: nothing in the background changes except by sliding past.",
+   "say": "The village road in the early morning. The man in the light-blue shirt runs on to the left, but from <289.25>s he slows: a last long stride, a braking step, and at <290.15>s he stops just short of the foot of a ridge path and bends forward, both hands on his knees, the straw hat at his right knee, his shoulders heaving, his head lifted to look along the path. The bareheaded boy in the yellow T-shirt runs on ahead; at <289.45>s he turns off the road onto the ridge path and runs away along it into the paddies, away from the camera, getting smaller, in a warm glow of his own. After he stops, the man's feet do not move. The young rice sways in the wind in slow waves and the water glitters."
+  },
+  "road_p2": {
+   "t0": 291.46,
+   "t1": 296.42,
+   "tail": 0.1,
+   "first": "@road_p1",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The man in the light-blue shirt stays bent over with his hands on his knees, heaving for breath, the hat in his right hand; at <293.85>s he slowly straightens up and stands, breathing deeply, the hat hanging from his hand, and turns his head and shoulders toward the path to look along it after the boy. His feet do not move from the spot. Far out on the ridge path the small boy runs on away from the camera toward the far end of the paddies, smaller and smaller, still running. The young rice sways in the wind in slow waves and the water glitters."
+  },
+  "road_q": {
+   "t0": 296.42,
+   "t1": 303.08,
+   "tail": 0.1,
+   "first": "road_q_a",
+   "last": "road_q_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Just after sunrise in the rice field, seen from behind the man. The man in the light-blue shirt stands on the spot with his back to us, breathing deeply, his shoulders rising and falling slowly, the straw hat hanging from his right hand; he does not turn and his feet do not move. Down the ridge path in front of him the bareheaded boy in the yellow T-shirt runs away from us toward the low sun at a steady pace, getting smaller, in a warm glow of his own. The young rice sways in the wind in slow waves and the water glitters. The mist drifts and the chimney smoke rises far off."
+  },
+  "road_r": {
+   "t0": 303.08,
+   "t1": 305.31,
+   "tail": 0.1,
+   "first": "road_r_a",
+   "last": "road_r_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The rice field just after sunrise. The bareheaded boy in the yellow T-shirt runs away from us along the ridge path toward the sun, in a warm glow of his own; he slows, and at <304.6>s he stops on the path and stands still, his back to us, looking at the sun. The young rice sways in the wind in slow waves and the water glitters. The chimney smoke rises far off."
+  },
+  "road_s": {
+   "t0": 305.31,
+   "t1": 309.75,
+   "tail": 0.1,
+   "first": "road_s_a",
+   "last": "road_s_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Close to the boy against the rising sun. The bareheaded boy in the yellow T-shirt stands on the ridge path with his back to us; at <305.6>s he turns round to face us, and from <306.2>s he waves to us with his whole raised arm, big waves from side to side, with a huge smile; at <308.4>s he throws both arms up high above his head; at <309.0>s he lowers them, and at <309.2>s he turns away again toward the sun, leaning forward, about to run. Apart from the steps of his turns his feet stay on the same spot of the path. The young rice sways in the wind on both sides, the water glitters and his hair moves in the breeze."
+  },
+  "road_t": {
+   "t0": 309.75,
+   "t1": 314.3,
+   "tail": 0.1,
+   "first": "road_r_b",
+   "last": "road_t_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The rice field just after sunrise. The bareheaded boy in the yellow T-shirt stands on the ridge path with his back to us; at <310.05>s he runs off along the path toward the low sun, getting smaller, and as he nears the bright light under the sun he fades into it and is gone by <312.0>s. Then the path lies empty in the gold light. The young rice sways in the wind in slow waves and the water glitters."
+  },
+  "road_u1": {
+   "t0": 314.3,
+   "t1": 319.8,
+   "tail": 0,
+   "first": "road_u_a",
+   "last": "road_u_m",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Low in the rice field in the morning. The man in the light-blue shirt stands in the young rice in the left third of the picture, holding the boy's straw hat in both hands in front of his chest and looking down at it. At <315.15>s he turns the hat slowly in his hands; at <318.0>s he lifts it with both hands; at <318.64>s he puts it on his head (it is too small for him and sits high on his hair); his hands come down to his sides, and at <319.3>s a small smile comes to his face as he looks ahead to the right. His feet do not move. The young rice sways in the wind in slow waves around him and the wind stirs his hair and shirt. The sky stays plain and still."
+  },
+  "road_u2": {
+   "t0": 319.8,
+   "t1": 325.31,
+   "tail": 0.1,
+   "first": "road_u_m",
+   "last": "road_u_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The man in the light-blue shirt stands in the rice with the straw hat on his head, looking out over the field to the right with a small smile, breathing quietly; at <320.6>s he lifts his eyes to the far field. His feet stay where they are until at <323.35>s he turns to the right, and at <323.66>s he starts to walk to the right through the rice at an easy, steady pace, the hat on his head. The young rice sways in the wind in slow waves; the sky stays plain and still."
+  },
+  "road_v1": {
+   "t0": 325.31,
+   "t1": 329.21,
+   "tail": 0,
+   "first": "road_v_a",
+   "last": "road_v_m",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The rice field in the morning, wide. Small on the near cross ridge, the man in the light-blue shirt with the straw hat on walks steadily to the right along the ridge at an easy pace, his feet stepping on the ridge, and reaches the foot of the middle path. Far off at the right a thin column of chimney smoke rises slowly from the village and bends with the wind. The young rice sways in the wind in slow waves and the water glitters."
+  },
+  "road_v2": {
+   "t0": 329.21,
+   "t1": 335.3,
+   "tail": 0.1,
+   "first": "road_v_m",
+   "last": "road_v_b",
+   "camera": "The camera tilts up slowly and steadily from the field into the sky, easing in and easing to rest; it does not pan or zoom.",
+   "say": "The man in the light-blue shirt walks on to the right along the cross ridge at the same easy pace, the straw hat on his head; the chimney smoke rises; the young rice sways in the wind. From <329.5>s the camera tilts slowly up: the field sinks out of the bottom of the picture, and by <334.5>s only the morning sky with its pink and gold lit clouds fills the picture, the clouds drifting very slowly. No birds."
+  }
+ }
+}

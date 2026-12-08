@@ -1,0 +1,455 @@
+{
+ "assets": {
+  "kite_fly16": {
+   "kind": "prop",
+   "n": 16,
+   "refs": [
+    {
+     "id": "vil_kite",
+     "as": "the same kite drawn before, face-on: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "Sixteen drawings of the same diamond-shaped paper kite flying high in a steady wind, seen from the ground, from below and a little to one side: red and yellow panels split by its thin bamboo cross, and a long tail of small red and yellow paper bows. The kite's head points up; the wind blows from the right, so the long tail streams away to the lower left in a flowing wave. They are the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first: the kite rocks gently (leaning a little to the left, upright, a little to the right and back) while a wave travels down the tail from the kite to its tip and the bows flutter. The kite's body is exactly the same size in all sixteen."
+  },
+  "grass_wind16": {
+   "kind": "layer",
+   "n": 16,
+   "refs": [
+    {
+     "id": "vil_d_b",
+     "as": "the meadow this grass grows in: keep its greens, its sunlight and its brushwork exactly"
+    }
+   ],
+   "prompt": "Sixteen drawings of ONE and the same clump of tall wild meadow grass with a few feathery seed heads, growing up from the bottom of its space, swaying in a gusty wind that blows from the right: the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. 1 the clump standing almost upright, its blades arching a little to the right; 2 to 6 a gust arrives: the blades bend over further and further to the left, the tips and seed heads trailing, until at 6 they are pressed well over to the left; 7 to 10 they spring back up, the tips whipping; 11 to 13 they swing a little past upright to the right; 14 to 16 they settle back toward the first drawing. The roots at the bottom never move, and the clump is the same size in all sixteen. Bright fresh summer green in full sunlight, lighter yellow-green on the tips and seed heads."
+  },
+  "yard_boy_run16": {
+   "kind": "strip",
+   "who": [
+    "boy_winter"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "vil_g2_a",
+     "as": "the yard on New Year's Eve he runs in and how he looks from behind in it: light him as there (warm lamplight from behind us, the cold blue night ahead)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the boy in his winter clothes (red padded jacket, cream knitted scarf, dark trousers) running straight away from us, seen exactly from behind, happy and eager, holding a thin unlit sparkler stick out to his right side at shoulder height in his right hand (no sparks and no glow drawn: they are added later): the sixteen successive drawings of ONE complete run cycle (two strides) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 the stride on the left foot (it lands, the body sinks, it pushes off, the flight with the sole of the right shoe showing behind), 9 to 16 the same on the right foot. The scarf's ends bounce. His left arm and leg are in the normal colours, his right leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "yard_boy_wave16": {
+   "kind": "strip",
+   "who": [
+    "boy_winter"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "vil_g2_b",
+     "as": "how he stands in the yard with his sparkler, seen from behind: keep this look and this light"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the boy in his winter clothes (red padded jacket, cream knitted scarf, dark trousers) standing seen exactly from behind, his feet together on the ground, his face turned up to the night sky, holding a thin unlit sparkler stick high above his head in his right hand (no sparks and no glow drawn: they are added later): the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. He waves the sparkler slowly from side to side above his head in a wide happy arc: in 1 the arm leans to the left, by 5 it is straight up, by 9 it leans to the right, by 13 it is straight up again, and 16 leads back to 1; his body sways a little with it and he rises on his toes when the arm is at each side. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "yard_dad_walk16": {
+   "kind": "strip",
+   "who": [
+    "dad"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "vil_g_dad",
+     "as": "the same father's walk away from us drawn before in eight drawings: keep exactly this design, these proportions and this kind of walk, and draw it now in sixteen drawings"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the father in his navy padded winter jacket and dark trousers walking straight away from us, seen exactly from behind, relaxed, his hands free, his head turned a little up to the sky: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the left foot, 9 to 16 the same step on the right foot. His left arm and leg are in the normal colours, his right arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "yard_dad_look4": {
+   "kind": "strip",
+   "who": [
+    "dad"
+   ],
+   "n": 4,
+   "refs": [
+    {
+     "id": "vil_g_dad",
+     "as": "the same father seen from behind: keep exactly this design and these proportions"
+    }
+   ],
+   "prompt": "Four full-body drawings of the father in his navy padded winter jacket and dark trousers seen exactly from behind, coming to a stop and looking up at the night sky: 1 the last half step, one foot just closing beside the other; 2 standing, feet a little apart, hands at his sides; 3 the same, his head tilting back to look up; 4 standing easy, his head back, his hands going into his jacket pockets. All four at exactly the same size, the feet on one ground line."
+  },
+  "bus_away8": {
+   "kind": "prop",
+   "n": 8,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the same small minibus seen from the side: keep its design and colours exactly (white body, a blue stripe along its side, bags and bundles tied on its roof rack)"
+    },
+    {
+     "id": "vil_m_a",
+     "as": "the valley road it drives along at sunrise and how small and from how high it is seen there: light it as there (low warm sun from the right)"
+    }
+   ],
+   "prompt": "Eight drawings of the same small white minibus driving along a country road, seen from a hillside high above and behind it (we look down on it at about thirty degrees, so the roof with its tied-on luggage shows in every drawing), all eight at exactly the same size. From drawing to drawing the minibus turns a little further, as the road it follows bends: 1 it drives straight away from us: we see its rear face square on (rear window, tail lights) under the roof; 2, 3 and 4 it has turned a little more each time toward the right of the picture, so that beside the rear face more and more of its long side with the windows and the blue stripe shows; 5, 6 and 7 still further, a three-quarter view from behind going over to a side view; 8 it drives exactly toward the right of the picture: its whole long side seen from above, the rear at the left end. All four wheels on the ground, a little pale dust at the rear wheels."
+  },
+  "sch_gate_a": {
+   "kind": "key",
+   "who": [
+    "teen"
+   ],
+   "refs": [
+    {
+     "id": "sch_street",
+     "as": "the same town on the same morning: keep its buildings' manner, its low warm light and its brushwork"
+    },
+    {
+     "id": "sch_arrive_b",
+     "as": "the boy as he arrived with his luggage: keep him and his luggage exactly"
+    }
+   ],
+   "prompt": "Early morning at the gate of a county middle school on the first day of term, seen side-on from the street at the eye level of a standing boy, so that the horizon lies a little above the middle of the picture and the wide pavement in front of the school runs perfectly level across the whole picture from the left edge to the right edge. Behind the pavement the school's front wall with iron railings and a row of young trees; at the right third of the picture the open school gate between two square white-tiled pillars (a blank brass plate on one, no writing), and through it a drive leading to the white teaching building. Low golden sun from the right; long shadows fall to the left along the pavement. In the middle of the picture, on the pavement, the boy (thirteen: his model sheet, the white-and-blue tracksuit, white trainers) stands alone and still, in full figure, a little under half the picture tall, seen from the side, facing right toward the gate, his head tilted up to look at the building, his mouth a little open, lost; both hands grip the straps of the dark-blue school bag on his back, a rolled quilt in blue-and-white check strapped on top of it and a red enamel washbasin tied to its side; a bulging striped woven bag stands on the ground beside his feet. Nobody else is in the picture: the pavement around him is empty (the other students are added later)."
+  },
+  "stu_walk16_a": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 16,
+   "prompt": "Sixteen full-body drawings of the school friend in the white-and-blue school tracksuit and white trainers, a school bag on his back, walking to the right in pure side view at a brisk easy pace, looking ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. The arms swing opposite to the legs. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "stu_walk16_b": {
+   "kind": "strip",
+   "who": [
+    "girl"
+   ],
+   "n": 16,
+   "prompt": "Sixteen full-body drawings of the girl as a schoolgirl of thirteen in the white-and-blue school tracksuit and white trainers, a school bag on her back, her hair in a ponytail, walking to the right in pure side view at a brisk easy pace, looking ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. The arms swing opposite to the legs and the ponytail swings a little. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "sch_read_a": {
+   "kind": "key",
+   "who": [
+    "teen"
+   ],
+   "refs": [
+    {
+     "id": "sch_court",
+     "as": "the same school at the same hour: keep the building, the cold early light and the brushwork"
+    }
+   ],
+   "prompt": "Before sunrise on the school's sports ground, a cold morning: the whole class stands in three loose rows on the red running track for the morning reading, seen from the front and a little from the side at eye level. Every student wears the white-and-blue tracksuit and holds an open textbook up in front of the chest with both hands, reading aloud, mouths open (no clouds of breath are drawn: they are added later). In the middle of the front row, in full figure and a little under half the picture tall, stands the boy (thirteen: his model sheet), reading with them, his eyelids heavy with sleep, his shoulders a little hunched from the cold. Behind the rows the infield grass in blue shadow, the long white teaching building with a few windows already lit yellow, and a sky that goes from deep blue above to pale pink at the horizon on the right; thin mist lies on the ground. The rows are not ruled lines (heights and spacing vary a little); everybody stands on the ground, everybody has two arms and two legs."
+  },
+  "sch_track_dawn": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "sch_court",
+     "as": "the same school a little later the same morning: keep the building, the light's colour and the brushwork"
+    }
+   ],
+   "prompt": "The school's sports ground just after sunrise, seen exactly side-on at the eye level of a standing student: the red rubber running track with its white lane lines runs perfectly level across the whole picture from the left edge to the right edge and takes the lower third of the picture (its near edge along the bottom); beyond it a strip of infield grass, a low fence, a row of trees and the long white teaching building with a few lit windows; the sun is just up at the right, long shadows fall to the left across the track, the sky pink and gold, a little mist over the grass."
+  },
+  "teen_run16": {
+   "kind": "strip",
+   "who": [
+    "teen"
+   ],
+   "n": 16,
+   "prompt": "Sixteen full-body drawings of the boy (thirteen, the white-and-blue school tracksuit, white trainers) jogging to the right in pure side view at the steady pace of a class running in formation, arms bent, fists loose, tired, his eyes half shut, keeping up: the sixteen successive drawings of ONE complete jogging cycle (two strides) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 the stride on the right foot (it lands under him, the body sinks a little, it pushes off, a short low flight as the left leg swings through), 9 to 16 the same on the left foot. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "pal_run16": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 16,
+   "prompt": "Sixteen full-body drawings of the school friend (the white-and-blue school tracksuit, white trainers) jogging to the right in pure side view at the steady pace of a class running in formation, arms bent, fists loose, looking straight ahead: the sixteen successive drawings of ONE complete jogging cycle (two strides) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 the stride on the right foot (it lands under him, the body sinks a little, it pushes off, a short low flight as the left leg swings through), 9 to 16 the same on the left foot. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "girl_run16": {
+   "kind": "strip",
+   "who": [
+    "girl"
+   ],
+   "n": 16,
+   "prompt": "Sixteen full-body drawings of the girl as a schoolgirl of thirteen (the white-and-blue school tracksuit, white trainers, her hair in a ponytail) jogging to the right in pure side view at the steady pace of a class running in formation, arms bent, fists loose, looking straight ahead: the sixteen successive drawings of ONE complete jogging cycle (two strides) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 the stride on the right foot (it lands under her, the body sinks a little, it pushes off, a short low flight as the left leg swings through), 9 to 16 the same on the left foot; the ponytail swings. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "drill16": {
+   "kind": "strip",
+   "who": [
+    "teen"
+   ],
+   "n": 16,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_ex_t",
+     "as": "the school's morning exercise routine drawn before in eight positions: keep the routine, and draw it now in sixteen drawings (each position with the movement that leads into it)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the boy (thirteen, the white-and-blue school tracksuit, no glasses) doing the school's morning exercise routine to music, facing us, seen from the front and a little above, all at the same scale with his feet on one ground line: an eight-count routine in sixteen drawings for smooth hand-drawn animation: for each count first the movement half way (an in-between), then the finished position. 1 arms half way up in front; 2 COUNT ONE arms straight forward at shoulder height, palms down; 3 arms half way from forward to overhead; 4 COUNT TWO arms straight overhead, up on his toes; 5 arms half way down sideways; 6 COUNT THREE arms out sideways at shoulder height, heels down; 7 his right foot lifting to step out, hands coming to his hips; 8 COUNT FOUR right foot stepped out to the side, hands on hips, elbows out; 9 beginning to bend sideways toward the stepped-out foot, the other arm rising; 10 COUNT FIVE bent sideways, the other arm arcing over his head; 11 coming back upright, arms opening; 12 COUNT SIX upright, feet apart, arms out sideways at shoulder height; 13 the stepped-out foot closing, arms half way down; 14 COUNT SEVEN feet together, arms down at his sides, standing straight; 15 a small breath, shoulders loosening; 16 COUNT EIGHT standing straight and still, ready to begin again. Earnest and a little sleepy."
+  },
+  "drill16_b": {
+   "kind": "strip",
+   "who": [
+    "girl"
+   ],
+   "n": 16,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "drill16",
+     "as": "the same routine drawn for a boy: draw exactly these sixteen positions, in the same order and at the same moments, for the girl"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the girl as a schoolgirl of thirteen (the white-and-blue school tracksuit, white trainers, her hair in a ponytail) doing the school's morning exercise routine to music, facing us, seen from the front and a little above, all at the same scale with her feet on one ground line: an eight-count routine in sixteen drawings for smooth hand-drawn animation: for each count first the movement half way (an in-between), then the finished position. 1 arms half way up in front; 2 COUNT ONE arms straight forward at shoulder height, palms down; 3 arms half way from forward to overhead; 4 COUNT TWO arms straight overhead, up on her toes; 5 arms half way down sideways; 6 COUNT THREE arms out sideways at shoulder height, heels down; 7 her right foot lifting to step out, hands coming to her hips; 8 COUNT FOUR right foot stepped out to the side, hands on hips, elbows out; 9 beginning to bend sideways toward the stepped-out foot, the other arm rising; 10 COUNT FIVE bent sideways, the other arm arcing over her head; 11 coming back upright, arms opening; 12 COUNT SIX upright, feet apart, arms out sideways at shoulder height; 13 the stepped-out foot closing, arms half way down; 14 COUNT SEVEN feet together, arms down at her sides, standing straight; 15 a small breath, shoulders loosening; 16 COUNT EIGHT standing straight and still, ready to begin again. Earnest and neat."
+  },
+  "drill16_c": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 16,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "drill16",
+     "as": "the same routine drawn for another boy: draw exactly these sixteen positions, in the same order and at the same moments, for the school friend"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the school friend (the white-and-blue school tracksuit, white trainers) doing the school's morning exercise routine to music, facing us, seen from the front and a little above, all at the same scale with his feet on one ground line: an eight-count routine in sixteen drawings for smooth hand-drawn animation: for each count first the movement half way (an in-between), then the finished position. 1 arms half way up in front; 2 COUNT ONE arms straight forward at shoulder height, palms down; 3 arms half way from forward to overhead; 4 COUNT TWO arms straight overhead, up on his toes; 5 arms half way down sideways; 6 COUNT THREE arms out sideways at shoulder height, heels down; 7 his right foot lifting to step out, hands coming to his hips; 8 COUNT FOUR right foot stepped out to the side, hands on hips, elbows out; 9 beginning to bend sideways toward the stepped-out foot, the other arm rising; 10 COUNT FIVE bent sideways, the other arm arcing over his head; 11 coming back upright, arms opening; 12 COUNT SIX upright, feet apart, arms out sideways at shoulder height; 13 the stepped-out foot closing, arms half way down; 14 COUNT SEVEN feet together, arms down at his sides, standing straight; 15 a small breath, shoulders loosening; 16 COUNT EIGHT standing straight and still, ready to begin again. Cheerful, a little clumsy."
+  },
+  "table_laugh16": {
+   "kind": "strip",
+   "who": [
+    "dad",
+    "boy_winter",
+    "mom",
+    "grandma"
+   ],
+   "n": 16,
+   "rows": 4,
+   "refs": [
+    {
+     "id": "vil_g_a",
+     "as": "the same family at the same table as it is seen through the window: keep the four of them, their places, the table and the warm lamplight exactly"
+    }
+   ],
+   "prompt": "Sixteen drawings of the family at their New Year's Eve dinner table as seen from outside through a window: the four of them from the chest up behind the table, and the table's front edge with its dishes and bowls as a straight band along the bottom of each drawing, a little wider than the group. From left to right: the father (navy padded jacket), the boy (red padded jacket, cream knitted scarf), the mother (red padded jacket, grey scarf) and the grandmother (blue flowered jacket). They are the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first: they are laughing together; the father's hand ruffles the boy's hair, moving back and forth a little with each drawing, while the boy squirms and laughs with his eyes shut; the mother laughs, rocking a little forward and back, one hand near her mouth; the grandmother, smiling, lifts a morsel with her chopsticks toward the boy's bowl and takes them back. Lit by warm yellow lamplight from above. All sixteen groups at exactly the same size, each in exactly the same place in its space, the table edge at the same height."
+  },
+  "vil_m_bus00": {
+   "kind": "key",
+   "edit": "vil_m_mark00",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "vil_m_bus01": {
+   "kind": "key",
+   "edit": "vil_m_mark01",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "vil_m_bus02": {
+   "kind": "key",
+   "edit": "vil_m_mark02",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "vil_m_bus03": {
+   "kind": "key",
+   "edit": "vil_m_mark03",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "vil_m_bus04": {
+   "kind": "key",
+   "edit": "vil_m_mark04",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "vil_m_bus05": {
+   "kind": "key",
+   "edit": "vil_m_mark05",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "vil_m_bus06": {
+   "kind": "key",
+   "edit": "vil_m_mark06",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "vil_m_bus07": {
+   "kind": "key",
+   "edit": "vil_m_mark07",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "vil_m_bus08": {
+   "kind": "key",
+   "edit": "vil_m_mark08",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "vil_m_bus09": {
+   "kind": "key",
+   "edit": "vil_m_mark09",
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus seen from the side: keep its design and colours exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later; the camera has not moved. A small red cross is drawn on the earth road: it only marks a place, and nothing of it may remain in the picture. Paint the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack) driving away along the road exactly at that place, so that the cross is under the middle of the minibus and wholly hidden by it. The minibus is the right size for its distance there (the further along the road, the smaller), it stands on the road and follows the road's direction at that place (seen from behind and a little from its side, going away from us), all four wheels press on the earth of the road, its soft shadow lies on the road under it and a little to its left (the sun is low at the right), and a little pale dust hangs low behind its rear wheels. Everything else exactly as it is."
+  },
+  "sch_gate_bg": {
+   "kind": "key",
+   "edit": "sch_gate_a",
+   "who": [],
+   "prompt": "The same picture with the boy and all his luggage gone: he, the bag on his back and the striped bag on the ground are no longer there, nor is his shadow; the pavement, the wall, the railings and the tree that were behind him continue where he stood. Nobody is in the picture. Everything else exactly as it is."
+  },
+  "stu_w1": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_gate_a",
+     "as": "the place they walk through and the boy who stands there: draw every student with the same body proportions as he has, in the same white-and-blue school tracksuit and white trainers, lit as he is (low warm sun from the right); they are other students, not he"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a tall thin schoolboy of fourteen with a short crew cut and black-rimmed glasses, in the white-and-blue school tracksuit, a grey school bag on his back walking to the right in pure side view at a brisk easy pace: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. One hand holds a strap of his bag, the other arm swings; he looks straight ahead. Natural proportions: about six and a half heads tall, exactly the build of the boy standing in the reference picture, NOT a big-headed cartoon child. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "stu_w2": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_gate_a",
+     "as": "the place they walk through and the boy who stands there: draw every student with the same body proportions as he has, in the same white-and-blue school tracksuit and white trainers, lit as he is (low warm sun from the right); they are other students, not he"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a stocky schoolboy of thirteen with a buzz cut and round cheeks, in the white-and-blue school tracksuit, a red school bag on his back walking to the right in pure side view at a brisk easy pace: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. He holds a steamed bun up to his mouth in one hand, chewing, his other arm swings. Natural proportions: about six and a half heads tall, exactly the build of the boy standing in the reference picture, NOT a big-headed cartoon child. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "stu_w3": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_gate_a",
+     "as": "the place they walk through and the boy who stands there: draw every student with the same body proportions as he has, in the same white-and-blue school tracksuit and white trainers, lit as he is (low warm sun from the right); they are other students, not he"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a schoolboy of fourteen with side-parted black hair, in the white-and-blue school tracksuit with the jacket open, a black school bag slung on one shoulder walking to the right in pure side view at a brisk easy pace: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. Both hands are in his jacket pockets, his head a little down, his shoulders rolling with each step. Natural proportions: about six and a half heads tall, exactly the build of the boy standing in the reference picture, NOT a big-headed cartoon child. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "stu_w4": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_gate_a",
+     "as": "the place they walk through and the boy who stands there: draw every student with the same body proportions as he has, in the same white-and-blue school tracksuit and white trainers, lit as he is (low warm sun from the right); they are other students, not he"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a schoolgirl of thirteen with a short bob and a fringe, in the white-and-blue school tracksuit, a light green school bag on her back walking to the right in pure side view at a brisk easy pace: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. She hugs two books to her chest with both arms, looking ahead. Natural proportions: about six and a half heads tall, exactly the build of the boy standing in the reference picture, NOT a big-headed cartoon child. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "stu_w5": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_gate_a",
+     "as": "the place they walk through and the boy who stands there: draw every student with the same body proportions as he has, in the same white-and-blue school tracksuit and white trainers, lit as he is (low warm sun from the right); they are other students, not he"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a schoolgirl of fourteen with one long braid down her back, in the white-and-blue school tracksuit, a pink school bag on her back walking to the right in pure side view at a brisk easy pace: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. Her arms swing gently opposite to her legs; the braid swings a little. Natural proportions: about six and a half heads tall, exactly the build of the boy standing in the reference picture, NOT a big-headed cartoon child. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "stu_w6": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_gate_a",
+     "as": "the place they walk through and the boy who stands there: draw every student with the same body proportions as he has, in the same white-and-blue school tracksuit and white trainers, lit as he is (low warm sun from the right); they are other students, not he"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a small schoolgirl of thirteen with two low pigtails and round glasses, in the white-and-blue school tracksuit, a yellow school bag on her back walking to the right in pure side view at a brisk easy pace: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. Both hands hold the straps of her bag at her chest; she looks up and ahead, a little hurried. Natural proportions: about six and a half heads tall, exactly the build of the boy standing in the reference picture, NOT a big-headed cartoon child. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "stu_w7": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_gate_a",
+     "as": "the place they walk through and the boy who stands there: draw every student with the same body proportions as he has, in the same white-and-blue school tracksuit and white trainers, lit as he is (low warm sun from the right); they are other students, not he"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a small schoolboy of thirteen with a bowl haircut, in the white-and-blue school tracksuit, a big blue school bag on his back that looks too large for him walking to the right in pure side view at a brisk easy pace: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. He leans forward a little under the bag, his arms swinging, yawning with his mouth open. Natural proportions: about six and a half heads tall, exactly the build of the boy standing in the reference picture, NOT a big-headed cartoon child. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "stu_w8": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_gate_a",
+     "as": "the place they walk through and the boy who stands there: draw every student with the same body proportions as he has, in the same white-and-blue school tracksuit and white trainers, lit as he is (low warm sun from the right); they are other students, not he"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a tall schoolgirl of fourteen with a high ponytail, in the white-and-blue school tracksuit walking to the right in pure side view at a brisk easy pace: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the left leg passes and swings forward), 9 to 16 the same step on the left foot. She carries a sports bag in the hand nearer the viewer, her other arm swings; the ponytail swings a little. Natural proportions: about six and a half heads tall, exactly the build of the boy standing in the reference picture, NOT a big-headed cartoon child. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  }
+ }
+}

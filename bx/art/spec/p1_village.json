@@ -1,0 +1,933 @@
+{
+ "assets": {
+  "vil_ridge_bg": {
+   "kind": "plate",
+   "layout": 12,
+   "prompt": "Keep the layout's composition and camera exactly (a side view along a raised earth ridge path between rice paddies in the foreground, flat green paddies stretching away, a far line of village houses and trees, low blue-violet mountains, a big soft early-morning sky with the sun just up on the right and a few pink-lit clouds). Early summer morning in the rice country of southern China: young rice in standing water that mirrors the sky between the rows, dew, thin mist lying over the far fields, wild grass and a few small flowers along the ridge."
+  },
+  "vil_ridge_strip": {
+   "kind": "layer",
+   "n": 2,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "vil_ridge_bg",
+     "as": "the place: the same rice fields in the same early-morning light; keep its palette, its light and its brushwork exactly"
+    }
+   ],
+   "prompt": "Two long horizontal strips, one above the other with a clear band of background between them and background above the top one. Each strip is a raised earth ridge path between rice paddies seen exactly from the side, running straight across the whole width of the image from the left edge to the right edge at a constant height: on top a trodden earth footpath, tufts of wild grass and a few small white and pink flowers along its edges standing up against the background, and below it the ridge's grassy near bank sloping down to still water with a row of young rice along the bottom of the strip. The two strips differ in their grass and flowers. Morning light from the right."
+  },
+  "vil_ditch": {
+   "kind": "layer",
+   "n": 1,
+   "refs": [
+    {
+     "id": "vil_ridge_strip",
+     "as": "the ridge path this piece belongs to: same earth, same grass, same light, same scale"
+    }
+   ],
+   "prompt": "A short stretch of the same raised ridge path seen exactly from the side, about three times as wide as it is high, cut through in the middle by a narrow irrigation ditch: a gap in the ridge with steep earth sides, still water at the bottom reflecting the pale sky, a flat grey stone on each lip, reeds leaning over it. To the left and right of the ditch the ridge continues exactly like the reference strip (footpath on top, grass and flowers, the grassy bank and the rice at the bottom)."
+  },
+  "vil_fg_grass": {
+   "kind": "layer",
+   "n": 4,
+   "refs": [
+    {
+     "id": "vil_ridge_bg",
+     "as": "the place: the same rice fields in the same early-morning light; keep its palette, its light and its brushwork exactly"
+    }
+   ],
+   "prompt": "Four separate clumps of tall wild grass and rice-field weeds for the near foreground, each growing up from the bottom of its own space: long arching blades, a few seed heads, one with small white flowers. Dark, soft and simple, in the cool green shade of early morning with a thin rim of warm light on the right side of the blades."
+  },
+  "dog_run": {
+   "kind": "strip",
+   "who": [
+    "dog"
+   ],
+   "n": 8,
+   "tall": 0.92,
+   "prompt": "Eight drawings of the dog galloping to the right in pure side view, happy, tongue out: one complete bounding gallop cycle for hand-drawn animation. 1 fully gathered: all four paws close together under the arched body; 2 the hind legs push off, the front legs reach out; 3 stretched out long in the air, front legs forward and hind legs back, ears and tail streaming; 4 the front paws touch down, the body still long; 5 the front legs take the weight and sweep back, the hindquarters coming up; 6 the hind legs swing forward under the body past the front paws; 7 the hind paws land ahead of the front paws, the back arched high; 8 gathering for the next bound."
+  },
+  "boy_leap": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 5,
+   "tall": 1.08,
+   "prompt": "Five drawings of the boy leaping over a ditch at a run, to the right, pure side view, wearing the hat, laughing: 1 the last running stride, the body gathering low, arms swung back; 2 take-off from one foot, arms flung up and forward, the other knee driving up; 3 the top of the leap, legs stretched wide front and back, arms out, hat brim and T-shirt flying, mouth open in delight; 4 coming down, the front leg reaching for the ground, arms out for balance; 5 landing on the front foot with the knee bent deep, the back leg trailing, one hand on his hat."
+  },
+  "boy_slow": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 5,
+   "anchor": "feet",
+   "prompt": "Five drawings of the boy coming to a stop from a run, facing right, pure side view, wearing the hat: 1 an easy jogging stride, upright; 2 a braking step, leaning back a little, arms out; 3 a slow last walking step, looking up into the sky ahead of him; 4 standing still with his feet apart, head tipped back, mouth a little open, one hand holding the hat brim, watching something fly away high up; 5 the same stance, his free arm stretched up waving after it, smiling."
+  },
+  "dragonfly": {
+   "kind": "prop",
+   "n": 2,
+   "prompt": "Two drawings of the same red dragonfly flying to the right in side view, as large as the space allows: 1 its four clear wings raised; 2 its wings lowered. A slender scarlet body, big dark eyes, wings pale and translucent with fine veins."
+  },
+  "dog_halt": {
+   "kind": "strip",
+   "who": [
+    "dog"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three drawings of the dog, its body in side view facing right: 1 braking from a run, front legs braced out in front, hindquarters low, ears back; 2 standing still, body facing right, its head turned back over its shoulder to look behind it (toward the left), tongue out, tail curled high; 3 the same stance, head still turned back, the tail swung to the other side in a wag, mouth closed in a smile."
+  },
+  "vil_ridge_sky": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "vil_ridge_bg",
+     "as": "the place: the same rice fields in the same early-morning light; keep its palette, its light and its brushwork exactly"
+    }
+   ],
+   "prompt": "The same early-summer morning, seen from low down, as the far backdrop of a tracking shot: a wide open sky fills the upper two thirds of the picture, peach and rose near the horizon rising into soft blue, with a few long pink-lit clouds in the middle of the sky and the sun just above the hills at the right; the horizon lies at two thirds of the height: low blue-violet mountains, in front of them a far line of village houses and trees half lost in mist; below the horizon only flat far paddies fading into pale mist down to the bottom edge. No foreground at all, nothing near."
+  },
+  "vil_d_hill": {
+   "kind": "plate",
+   "layout": 26,
+   "refs": [
+    {
+     "id": "anchor_field",
+     "as": "the same countryside earlier that morning: keep its style, palette, brushwork and the look of its rice"
+    }
+   ],
+   "prompt": "Noon in high summer over the rice country of southern China, a wide view from the side. In the lower half a broad grassy hillside rises gently from the bottom left toward the right, its rounded crest meeting the sky at the right third of the picture; a faint trodden footpath climbs the slope in one long, even, straight diagonal from the bottom left corner to the crest at the right (a boy will run up it); wild grass, clover and small white and yellow flowers, the tall grass stems bending to the left in a steady wind. Below the hill at the left, far down, flat paddies of deep green rice with a few white village houses and trees, then low blue hills. A huge deep-blue sky with towering white cumulus clouds piled up beyond the hill, the sun high at the upper left, crisp clear light."
+  },
+  "vil_e_grass": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "vil_d_hill",
+     "as": "the same hilltop meadow at the same noon: keep its grass, flowers, palette and brushwork"
+    }
+   ],
+   "prompt": "Looking straight down from above at the grass on top of a summer hill at noon: the whole picture is a meadow seen from directly overhead, soft green grass blades lying every which way, tufts, clover leaves, small white and yellow flowers and a few dandelion clocks scattered unevenly, gentle hollows of shadow. A boy's straw hat with a red band lies crown-down in the grass in the upper left quarter. The middle of the picture is open, even grass with nothing on it (a boy will lie there). Bright noon light from the upper left."
+  },
+  "vil_f_view": {
+   "kind": "plate",
+   "layout": 34.5,
+   "refs": [
+    {
+     "id": "vil_d_hill",
+     "as": "the same hill and countryside, later the same afternoon: keep its style, palette and brushwork"
+    }
+   ],
+   "prompt": "From the grassy top of the same hill in mid-afternoon, looking out over the valley: the near hilltop grass fills the bottom quarter of the picture across its whole width, level, with a boy's straw hat with a red band lying in the grass near the bottom left corner (a boy and his dog will sit on this grass at the left); beyond and below it the green rice paddies spread away; a pale earth road comes out from behind the hill at the lower right, winds through the paddies and runs away into the distance toward low blue hills in the upper right, where it climbs a low wooded rise and disappears over it; a few trees and white village roofs along it, warm afternoon light, summer haze, a big sky with a few soft cumulus. Nothing on the road."
+  },
+  "vil_c_start": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three full-body drawings of the boy, wearing his hat, standing seen exactly from behind (his back, the back of his hat), looking out over a wide field ahead of him: 1 standing still, his arms loose at his sides, head lifted to look into the distance; 2 the same, one hand raised to the hat's brim, looking further; 3 his hand down, leaning forward a little, his left foot lifting for the first step."
+  },
+  "vil_c_walk": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy, wearing his hat, walking straight away from us, seen exactly from behind (his back, the back of his head, the back of his straw hat), relaxed: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides can be told apart, his left arm and leg are in the normal colours and his right arm and leg in the darker shadow tone. 1 the left foot steps forward (its sole hidden, the heel just touching down, the right foot pushing off behind with its sole showing), the right arm swings forward and the left arm back; 2 the weight settles on the left leg, the body a little lower; 3 passing: the left leg straight under him, the right foot lifted, its sole showing behind; 4 up: he rises a little, the right leg swinging forward; 5 the right foot steps forward, the left foot pushing off behind with its sole showing, the left arm swings forward and the right arm back; 6 the weight settles on the right leg; 7 passing: the right leg straight, the left foot lifted behind; 8 up: rising, the left leg swinging forward. All eight at the same size; an arm always swings with the opposite leg."
+  },
+  "vil_dog_away": {
+   "kind": "strip",
+   "who": [
+    "dog"
+   ],
+   "n": 8,
+   "prompt": "Eight drawings of the dog trotting straight away from us, seen exactly from behind (its rump, its curled tail held high, the backs of its ears), happy: the eight successive drawings of one complete trot cycle for hand-drawn animation, in which the diagonal legs move together. 1 the left front paw and the right hind paw reach forward and touch down, the other two lift; 2 the body passes over them; 3 they push back, the other pair swings forward; 4 a moment with all paws tucked; 5 the right front paw and the left hind paw reach forward and touch down; 6 the body passes over them; 7 they push back; 8 all paws tucked. The tail bobs from side to side; all eight at the same size."
+  },
+  "vil_c_dog": {
+   "kind": "strip",
+   "who": [
+    "dog"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three drawings of the dog seen exactly from behind: 1 sitting on its haunches, its back to us, ears up, looking ahead, tail curled on the ground beside it; 2 rising onto all four legs, tail lifting; 3 standing four-square, its head raised and turned a little to the right, barking (mouth open), tail high."
+  },
+  "vil_d_run": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy running to the right, uphill, in pure side view, wearing his hat, laughing, flying a kite: the eight successive phases of one complete run cycle for hand-drawn animation. His left (far) arm is raised up and back behind his head the whole time, holding a small wooden spool of kite string high (the string itself is not drawn); his right (near) arm swings, elbow bent. Phases: 1 the right foot strikes the ground in front, the near arm back; 2 the body sinks over the bent right leg; 3 the right leg pushes off behind, the left knee driving forward, the near arm forward; 4 flight, both feet off the ground; 5 the left foot strikes the ground in front, the near arm forward; 6 the body sinks over the bent left leg; 7 the left leg pushes off behind, the right knee driving forward, the near arm back; 8 flight. The far leg in the darker shadow tone; leaning forward into the slope, glancing back over his shoulder at the kite; the hat brim and T-shirt flutter. The raised spool hand stays at the same height above his head in every drawing."
+  },
+  "vil_d_stop": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three full-body drawings of the boy, wearing his hat, in side view facing right, flying a kite: his left arm raised up and back holding a small wooden spool of kite string high behind his head (the string is not drawn). 1 a last slowing step, leaning back; 2 standing with his feet apart, turned to look up and back over his shoulder at the kite high behind him, mouth open in delight; 3 the same stance, laughing, his free hand shading his eyes."
+  },
+  "vil_kite": {
+   "kind": "prop",
+   "n": 3,
+   "prompt": "Three drawings of the same diamond-shaped paper kite seen face-on, as large as the space allows: red and yellow panels split by its thin bamboo cross, a long tail of small red and yellow paper bows hanging below it. The three differ only in the tail: 1 the tail curving to the left; 2 the tail in an S curve; 3 the tail curving to the right."
+  },
+  "vil_e_lie": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "prompt": "Four drawings of the boy, without his hat, lying on his back on the ground, seen from directly above (the viewer looks straight down at him): his head at the top of each drawing and his feet at the bottom, his arms spread wide out to the sides, his legs a little apart, his hair spread around his head. A thin kite string is wound round the first finger of his right hand (the hand at the left of the picture), the string itself not drawn. 1 eyes closed, a peaceful smile; 2 the same, breathing in (the chest a little higher), fingers moved; 3 eyes closed, a broad happy smile; 4 eyes open, looking straight up at us, smiling. All four at the same size and in the same place."
+  },
+  "vil_e_dog": {
+   "kind": "strip",
+   "who": [
+    "dog"
+   ],
+   "n": 7,
+   "rows": 2,
+   "anchor": "bbox",
+   "prompt": "Seven drawings of the dog seen from directly above (the viewer looks straight down at its back), its head toward the left of each drawing: 1 walking, the left front paw and the right hind paw forward; 2 walking, the legs passing; 3 walking, the right front paw and the left hind paw forward; 4 walking, passing; 5 stopping, its hind end lowering; 6 lying down on its belly, front legs out; 7 flopped onto its side, relaxed, head on the ground, tail curled. All seven at the same size."
+  },
+  "vil_g_house": {
+   "kind": "plate",
+   "layout": 37,
+   "prompt": "New Year's Eve, a cold clear night in a village in southern China: the front of an old whitewashed village house seen straight on and close. At the left a tall double door painted red with brass rings, a blank red paper strip on each side and a blank red square on each leaf (no characters, no marks at all), a round red paper lantern glowing under the dark tiled eave above it; at the right of the centre a big wooden window, wide and low, its frame divided into four panes by one vertical and one horizontal bar, warm yellow lamplight from inside: the inside is only a softly lit plain warm wall (people at a table will be added there later, so leave the window's inside empty and plain); old plaster with patches of bare grey brick, a stone step, a few bare twigs at the right, a deep blue night with a few stars above the eave."
+  },
+  "vil_g_table": {
+   "kind": "strip",
+   "who": [
+    "dad",
+    "boy_winter",
+    "mom",
+    "grandma"
+   ],
+   "n": 4,
+   "rows": 2,
+   "anchor": "bbox",
+   "prompt": "Four drawings of the family at their New Year's Eve dinner table, seen straight on from the front as through a window: only their upper bodies show above the table, whose front edge runs straight along the bottom of each drawing with bowls, plates of dumplings and fish, a small pot and chopsticks on it; warm lamplight from above. From left to right: the father, the boy, the mother, the grandmother. 1 all four laughing together, the boy holding up his chopsticks; 2 the boy has slid down off his chair, only his eyes and the tuft of his hair peek over the table's edge, grinning, the others still laughing; 3 the boy's place is empty (he has gone under the table toward the left), the other three turn their heads to the left after him, laughing; 4 the same, the father pointing to the left, the mother covering her laughing mouth with her hand, the grandmother shaking her head with a smile. The table and the people stay in the same place in all four."
+  },
+  "vil_g_yard": {
+   "kind": "plate",
+   "layout": 40,
+   "prompt": "New Year's Eve, a cold clear night, seen from just inside the open front door of a village house looking out over its courtyard: the dark wooden door posts stand at the left and right edges of the picture and the lintel runs across the top, their inner faces warm in lamplight; the warm light from behind us spills out over the ground of the yard as a long fading trapezoid; the swept earth-and-brick courtyard stretches away to a low whitewashed courtyard wall across the middle distance with a small gate and two red lanterns in its middle; beyond the wall the dark roofs of the neighbours' houses, a few lit windows, bare trees, all low; the whole upper half is a deep, clear, starry night sky, empty (fireworks will be added). Nobody in the yard."
+  },
+  "vil_run_back": {
+   "kind": "strip",
+   "who": [
+    "boy_winter"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy in his winter clothes running straight away from us, seen exactly from behind (his back, the back of his head and his tuft of hair), arms pumping, eager: the eight successive phases of one complete run cycle for hand-drawn animation. His left arm and leg are in the normal colours, his right arm and leg in the darker shadow tone. 1 the left foot lands ahead (hidden under him), the right foot kicked up behind with its sole showing, the right arm forward and the left arm back; 2 sinking on the left leg; 3 pushing off, the right knee coming forward; 4 flight, both feet off the ground; 5 the right foot lands, the left foot kicked up behind with its sole showing, the left arm forward and the right arm back; 6 sinking on the right leg; 7 pushing off, the left knee coming forward; 8 flight. The scarf ends fly; all eight at the same size."
+  },
+  "vil_g_stop": {
+   "kind": "strip",
+   "who": [
+    "boy_winter"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three full-body drawings of the boy in his winter clothes seen from behind and a little to the right, standing in a yard at night looking up at the sky, a sparkler stick in his raised right hand (its sparks are not drawn, only the thin wire stick with a glowing tip): 1 stopping, both feet planted, head tipping back; 2 looking straight up, the sparkler raised high; 3 the same, his free arm flung up and open in wonder."
+  },
+  "vil_g_dad": {
+   "kind": "strip",
+   "who": [
+    "dad"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the father, in his winter jacket, walking straight away from us, seen exactly from behind (his back, the back of his head, his hands free, his head turned a little up to the sky), relaxed: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides can be told apart, his left arm and leg are in the normal colours and his right arm and leg in the darker shadow tone. 1 the left foot steps forward (its sole hidden, the heel just touching down, the right foot pushing off behind with its sole showing), the right arm swings forward and the left arm back; 2 the weight settles on the left leg, the body a little lower; 3 passing: the left leg straight under him, the right foot lifted, its sole showing behind; 4 up: he rises a little, the right leg swinging forward; 5 the right foot steps forward, the left foot pushing off behind with its sole showing, the left arm swings forward and the right arm back; 6 the weight settles on the right leg; 7 passing: the right leg straight, the left foot lifted behind; 8 up: rising, the left leg swinging forward. All eight at the same size; an arm always swings with the opposite leg."
+  },
+  "vil_h_yard": {
+   "kind": "plate",
+   "layout": 44,
+   "prompt": "New Year's Eve in the courtyard of a village house at night, seen from low down in the yard: at the left the house front with its tall open doorway lit warm yellow from inside (the doorway itself empty: two people will be added standing in it), red lanterns glowing under the eave, blank red paper strips beside the door (no characters), one lit window; from the house the low whitewashed courtyard wall runs on to the right with a small gate; above the wall the big deep-blue night sky fills the right two thirds of the picture, empty (fireworks will be added), the tops of bare trees; the swept yard ground across the bottom of the picture. Nobody in the picture."
+  },
+  "vil_h_ride": {
+   "kind": "strip",
+   "who": [
+    "dad",
+    "boy_winter"
+   ],
+   "n": 5,
+   "anchor": "feet",
+   "tall": 1.45,
+   "prompt": "Five drawings of the father standing with the boy riding on his shoulders, seen in three-quarter view from the front left, both looking up to the upper right at fireworks: the boy's legs hang over his father's shoulders in front, the father's hands hold the boy's shins. The figures are cut at the father's thighs (the lower edge of each drawing runs straight across his legs). 1 the boy's hands on his father's head, both looking up with mouths open in wonder; 2 the boy flings both arms up high, laughing; 3 his arms up and wide, mouth wide open, the father laughing too; 4 the boy points up at the sky with his right arm, his left hand on his father's head; 5 the boy's arms come down round his father's head, both smiling up. Both stay in the same place in all five."
+  },
+  "vil_h_door": {
+   "kind": "strip",
+   "who": [
+    "mom",
+    "grandma"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three full-body drawings of the mother and the grandmother standing side by side, close together, seen from the front, the mother's arm around the grandmother's shoulders, both looking up to the right at fireworks in the sky: 1 both smiling up; 2 the mother points up with her free hand, the grandmother claps her hands; 3 both laughing, the grandmother's hands clasped at her chest. Same place and size in all three."
+  },
+  "vil_coach": {
+   "kind": "prop",
+   "n": 4,
+   "prompt": "Four drawings of the same long-distance coach of a small county bus line, seen exactly from the side and facing right, as large as the space allows, all four at exactly the same size and place: a long white body with one red and one blue stripe along it, a row of dark side windows with the dim shapes of seated passengers, a roof rack at the back with bundles under a grey tarpaulin, a folding passenger door just behind the front wheel at the right, black tyres with silver hubs, a little road dust on the lower body. 1 driving: the hubs' spokes in one position; 2 driving: the same with the spokes turned an eighth of a turn and the body a little lower on its springs; 3 stopped, the front door half open; 4 stopped, the front door folded fully open showing the steps inside. No writing, no numbers, no signs anywhere.",
+   "rows": 2
+  },
+  "vil_i_road": {
+   "kind": "plate",
+   "layout": 48,
+   "prompt": "A grey winter morning just after New Year at the edge of a village in southern China, seen from the side across the village road: a pale earth road runs level across the whole picture just below the middle (a coach will stop on it); in front of it a strip of frosty bare verge across the bottom third, scattered with spent red firecracker paper (where people will stand); at the right a whitewashed courtyard wall with a closed red double gate (blank red paper strips, no characters) and a bare tree over it; behind the road frosty brown stubble paddies, far bare trees and grey roofs in mist, low grey mountains, a pale overcast sky; a big woven bag with red, white and blue stripes stands on the verge at the left. Nobody in the picture, the road empty."
+  },
+  "vil_i_hug": {
+   "kind": "strip",
+   "who": [
+    "mom",
+    "boy_winter",
+    "dad"
+   ],
+   "n": 5,
+   "anchor": "bbox",
+   "prompt": "Five drawings of the father, the mother and the boy together on a cold morning, seen from the side: the father at the left, the mother in the middle, the boy at the right facing them. 1 the three stand in a row, the father holding a big striped woven bag by its handles, the mother half turned toward the boy, the boy looking down, sad; 2 the mother crouches down in front of the boy, her hands on his upper arms, looking into his face; 3 she pulls him into a hug, her arms around him, his face on her shoulder; the father steps close and lays his free hand on the boy's head; 4 the same hug held tight, the boy crying with his eyes squeezed shut, the mother's eyes closed; 5 the same hug, the mother's hand on his back, the father looking down at them with a sad, gentle face. Same size in all five.",
+   "nudge": {
+    "0": [
+     -45.5,
+     0
+    ],
+    "1": [
+     -5.5,
+     0
+    ],
+    "2": [
+     11,
+     0
+    ],
+    "3": [
+     10,
+     0
+    ],
+    "4": [
+     12.5,
+     0
+    ]
+   }
+  },
+  "vil_grandma": {
+   "kind": "strip",
+   "who": [
+    "grandma"
+   ],
+   "n": 6,
+   "anchor": "feet",
+   "prompt": "Six full-body drawings of the grandmother standing in three-quarter view facing right: 1 standing quietly, hands clasped in front at her waist, a gentle face; 2 the same, one hand raised to her chest, her face worried; 3 the same, her head bowed a little lower; 4 raising her right arm to wave, smiling; 5 waving, her open hand tipped to the left; 6 waving, her open hand tipped to the right. Same size and place in all six."
+  },
+  "vil_dog_sit": {
+   "kind": "strip",
+   "who": [
+    "dog"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three drawings of the dog sitting in pure side view facing right: 1 sitting upright, looking ahead, its tail curled on the ground behind it; 2 the same, its head tilted, the tail swept to the other side; 3 the same, ears pricked forward, looking up a little, mouth open. Same size and place in all three."
+  },
+  "vil_coach_back": {
+   "kind": "prop",
+   "n": 2,
+   "refs": [
+    {
+     "id": "vil_coach",
+     "as": "the same coach seen from the side: keep its colours, stripes and design exactly"
+    }
+   ],
+   "prompt": "Two drawings of the same coach seen exactly from behind as it drives away from us, as large as the space allows: the white rear with the red and blue stripes, a big rear window with the dim shapes of two passengers looking back, the luggage on the roof rack, red tail lights, the tyres, a little pale road dust behind the wheels. 1 and 2 differ only by a small bounce of the body and the shape of the dust. No writing, no number plate marks."
+  },
+  "vil_j_road": {
+   "kind": "plate",
+   "layout": 52,
+   "refs": [
+    {
+     "id": "vil_i_road",
+     "as": "the same grey winter morning in the same village: keep its light, palette and brushwork"
+    }
+   ],
+   "prompt": "The same grey winter morning, standing on the village road and looking along it: the pale earth road starts wide at the bottom of the picture, a little left of the centre, and runs straight away into the distance, rising gently and bending a little to the right, until it goes over a low wooded rise in the middle distance right of the centre and disappears behind it; frosty brown stubble paddies on both sides, grey concrete utility poles with wires along the right of the road getting smaller, bare trees, far grey mountains in mist, a pale overcast sky. The road empty, nobody in the picture."
+  },
+  "vil_j_stop": {
+   "kind": "strip",
+   "who": [
+    "boy_winter"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "prompt": "Four full-body drawings of the boy in his winter clothes seen exactly from behind, on a road: 1 stumbling forward, one foot caught behind him, arms thrown out; 2 catching himself, bent forward, hands near his knees; 3 standing upright, shoulders dropped, arms hanging, head down; 4 the same, his head a little lower, one hand rising toward his face. Same size in all four."
+  },
+  "vil_j_comfort": {
+   "kind": "strip",
+   "who": [
+    "grandma",
+    "boy_winter"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "prompt": "Four drawings of the grandmother and the boy in his winter clothes on a road, both seen from behind, the grandmother standing just behind the boy at his left: 1 she reaches out, her hand about to touch his shoulder, he stands with his head down; 2 her hand rests on his shoulder; 3 he wipes his eyes with his sleeve, her hand still on his shoulder, she bends her head toward him; 4 he leans against her side, her arm around his shoulders. Same size and place in all four."
+  },
+  "vil_gma_walk": {
+   "kind": "strip",
+   "who": [
+    "grandma"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the grandmother walking straight away from us, seen exactly from behind (her back, the back of her head, her grey bun), relaxed: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides can be told apart, her left arm and leg are in the normal colours and her right arm and leg in the darker shadow tone. 1 the left foot steps forward (its sole hidden, the heel just touching down, the right foot pushing off behind with its sole showing), the right arm swings forward and the left arm back; 2 the weight settles on the left leg, the body a little lower; 3 passing: the left leg straight under her, the right foot lifted, its sole showing behind; 4 up: she rises a little, the right leg swinging forward; 5 the right foot steps forward, the left foot pushing off behind with its sole showing, the left arm swings forward and the right arm back; 6 the weight settles on the right leg; 7 passing: the right leg straight, the left foot lifted behind; 8 up: rising, the left leg swinging forward. All eight at the same size; an arm always swings with the opposite leg."
+  },
+  "vil_k_autumn": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "anchor_camphor",
+     "as": "the same place from the same spot: keep every shape where it is (the tree, its trunk and the reach of its branches, the stone seat, the road, the field edges, the far village and the poles), change only the season and the light to a clear autumn afternoon: the tree still dark green with a few yellow leaves, the paddies a sea of ripe golden rice, half of the field at the middle right already cut to stubble with sheaves standing in it, golden low light, a few leaves on the road"
+    }
+   ],
+   "prompt": "The entrance of the village under its great old camphor tree in autumn, golden afternoon, the rice harvest; nobody in the picture."
+  },
+  "vil_k_winter": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "anchor_camphor",
+     "as": "the same place from the same spot: keep every shape where it is (the tree, its trunk and the reach of its branches, the stone seat, the road, the field edges, the far village and the poles), change only the season and the light to a grey winter day with snow: the tree bare of leaves in snow-lined branches (keep the trunk and branches where they are), snow on the stone seat, the road white with two wheel tracks, the fields under snow with dark stubble showing, a grey-white sky, soft flat light; a far road across the fields at the horizon stays clear"
+    }
+   ],
+   "prompt": "The entrance of the village under its great old camphor tree in winter, a snowy grey day; nobody in the picture."
+  },
+  "vil_k_spring": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "anchor_camphor",
+     "as": "the same place from the same spot: keep every shape where it is (the tree, its trunk and the reach of its branches, the stone seat, the road, the field edges, the far village and the poles), change only the season and the light to a bright spring morning: the tree in fresh light-green new leaves, pink peach blossom on a small tree beside it, young rice seedlings in flooded paddies mirroring a soft blue sky, fresh grass and small flowers along the road, clear morning light from the left"
+    }
+   ],
+   "prompt": "The entrance of the village under its great old camphor tree in spring, a fresh morning; nobody in the picture."
+  },
+  "vil_k_seat": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 3,
+   "anchor": "bbox",
+   "tall": 0.72,
+   "prompt": "Three full-body drawings of the boy, wearing his hat, sitting on the edge of a low seat at knee height, seen in three-quarter view from the front, his body turned to the right, watching a road far off to the right. Draw the boy alone: do not draw the seat (he sits as if on an invisible seat, his bottom level, his legs dangling down in front of it). 1 hands on the seat's edge beside him, legs dangling, chin up, a quiet face; 2 his right leg swung forward; 3 his left leg swung forward, his head turned a little further to the right. Same size and place in all three.",
+   "nudge": {
+    "1": [
+     -2.5,
+     0
+    ],
+    "2": [
+     -39.5,
+     0
+    ]
+   }
+  },
+  "vil_k_harvest": {
+   "kind": "strip",
+   "who": [
+    "grandma",
+    "boy"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "prompt": "Four drawings of the grandmother and the boy (a year older, a little taller, wearing his hat) at the rice harvest, side view, golden autumn light: the grandmother at the left with a small sickle, the boy at the right. 1 she is bent over cutting rice, the boy hugs a big sheaf of cut golden rice to his chest; 2 she straightens with a hand at her back, the boy holds the sheaf out to her proudly; 3 she takes the sheaf with one hand, laughing, her other hand on his head; 4 both laughing, the boy wipes his brow with his wrist. Draw their whole figures down to the feet, standing on bare ground. Same size and place in all four."
+  },
+  "vil_k_winter_boy": {
+   "kind": "strip",
+   "who": [
+    "boy_winter"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three full-body drawings of the boy in his winter clothes, standing in the snow, seen in three-quarter view from behind and to the left, looking at something far away: 1 his hands tucked into his sleeves, looking far off to the right; 2 his head turned to look straight ahead into the distance; 3 his head turned to the left, looking after it, his shoulders dropped. Same size and place in all three."
+  },
+  "vil_k_walk12": {
+   "kind": "strip",
+   "who": [
+    "boy12"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy at twelve, his school bag on his back, walking to the right in pure side view,  calm and steady: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot is on its toes behind, the left arm swings forward and the right arm back; 2 down: weight sinks onto the bent right leg, the left foot peels off behind; 3 passing: the right leg stands straight under the body, the bent left leg passes it, the arms hang by the sides; 4 up: he rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot is on its toes behind, the right arm swings forward and the left arm back; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg stands straight under the body, the bent right leg passes it; 8 up: he rises on the left toes, the right knee swings forward. An arm always swings forward together with the opposite leg, never with the leg of its own side. All eight at the same size."
+  },
+  "vil_dog_trot": {
+   "kind": "strip",
+   "who": [
+    "dog"
+   ],
+   "n": 8,
+   "prompt": "Eight drawings of the dog trotting to the right in pure side view, happy, head up, tail curled high: the eight successive drawings of one complete trot cycle for hand-drawn animation. In a trot the diagonal legs move together; the far legs are in the darker shadow tone. 1 the near front leg and the far hind leg reach forward and touch down, the other diagonal pair pushes back; 2 the body passes over the planted pair; 3 the planted pair pushes back as the other pair swings forward under the body; 4 a brief moment with the paws tucked; 5 the far front leg and the near hind leg reach forward and touch down, the first pair pushes back; 6 the body passes over them; 7 they push back as the first pair swings forward; 8 paws tucked. The tail and ears bob a little; all eight at the same size."
+  },
+  "vil_l_road": {
+   "kind": "plate",
+   "layout": 64.5,
+   "refs": [
+    {
+     "id": "anchor_road",
+     "as": "the same road out of the village: keep its style, palette, poles, road and fields"
+    }
+   ],
+   "prompt": "The road out of the village at sunrise seen exactly from the side: at the left edge the end of a whitewashed village house with a dark tiled roof and its small courtyard gate standing open (a red door leaf, blank red paper strips, no characters), a camphor tree behind it; the pale earth-and-gravel road runs level across the whole picture in the lower third (a boy will walk along it from the gate to the right and a minibus will stop on it at the right); grey concrete utility poles with sagging wires along its far edge; beyond it green paddies in thin mist, a far line of trees and low blue mountains; the low sun behind haze at the right, long soft warm light; wild grass along the near verge at the bottom. Nobody in the picture."
+  },
+  "vil_l_pole": {
+   "kind": "layer",
+   "n": 1,
+   "refs": [
+    {
+     "id": "anchor_road",
+     "as": "the poles of this road: the same concrete, the same morning light"
+    }
+   ],
+   "prompt": "One grey concrete utility pole seen very close, standing upright from the bottom edge to the top edge of the picture, filling the height, a little cracked and stained, a small blank metal plate fixed on it (no marks), a cable running down its side; soft warm sunrise light from the right, its left side in cool shadow."
+  },
+  "vil_l_walk12": {
+   "kind": "strip",
+   "who": [
+    "boy12"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy at twelve leaving home for boarding school: his school bag on his back with a rolled quilt in blue-and-white check strapped on top of it and a red enamel washbasin tied to its side, walking to the right in pure side view,  calm and steady: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot is on its toes behind, the left arm swings forward and the right arm back; 2 down: weight sinks onto the bent right leg, the left foot peels off behind; 3 passing: the right leg stands straight under the body, the bent left leg passes it, the arms hang by the sides; 4 up: he rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot is on its toes behind, the right arm swings forward and the left arm back; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg stands straight under the body, the bent right leg passes it; 8 up: he rises on the left toes, the right knee swings forward. An arm always swings forward together with the opposite leg, never with the leg of its own side. All eight at the same size."
+  },
+  "vil_l_walk13": {
+   "kind": "strip",
+   "who": [
+    "teen"
+   ],
+   "n": 8,
+   "refs": [
+    {
+     "id": "vil_l_walk12",
+     "as": "the same luggage: keep the bag, the rolled quilt and the red washbasin exactly"
+    }
+   ],
+   "prompt": "Eight full-body drawings of the boy at thirteen in his school tracksuit, leaving home for boarding school: a dark-blue school bag on his back with a rolled quilt in blue-and-white check strapped on top of it and a red enamel washbasin tied to its side, walking to the right in pure side view,  calm and steady: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot is on its toes behind, the left arm swings forward and the right arm back; 2 down: weight sinks onto the bent right leg, the left foot peels off behind; 3 passing: the right leg stands straight under the body, the bent left leg passes it, the arms hang by the sides; 4 up: he rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot is on its toes behind, the right arm swings forward and the left arm back; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg stands straight under the body, the bent right leg passes it; 8 up: he rises on the left toes, the right knee swings forward. An arm always swings forward together with the opposite leg, never with the leg of its own side. All eight at the same size."
+  },
+  "vil_m_wide": {
+   "kind": "plate",
+   "layout": 70.5,
+   "refs": [
+    {
+     "id": "vil_l_road",
+     "as": "the same morning on the same road: keep its light, palette and brushwork"
+    }
+   ],
+   "prompt": "A wide view at sunrise of the land beyond the village, from a little above: the village's white houses and trees at the lower left; the pale road comes out of the village and runs away to the right across the green paddies, diagonally into the distance, passes behind a clump of trees in the right middle distance and goes on, thin, into the bright morning haze near the horizon at the right; low mist lying over the fields; the low sun in the haze at the upper right; far low hills fading into the light. The road empty."
+  },
+  "vil_minibus": {
+   "kind": "prop",
+   "who": [
+    "teen"
+   ],
+   "n": 5,
+   "refs": [
+    {
+     "id": "vil_l_walk13",
+     "as": "the boy and his luggage: keep his face, tracksuit, bag, quilt roll and washbasin exactly"
+    }
+   ],
+   "prompt": "Five drawings of the same small rural minibus, seen exactly from the side and facing right, as large as the space allows, all five at exactly the same size and place: a white body with a blue stripe, a row of side windows with the dim shapes of a few seated passengers, a roof rack with bags, a sliding passenger door in the middle-front of the body, black tyres with silver hubs, a little dust. 1 driving, the door closed: the hubs' spokes in one position; 2 driving, the door closed: the spokes turned an eighth of a turn, the body a little lower; 3 stopped, the door slid open showing a dark step; 4 stopped, the door open, the boy of the reference with his luggage climbing in: one foot up on the step, a hand on the door frame, his back half turned to us; 5 stopped, the door open, the boy standing on the step inside the doorway, turning to look back over his shoulder. No writing, no numbers, no signs.",
+   "rows": 2
+  },
+  "vil_k_summer_a": {
+   "kind": "key",
+   "composite": 55,
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "prompt": "The entrance of the village under its great camphor tree on a late summer afternoon, framed a little closer than the composite: the long stone seat under the tree lies in the left half of the picture and is about a third of the picture wide. The boy (eight years old, straw hat, yellow T-shirt, navy shorts) SITS ON the stone seat near its right end, facing right toward the road, his legs dangling over the front edge without reaching the ground, his hands on the edge of the seat; seated, he is about one and a half times as tall as the seat is high. The yellow dog sits upright on the ground just to the right of the seat, as tall as the seat, looking the same way. Dappled shade under the tree, green rice, the earth road in the foreground running off to the right."
+  },
+  "vil_k_autumn_a": {
+   "kind": "key",
+   "composite": 57.2,
+   "who": [
+    "boy",
+    "grandma"
+   ],
+   "refs": [
+    {
+     "id": "vil_k_summer_a",
+     "as": "the same place seen from the same spot in another season: keep the composition and the camera exactly (the great tree at the left with the long stone seat under it, the earth road in the foreground, the fields and the far village and hills), in the same painting style"
+    }
+   ],
+   "prompt": "The same village entrance in autumn at harvest: the rice is ripe gold, the tree's leaves are turning and a few are falling, warm low sun. In the field just beyond the stone seat the grandmother, bent over, cuts rice with a sickle, a row of cut sheaves beside her; the boy (no hat, yellow T-shirt, navy shorts), up to his knees in the rice, carries a sheaf toward her in both arms. They are small in the picture, about a quarter of its height, standing IN the rice (it hides their feet)."
+  },
+  "vil_k_winter_a": {
+   "kind": "key",
+   "composite": 59.5,
+   "who": [
+    "boy_winter"
+   ],
+   "refs": [
+    {
+     "id": "vil_k_summer_a",
+     "as": "the same place seen from the same spot in another season: keep the composition and the camera exactly (the great tree at the left with the long stone seat under it, the earth road in the foreground, the fields and the far village and hills), in the same painting style"
+    }
+   ],
+   "prompt": "The same village entrance in deep winter: the tree bare, snow on the seat, the road and the fields, a pale grey sky, snow in the air. The boy in his red padded jacket and cream scarf stands beside the stone seat, seen in three-quarter view from behind, hands in his sleeves, looking out toward the far road at the right, where a small white coach is driving along, far away and tiny, between the snowy fields."
+  },
+  "vil_k_spring_a": {
+   "kind": "key",
+   "composite": 61.6,
+   "who": [
+    "boy12",
+    "dog"
+   ],
+   "refs": [
+    {
+     "id": "vil_k_summer_a",
+     "as": "the same place seen from the same spot in another season: keep the composition and the camera exactly (the great tree at the left with the long stone seat under it, the earth road in the foreground, the fields and the far village and hills), in the same painting style"
+    }
+   ],
+   "prompt": "The same village entrance in spring: the tree in fresh leaf, pink blossom on small trees, the paddies flooded and bright, petals in the air, clear morning light. The boy at twelve (white school shirt with a red scarf, dark blue trousers, blue school backpack) walks to the right along the earth road in the foreground, in the left third of the picture, in mid-step; the yellow dog trots just behind him. He is about a third of the picture tall."
+  },
+  "vil_j_a": {
+   "kind": "key",
+   "who": [
+    "boy_winter",
+    "grandma"
+   ],
+   "prompt": "A grey winter morning on the road out of the village, frost on the stubble fields, concrete poles along the road, bare trees and far hills: a small white coach with a blue stripe and bundles on its roof drives away down the road; a little boy in a red padded jacket and cream scarf runs after it, away from us, down the middle of the road; his grandmother in a blue flowered jacket, seen from behind, comes after him from the bottom left of the picture."
+  },
+  "vil_j_b": {
+   "kind": "key",
+   "edit": "vil_j_a",
+   "who": [
+    "boy_winter",
+    "grandma"
+   ],
+   "prompt": "A few seconds later: the coach is gone (it has turned off behind the far trees; the road is empty). The boy stands still in the middle of the road, a little further away, seen from behind, his arms hanging and his head low; the grandmother stands beside him at his left, seen from behind, her right hand on his left shoulder."
+  },
+  "vil_k_winter_b": {
+   "kind": "key",
+   "edit": "vil_k_winter_a",
+   "who": [
+    "boy_winter"
+   ],
+   "prompt": "Two seconds later: the small white coach on the far road has driven on to the left and is now at the left of the far road, about to pass out of sight behind the great tree. The boy has not moved from the spot: exactly the same stance, feet in exactly the same place; only his head has turned to the left, following the coach."
+  },
+  "vil_b_a": {
+   "kind": "key",
+   "composite": 12,
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "prompt": "Early morning on a long grass ridge between young rice paddies, seen exactly from the side at the boy's eye height, as in the rough frame: a low pink and gold sky with soft clouds, the sun just above the far violet mountains at the right, misty fields stretching back to the horizon, flooded paddies behind the ridge glinting. The narrow earth footpath along the top of the ridge runs straight across the whole picture with its surface at about three quarters of the picture's height, grass and a few small wildflowers along its near edge. the boy (eight years old: his upright tuft of hair, straw hat with a red band, yellow T-shirt, navy shorts, sandals) runs to the right along the footpath at about a third of the picture's width from the left, in full stride: his left foot pushing off the path, his right knee forward, his right arm reaching forward and up, his face turned up toward the upper right, laughing; he is about three tenths of the picture tall. The yellow dog bounds along the path just behind him at his left, in mid-gallop, its four legs gathered, about half his height. Correct the rough frame: both of them run ON the path, the boy's and the dog's feet in contact with it or just lifting off it, with soft contact shadows; the dog is a whole dog the right size beside an eight-year-old. Nothing in the air: no dragonfly, no insects, no birds, no kite."
+  },
+  "vil_b_m": {
+   "kind": "key",
+   "composite": 14.75,
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "refs": [
+    {
+     "id": "vil_b_a",
+     "as": "the same tracking shot five seconds earlier: keep the boy, the dog, the sky, the light, the far fields and the ridge exactly in this style"
+    }
+   ],
+   "prompt": "The same tracking shot a few seconds later, the camera having moved right with him: the same pink and gold morning sky, sun and far mountains (they hardly move), the same ridge path across the picture at three quarters of its height. Here a narrow irrigation ditch cuts across the ridge just left of the middle of the picture: a gap in the path, about as wide as the boy is tall, with dark water at the bottom and two flat stones at its edges. the boy (eight years old: his upright tuft of hair, straw hat with a red band, yellow T-shirt, navy shorts, sandals) has just landed on the path on the right side of the ditch, a little right of the middle of the picture: his right foot planted on the path, his left foot coming down behind it, knees bent to take the landing, both arms flung out wide for balance, laughing with his mouth open, looking up toward the upper right; about three tenths of the picture tall. The yellow dog is in mid-leap over the ditch just behind him at the left, its forelegs reaching for the far bank, about half his height. Correct the rough frame: the ditch is a real gap in the ridge, the boy lands on firm ground right of it, the dog is a single whole dog. Nothing in the air: no dragonfly, no insects, no birds."
+  },
+  "vil_b_b": {
+   "kind": "key",
+   "composite": 18.4,
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "refs": [
+    {
+     "id": "vil_b_m",
+     "as": "the same tracking shot four seconds earlier: keep the boy, the dog, the sky, the sun, the far fields, the ridge path and the water in front of it exactly in this style"
+    }
+   ],
+   "prompt": "The same tracking shot at its end, the camera come to rest: the same pink and gold morning sky, sun and far mountains, the same ridge path across the picture at three quarters of its height. At the right edge of the picture the ridge path meets a wider pale earth road that runs away from us at the right toward the village. the boy (eight years old: his upright tuft of hair, straw hat with a red band, yellow T-shirt, navy shorts, sandals) has stopped on the path at about two fifths of the picture's width from the left, standing on both feet, seen from the side, facing right; his face turned up to the upper right, his right hand raised high and open as if waving something goodbye, his left hand at his side, a happy breathless smile; about three tenths of the picture tall. The yellow dog has stopped on the path about two of its lengths ahead of him at the right, standing on its four legs, its head turned back to look at him, tail curled up; about half his height. Correct the rough frame: the dog stands on the path, not in the rice; both stand in true contact with the path, with soft contact shadows. Nothing in the air: no dragonfly, no insects, no birds."
+  },
+  "vil_c_a": {
+   "kind": "key",
+   "composite": 18.6,
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "refs": [
+    {
+     "id": "vil_b_a",
+     "as": "the same boy on the same morning a minute earlier: keep him and the warm morning light"
+    }
+   ],
+   "prompt": "A big summer morning, seen from low behind the boy: a straight earth path along a grass ridge runs from the bottom middle of the picture straight away between wide shining flooded paddies to the far horizon, a weeping willow at the left, a great round tree at the right, far hills, the low sun over the horizon a little right of the path, its glitter on the water. the boy (eight years old: his upright tuft of hair, straw hat with a red band, yellow T-shirt, navy shorts, sandals), seen exactly from behind, stands at the head of the path in the middle of the picture, his feet on the path at about four fifths of the picture's height, about a fifth of the picture tall; his right hand lifts the brim of his straw hat as he looks out along the path. The yellow dog sits on the path a little behind him at his left, seen from behind, its tail curled, about a tenth of the picture tall. Correct the rough frame: both on the path, the right size for where they are, the boy's two feet on the ground; nobody else; nothing in the air."
+  },
+  "vil_d_a": {
+   "kind": "key",
+   "composite": 24.8,
+   "who": [
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "vil_kite",
+     "as": "his kite: keep its shape and colours (a red and yellow diamond with a long tail of ribbons)"
+    }
+   ],
+   "prompt": "Noon in high summer, framed much closer than the rough frame: a green grassy hill rises from the lower left to its round crest at the upper right, a worn footpath climbing it; below at the left the paddies, a few village roofs and blue mountains; towering white cumulus in a deep blue sky. the boy (eight years old: his upright tuft of hair, straw hat with a red band, yellow T-shirt, navy shorts, sandals) runs up the footpath toward the right, in the left third of the picture, about a quarter of the picture tall, in mid-stride with one foot on the path, his face turned back over his left shoulder toward his kite, laughing; in his right hand a small wooden spool. The kite (a red and yellow diamond with a long ribbon tail) is low in the air behind him at the upper left, just lifting on the wind, on one thin taut string from his spool. Correct the rough frame: the boy is large enough to read his face, his feet on the path; one kite, one string, joined to his spool; nothing else in the air."
+  },
+  "vil_e_a": {
+   "kind": "key",
+   "composite": 29.2,
+   "who": [
+    "boy"
+   ],
+   "prompt": "Seen from straight above, noon: long bright green hilltop grass with a few white clover heads, the blades leaning with the wind. the boy (eight years old: his upright tuft of hair, straw hat with a red band, yellow T-shirt, navy shorts, sandals) without his hat lies on his back in the grass, his body on a diagonal from upper left (head) to lower right (feet), his arms spread wide, eyes closed, a small contented smile; he is about two thirds of the picture tall, all of him between the top eighth and the bottom eighth of the picture. His straw hat lies upside down in the grass near his head at the upper left. A thin white kite string runs from the index finger of his right hand straight off the top edge of the picture. No dog yet. Correct the rough frame: one coherent child with two arms and two legs pressed into the grass, his sandals on his feet, soft shade where his body lies; nothing in the air."
+  },
+  "vil_f_a": {
+   "kind": "key",
+   "composite": 33.3,
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "prompt": "An afternoon on the hilltop: below us the wide green valley of paddies, a great tree standing alone in the middle of it, an earth road winding from the middle of the valley away to the right and up to the far hills, where it goes over a low rise and out of sight; small far villages, blue hills, white clouds. Framed so that the two figures are fully inside the middle three quarters of the picture's height: the boy (eight years old: his upright tuft of hair, straw hat with a red band, yellow T-shirt, navy shorts, sandals) without his hat sits in the grass at the lower left, seen in three-quarter view from behind (we see his cheek and the line of his face, not his eyes), his knees up, his arms resting on them, looking out over the valley to the road; seated he is about two fifths of the picture tall. His straw hat lies in the grass beside him at his left. The yellow dog sits upright close at his right side, seen from behind, looking out the same way, its head at the height of his shoulder. Far off on the road, near the rise, a small white country minibus drives away from us, tiny (about a fortieth of the picture tall), all four wheels on the road, a little dust behind it. Correct the rough frame: the boy's head and the dog's head must not be cut by the bottom of the picture; both sit in true contact with the grass."
+  },
+  "vil_g_a": {
+   "kind": "key",
+   "composite": 36.3,
+   "who": [
+    "boy_winter",
+    "dad",
+    "mom",
+    "grandma"
+   ],
+   "prompt": "New Year's Eve, a cold clear night outside a village house: the blue-grey plastered wall, the red wooden front door at the left with plain red paper strips at its sides (only blank red paper, no characters, no marks), a red lantern glowing above it, and in the middle the big lit window with dark wooden cross bars. Inside, warm lamplight: the family sit round a table laden with dishes and bowls, seen through the glass from the chest up, from left to right: the father (navy padded jacket), the boy (eight years old: his upright tuft of hair, red padded jacket, cream knitted scarf, dark trousers), the mother (red padded jacket, grey scarf, hair tied back), the grandmother (blue jacket with a white flower pattern, grey hair in a bun); all laughing together, the boy in the middle of it, his head lower than the grown-ups'. Each of them sits behind the table inside the room, the window's cross bars in front of them. Correct the rough frame: four whole, coherent people at the right size for the room, the boy clearly a small child among them; the cross bars of the window drawn over them; no text or symbols on the door strips or anywhere; nothing in the air."
+  },
+  "vil_g2_a": {
+   "kind": "key",
+   "composite": 38.4,
+   "who": [
+    "boy_winter"
+   ],
+   "refs": [
+    {
+     "id": "vil_g_a",
+     "as": "the same family's house on the same night a moment earlier: keep the boy, his clothes and the night light"
+    }
+   ],
+   "prompt": "New Year's Eve, seen from just inside the open front door of the house, looking out into the night: the dark wooden door posts stand at the left and right edges of the picture, the worn threshold at the bottom; beyond it the yard of beaten earth, the white yard wall across the middle of the picture with its red gate and two glowing red lanterns, the dark tiled roofs of the neighbours and bare trees above the wall, and above them a wide deep blue night sky, open and empty. Warm lamplight from the doorway spills out on the ground. the boy (eight years old: his upright tuft of hair, red padded jacket, cream knitted scarf, dark trousers) runs out into the yard away from us, seen from behind, a few steps beyond the threshold, in mid-stride, his feet on the ground at about four fifths of the picture's height, about three tenths of the picture tall; in his right hand, held out at his side, a lit sparkler with a small bright fizz of light at its tip. Correct the rough frame: the boy is whole and inside the picture (not cut by its bottom), running on the ground with a soft shadow; nobody else yet. The sky stays empty: no fireworks, no stars, no smoke."
+  },
+  "vil_h_a": {
+   "kind": "key",
+   "who": [
+    "boy_winter",
+    "dad",
+    "mom",
+    "grandma"
+   ],
+   "refs": [
+    {
+     "id": "vil_g_a",
+     "as": "the same family on the same night: keep their faces, clothes and colours"
+    },
+    {
+     "id": "vil_g2_b",
+     "as": "the same yard on the same night seen from the doorway: keep the yard wall, the red gate, the lanterns and the night light"
+    }
+   ],
+   "prompt": "New Year's Eve in the family's yard at night, seen from low down: the camera is at the height of the father's waist and tilted up, so that the night sky fills the upper two thirds of the picture. Low along the bottom of the picture, none of it rising above the lower third: at the left edge the corner of the family's house with its open front door glowing warm, in which the mother (red padded jacket, grey scarf) and the grandmother (blue flowered jacket) stand small on the doorstep looking up at the sky; then the white yard wall with its red gate under a small tiled roof and two glowing red lanterns; beyond the wall dark tiled roofs and a few bare trees. Left of the centre and close to us the father (navy padded jacket, short black hair) stands seen from the thighs up, turned three quarters to the right, his face lifted to the sky at the upper right, smiling; the boy (eight years old: his upright tuft of hair, red padded jacket, cream knitted scarf, dark trousers) sits astride his father's shoulders: his legs hang down over his father's chest on either side of the neck, the father's two hands hold the boy's two shins, the boy's two hands rest on top of his father's head, and he looks up to the upper right with his mouth open in wonder. The two are one coherent figure group about three quarters of the picture tall; the top of the boy's head is a sixth of the picture below its top edge, so that his arms can be thrown up inside the picture. Their faces and the fronts of their jackets catch a soft warm light from the sky at the right. The sky is a deep, even dark blue, wide open and completely empty: no fireworks, no sparks, no smoke, no stars, no moon, no clouds."
+  },
+  "vil_i_a": {
+   "kind": "key",
+   "composite": 46.6,
+   "who": [
+    "boy_winter",
+    "dad",
+    "mom",
+    "grandma",
+    "dog"
+   ],
+   "refs": [
+    {
+     "id": "vil_h_a",
+     "as": "the same family the night before: keep their faces, clothes and colours"
+    }
+   ],
+   "prompt": "A grey winter dawn on the village road in front of the grandmother's house: frost on the ground, a white plastered wall with a grey tiled top across the back, the red double gate at the right, a bare tree above the wall, a pale grey sky; a few scraps of red firecracker paper lie on the frosty road. On the road in the middle of the picture, all standing with their feet just above the bottom eighth of the picture: the father (navy padded jacket) stands holding a big striped woven travel bag in his right hand, another at his feet, about half the picture tall; the mother (red padded jacket, grey scarf) stands at his left holding the boy (eight years old: his upright tuft of hair, red padded jacket, cream knitted scarf, dark trousers) by the hand; the boy stands close against her, his head at her waist, looking up at her. The grandmother (blue flowered jacket) stands before her red gate at the right, her hands clasped in front of her. The yellow dog sits on the road beside the boy. The road at the left of the picture is empty: no vehicle. Correct the rough frame: no bus or coach anywhere; everyone stands upright in true contact with the ground, the right size for where they stand; nothing in the air."
+  },
+  "vil_l_a": {
+   "kind": "key",
+   "composite": 63.9,
+   "who": [
+    "boy12",
+    "grandma",
+    "dog"
+   ],
+   "refs": [
+    {
+     "id": "vil_l_walk13",
+     "as": "his luggage: keep the dark-blue school bag, the rolled quilt in blue-and-white check strapped on top and the red enamel washbasin tied to its side exactly"
+    },
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus: keep its design and colours exactly (white body, blue stripe, roof rack with bags, sliding door just behind the front wheel)"
+    }
+   ],
+   "prompt": "Sunrise on the village road, seen exactly from the side, as in the rough frame: at the left the grandmother's gateway (grey brick posts, plain red paper strips with no marks) under a big old tree and the corner of her house, the pale earth road running across the whole picture in the lower part, utility poles with wires, paddies and misty hills beyond, the low sun at the right, warm gold light. Close to the camera, a little left of the middle of the picture, a wooden utility pole stands from the bottom edge to the top edge, soft and out of focus, dark in its own shade, about an eighth of the picture wide. The grandmother (blue flowered jacket) stands in her gateway, waving with her raised right hand, about a fifth of the picture tall. The boy at twelve (his model sheet: his upright tuft of hair, white school shirt, red scarf, dark-blue trousers, white trainers) walks to the right along the near half of the road, between the gateway and the near pole, seen from the side, in mid-step, his luggage: a dark-blue school bag on his back with a rolled quilt in blue-and-white check strapped on top of it and a red enamel washbasin tied to its side; he is about a quarter of the picture tall, his feet on the road above the bottom eighth of the picture. The yellow dog trots beside him on the near verge, at his pace. the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack, a sliding passenger door just behind the front wheel) stands waiting on the far half of the road at the right of the picture, facing right, its sliding door closed, all its wheels on the road; it is about twice his height. Correct the rough frame: no vehicle at the left; the minibus stands on the road at the right; the boy and the dog walk on the road in true contact with it; nothing in the air."
+  },
+  "vil_m_a": {
+   "kind": "key",
+   "composite": 69.8,
+   "who": [],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus: keep its design and colours exactly (white body, blue stripe, roof rack with bags)"
+    }
+   ],
+   "prompt": "Sunrise, wide, from a little above: at the left the village (tiled roofs, white walls, a big tree), and from it an earth road runs out across the flooded paddies, winding to the right and away to a far bend near a clump of trees at the right; misty hills, the low sun at the right, its gold glitter on the paddies, morning haze over the far fields. the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack, a sliding passenger door just behind the front wheel) drives along the road just beyond the village, going away from us to the right, small (about a twentieth of the picture tall), all its wheels on the road. Nobody else. Correct the rough frame: the minibus sits on the road, the right size for its distance; nothing in the air."
+  },
+  "vil_c_b": {
+   "kind": "key",
+   "edit": "vil_c_a",
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "prompt": "Six seconds later: the boy has walked a long way down the path, straight away from us: he is now a small figure in the middle of the path, much farther along it, about a fourteenth of the picture tall, seen exactly from behind in mid-step, his hands at his sides, his straw hat on; his feet are on the path where it is that narrow. The yellow dog trots on the path one body length behind him, seen from behind, its tail up, small too (half his height). The near part of the path is empty. Everything else exactly as it is."
+  },
+  "vil_d_b": {
+   "kind": "key",
+   "edit": "vil_d_a",
+   "who": [
+    "boy"
+   ],
+   "prompt": "Two and a half seconds later, the camera has not moved: the boy has run on up the footpath to the right and has stopped higher up the slope, at about two thirds of the picture's width, both feet planted on the path; he has turned round to face back toward the left, laughing, his left hand shading his eyes, his right hand holding the small wooden spool up in front of him; he is the same size as before. His kite (the same red and yellow diamond with its ribbon tail) has climbed high into the sky at the upper left, smaller with height, on one thin taut string from his spool. Everything else exactly as it is."
+  },
+  "vil_e_b": {
+   "kind": "key",
+   "edit": "vil_e_a",
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "prompt": "Four seconds later: the yellow dog has come in and lies on its side in the grass along the boy's right side (at the right of the picture), its back against his outstretched arm, its head near his shoulder, eyes half closed, about as long as his body is from shoulder to knee. The boy has not moved at all, his arms and legs exactly where they were and the string still at his finger; only his eyes are now open, looking straight up, and his smile is wider. Everything else exactly as it is."
+  },
+  "vil_f_b": {
+   "kind": "key",
+   "edit": "vil_f_a",
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "prompt": "Three seconds later: the small minibus has gone on up the road and over the far rise (the road is empty). The boy sits in exactly the same place; his head has sunk a little, quiet. The dog has turned toward him and leans its head against his side, and his right hand rests on top of the dog's head between its ears (his arm and the dog's head one clear, connected drawing). Everything else exactly as it is."
+  },
+  "vil_g_b": {
+   "kind": "key",
+   "edit": "vil_g_a",
+   "who": [
+    "dad",
+    "mom",
+    "grandma"
+   ],
+   "prompt": "Two seconds later: the boy's place at the table is empty (he has slipped down under the table and away toward the door at the left). The father, the mother and the grandmother are still seated where they were and have turned their heads to the left after him, laughing. Everything else exactly as it is."
+  },
+  "vil_g2_b": {
+   "kind": "key",
+   "edit": "vil_g2_a",
+   "who": [
+    "boy_winter",
+    "dad"
+   ],
+   "prompt": "Four seconds later: the boy stands still farther out in the middle of the yard, seen from behind, about a fifth of the picture tall, his feet together on the ground, holding his lit sparkler high above his head in his right hand, his face turned up to the sky. His father (navy padded jacket, dark trousers, short black hair) has come out after him and stands two steps behind him at his right, a little nearer to us, seen from behind, his face turned up to the sky too, about three tenths of the picture tall, his feet on the ground. Everything else exactly as it is; the sky stays empty."
+  },
+  "vil_h_b": {
+   "kind": "key",
+   "edit": "vil_h_a",
+   "who": [
+    "boy_winter",
+    "dad",
+    "mom",
+    "grandma"
+   ],
+   "prompt": "A few seconds later, quieter: the boy, still sitting astride his father's shoulders exactly as before, has wrapped both arms round his father's head and rests his cheek on top of his hair, his eyes half closed, smiling; the father smiles, his face still lifted a little, his two hands still holding the boy's shins. In the doorway the mother and the grandmother stand where they stood, smiling at the two of them. Everything else exactly as it is; the sky stays empty."
+  },
+  "vil_l_m": {
+   "kind": "key",
+   "edit": "vil_l_a",
+   "who": [
+    "grandma",
+    "dog"
+   ],
+   "prompt": "Two and a half seconds later: the boy has walked on to the right and is now exactly behind the near out-of-focus pole, which hides him completely: nothing of him or his luggage shows on either side of the pole. The yellow dog trots on along the near edge of the road just to the right of the pole, at a walking pace, facing right. The grandmother still stands in her gateway, her waving hand lowered to her chest, watching him go. The minibus stands where it stands, its door closed. Everything else exactly as it is."
+  },
+  "vil_m_b": {
+   "kind": "key",
+   "edit": "vil_m_a",
+   "who": [],
+   "prompt": "Two seconds later: the minibus has driven on along the same road, away to the right, and is now far off where the road reaches the clump of trees at the far bend: tiny (about a fiftieth of the picture tall), pale in the morning haze, its wheels on the road, about to pass behind the trees. The road near the village is empty. Everything else exactly as it is."
+  },
+  "vil_l_door": {
+   "kind": "key",
+   "edit": "vil_l_m",
+   "who": [
+    "teen",
+    "grandma",
+    "dog"
+   ],
+   "refs": [
+    {
+     "id": "vil_l_walk13",
+     "as": "his luggage: keep the dark-blue school bag, the rolled quilt in blue-and-white check strapped on top and the red enamel washbasin tied to its side exactly"
+    }
+   ],
+   "prompt": "Three seconds later: the boy, now thirteen (the model sheet: his upright tuft of hair, no glasses, the white-and-blue school tracksuit, white trainers), with the same luggage on his back, has walked on past the pole and reached the waiting minibus: its sliding passenger door, just behind its front wheel, stands open, and he stands at the doorway seen from the side, facing right, his right foot up on its step and his left foot on the road, his left hand on the door frame, about to climb in. Standing at the minibus, his head reaches about two thirds of the minibus's height. The yellow dog has stopped on the near edge of the road a little right of the pole and sits there upright, watching him. The grandmother stands in her gateway, her hand at her chest. The minibus stands exactly where it stood. Everything else exactly as it is."
+  },
+  "vil_l_b": {
+   "kind": "key",
+   "edit": "vil_l_door",
+   "who": [
+    "teen",
+    "grandma",
+    "dog"
+   ],
+   "prompt": "A second and a half later: the boy has climbed in and the sliding door is shut; the minibus has started off and rolled forward to the right by about half its length, its wheels on the road; the boy's face looks back out of the side window just behind the door. The yellow dog sits where it sat, its head raised after the minibus. The grandmother in her gateway waves again with her raised right hand. Everything else exactly as it is."
+  },
+  "vil_i_b": {
+   "kind": "key",
+   "edit": "vil_i_a",
+   "who": [
+    "boy_winter",
+    "dad",
+    "mom",
+    "grandma",
+    "dog"
+   ],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the small minibus: keep its design and colours exactly (white body, blue stripe, roof rack with bags and bundles, sliding passenger door just behind the front wheel)"
+    }
+   ],
+   "prompt": "Four seconds later: the small white minibus (white body, a blue stripe along its side, bags and bundles tied on its roof rack, a sliding passenger door just behind the front wheel) has driven in from the left along the road and stands at the left of the picture on the empty stretch of road in front of the house, facing right toward the family, all four wheels on the frosty road, its front about two fifths of the way across the picture; its sliding passenger door, just behind the front wheel, stands open. It is about one and a half times as tall as the father. The mother has crouched down on one knee and hugs the boy tight in both arms, the boy's arms round her neck and his face on her shoulder (the two of them one clear, connected drawing). The father stands beside them, a bag in his left hand, his right hand resting on the boy's head. The grandmother before her gate presses one hand to her chest. The dog still sits beside them. Everything else exactly as it is."
+  },
+  "vil_ridge_mid": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "vil_ridge_bg",
+     "as": "the same place at the same hour: keep its paddies, its light, its sky, its palette and the painting style"
+    }
+   ],
+   "prompt": "The paddies at dawn seen side on from a low bank: a raised earth ridge with a footpath on it runs level right across the picture a little below its middle, grass and a few small flowers on its banks. Exactly in the middle of the picture a narrow irrigation ditch, about a twentieth of the picture wide, cuts through the ridge from the far paddy to the near one, a flat stone at each of its edges, water glinting in it. Young rice stands in flooded paddies beyond the ridge and in front of it, mirroring the sky. Far violet hills, the low sun above them at the right, pink clouds in a blue-violet sky."
+  }
+ }
+}

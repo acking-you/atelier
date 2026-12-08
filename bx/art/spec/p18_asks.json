@@ -1,0 +1,520 @@
+{
+ "assets": {
+  "ask_night": {
+   "kind": "picture",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "sch_study_alone",
+     "as": "this very classroom at this very hour, seen from the back of the room: keep the place (its walls and their green dado, its desks and chairs, the towers of books, its tall windows with the moon, its one lit tube), this cold blue night light and this manner of painting exactly; the new picture shows the same room from the opposite end"
+    }
+   ],
+   "prompt": "The classroom of the reference late at night, seen the other way round: from the FRONT of the room, from high up on the front wall above the blackboard, looking down and back over the desks toward the back wall (a steep view from above, about forty degrees down: we look onto the desk tops). Five rows of wooden school desks with metal frames, six desks to a row, straight and evenly spaced, the nearest row at the bottom of the picture and the furthest near the back wall; behind each desk (on its far side from us) a wooden chair stands pushed in. On every desk a tall pile of books and test papers stands at one corner; an open exercise book or a pen lies here and there. Everyone has gone home: every chair is empty but one. All the tube lights are switched off except one, which hangs over the middle of the room: its cold white light falls in one pool on the desk in the middle of the THIRD row and a little on its neighbours; the rest of the room lies in deep blue dimness, the back wall with its dark back blackboard almost lost in it. Along the RIGHT wall (the left wall of the reference) the tall windows are black night, the full moon low in one of them; a pale bar of moonlight lies across a few desks on the right. At the lit desk, alone in the room, sits the schoolboy with glasses (his model sheet: thin black rectangular glasses, his hair with its upright tuft, the blue-and-white school tracksuit jacket), FACING US, bent low over his exercise book, writing with his right hand (on our left), his left forearm lying on the desk: because he is bowed we see the top of his head, his shoulders and his forearms. On his desk the open exercise book lies in front of him and his pile of books stands at the corner on OUR RIGHT, where it hides nothing of him. He sits on his chair, his knees and feet under the desk. His head is at 50% of the picture's width and 46% of its height; he with his desk and chair is about 34% of the picture's height tall. Nobody else and nothing alive is in the room. No head, desk or pile of books near him is cut by an edge of the picture. No lettering on any book or wall."
+  },
+  "ask_hall": {
+   "kind": "picture",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "sch_hall_b",
+     "as": "this very examination hall at this very moment, seen from the back of the room: keep the place (its walls, its single desks and chairs, its tall sunlit windows), the candidates' white summer shirts, this glaring June light and this manner of painting exactly; the new picture shows the same hall from the opposite end"
+    }
+   ],
+   "prompt": "The examination hall of the reference on a hot June afternoon, seen the other way round: from the FRONT of the room, from high up on the front wall above the blackboard, looking down and back over the candidates toward the back wall (a steep view from above, about forty degrees down: we look onto the desk tops and onto the tops of bowed heads). Single desks set well apart in five rows of six, straight and evenly spaced, the nearest row at the bottom of the picture and the furthest near the back wall; on every desk only an examination paper, an answer sheet and a pen or two: no books anywhere. At every desk a candidate in the white short-sleeved summer school shirt sits on a chair FACING US, bent low over the paper, writing: we see the tops of their heads (boys and girls, every one a different person: short hair, a ponytail, a bob, a fringe), their shoulders and their forearms; nobody looks up. In the middle of the THIRD row sits the schoolboy with glasses (his model sheet: thin black rectangular glasses, his hair with its upright tuft; now eighteen, in the summer uniform: a white short-sleeved shirt with a thin blue trim at the collar, dark-blue trousers with a white stripe), bent low over his paper writing with his right hand (on our left) like all the others. His head is at 50% of the picture's width and 46% of its height; he with his desk and chair is about 34% of the picture's height tall. White glaring sunlight comes through the tall windows along the RIGHT wall (the left wall of the reference) and lies in bright slanting bars across the desks, the white shirts and the pale floor; the left side of the room is in soft warm shade. On the back wall: a long green blackboard with only chalk smudges, a round white wall clock above it; in front of it, at the back of the room, one teacher (a woman in a light blouse and dark trousers) stands still with her hands behind her back, watching the room. Everyone sits on a chair, in contact with it; sizes shrink naturally with distance. No head is cut by an edge of the picture. No lettering on anything."
+  },
+  "ask_night_nohim": {
+   "kind": "key",
+   "edit": "ask_night",
+   "who": [],
+   "prompt": "Exactly the same picture: the empty classroom late at night seen from above the blackboard, one tube lit. Only this changes: the boy who sits at the lit desk (the only person in the room, a little right of the middle) is gone, and so are his desk, his books and his chair: where they stood we see the bare floor in the pool of cold light, and behind it the desks of the next row exactly as they are. The room is now quite empty of people, and there is a gap in the third row where his desk was. Nothing else changes: every other desk, chair, pile of books, light and shadow exactly where it is, the same view and the same manner of painting."
+  },
+  "ask_hall_nohim": {
+   "kind": "key",
+   "edit": "ask_hall",
+   "who": [],
+   "prompt": "Exactly the same picture. Only this changes: the boy with glasses and the upright tuft of hair who sits in the second row from the front, third from the left (his head at 43% of the picture's width and 46% of its height) is gone, and so are his desk, his paper and his chair: where they stood we see the bare sunlit floor with its bars of light, and behind it the candidates of the next row exactly as they are. There is a gap in his row where his desk was. Nothing and nobody else changes: every other candidate, desk, chair and paper, the teacher at the back, every light and shadow exactly where it is, the same view and the same manner of painting."
+  },
+  "night_up16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 4,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "ask_night",
+     "as": "the classroom at night in which he sits (the one boy in the picture): draw him exactly as he sits there: this view of him from the front and from high above, his desk with its exercise book and its pile of books, his chair, his size against the desk, this cold white light from the tube straight above him"
+    }
+   ],
+   "prompt": "Sixteen drawings of the boy at seventeen (blue-and-white school tracksuit jacket and trousers, white trainers, thin black rectangular glasses, his hair with its upright tuft) sitting at his school desk, seen from the FRONT and from high above exactly as in the reference: he faces us and we look down onto his desk top. In every drawing the desk IS drawn, complete (its wooden top with his open exercise book on it and a pile of books at the corner on OUR RIGHT, its metal legs down to the floor), and so are his chair behind him and his knees, lower legs and feet under the desk; the room, the floor and the other desks are NOT drawn. It is late at night; alone, he has been writing for hours. He stops, lifts his face to something high above him (to us) and calls out to it to look at him; no answer comes; he bends to the page again. One continuous piece of acting in sixteen even moments, in four rows of four, all at the same size. The desk is drawn at its true size against him, as in the reference: its top is about two and a half times as wide as his head and deeper than his forearms are long, his elbows well inside its edges. The desk, the books, the chair, his seat, his legs and his feet stay in exactly the same place in every drawing: only his head, his shoulders and his hands move. (1) bent low over the desk, writing: his head down so that we see the top of his head with its upright tuft, the pen in his right hand (on OUR LEFT) on the open exercise book, his left forearm lying on the desk; (2) the same, the pen a little further along its line; (3) he has stopped: the pen lifted a little off the page, his head still down; (4) his head beginning to rise: we see his forehead and the top of his glasses; (5) his face half lifted, his eyes still lowered; (6) his face lifted to us, his eyes looking straight up at us, his mouth closed, his brows a little drawn together: tired, and asking; (7) his chin a little higher, his eyes wide on us, his lips parting; (8) his head tipped back, his whole face toward us, his mouth open: he calls out to someone high above him; his brows raised in the middle. (9) the call at its fullest: his mouth wide open, his eyes shining, his neck stretched, his chest and shoulders lifted, the hand with the pen pressed flat on the desk; (10) the call held: nearly the same, his eyes glistening; (11) his mouth closing, out of breath, his eyes still on us; (12) his lips pressed together, his eyes still on us, waiting for an answer that does not come; his shoulders sinking; (13) his eyes dropping; (14) his head going down; (15) bent over the page again, his hand gripping the pen harder; (16) writing again, his head down, exactly as in the first drawing. Each drawing differs from the one before by one small, even step: no jump, no drawing twice. His face is drawn with care and is the same face in every drawing, never exaggerated, never comic: a real boy, worn out and in earnest. No hand ever comes near his face or his hair. Natural proportions exactly as on his model sheet (not a big-headed cartoon); exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit from straight above by one cold white tube: the top of his hair and his shoulders light, his face in soft shade while it is bowed and lit when it is lifted; plain colours, no rim light, no cast shadows.",
+   "unused": "tried: its own desk never had the size or the slope of the desks beside it; kept as the reference its acting was copied from"
+  },
+  "hall_up16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 4,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "ask_hall",
+     "as": "the examination hall in which he sits: he is the boy with glasses and the upright tuft of hair in the second row from the front, third from the left (his head at 43% of the picture's width and 46% of its height): draw him exactly as he sits there: this view of him from the front and from high above, his desk with its paper, his chair, his size against the desk, his white summer shirt, this warm afternoon sunlight from our right"
+    }
+   ],
+   "prompt": "Sixteen drawings of the boy at eighteen (white short-sleeved summer school shirt with a thin blue trim at the collar, dark-blue school trousers with a white stripe, white trainers, thin black rectangular glasses, his hair with its upright tuft) sitting at a single examination desk, seen from the FRONT and from high above exactly as in the reference: he faces us and we look down onto his desk top. In every drawing the desk IS drawn, complete (its wooden top with his examination paper and his answer sheet on it, no books, its metal legs down to the floor), and so are his chair behind him and his knees, lower legs and feet under the desk; the hall, the floor and the other candidates are NOT drawn. It is the last paper of the examination that decides his life. In the middle of it he stops, lifts his face to something high above him (to us) and calls out to it to look at him; then he sets his jaw and bends to the paper again. One continuous piece of acting in sixteen even moments, in four rows of four, all at the same size. The desk is drawn at its true size against him, as in the reference: its top is about twice as wide as his head and deeper than his forearms are long, his elbows well inside its edges. The desk, the paper, the chair, his seat, his legs and his feet stay in exactly the same place in every drawing: only his head, his shoulders and his hands move. (1) bent low over the desk, writing: his head down so that we see the top of his head with its upright tuft, the pen in his right hand (on OUR LEFT) on the examination paper, his left forearm lying on the desk; (2) the same, the pen a little further along its line; (3) he has stopped: the pen lifted a little off the page, his head still down; (4) his head beginning to rise: we see his forehead and the top of his glasses; (5) his face half lifted, his eyes still lowered; (6) his face lifted to us, his eyes looking straight up at us, his mouth closed, his brows a little drawn together: tired, and asking; (7) his chin a little higher, his eyes wide on us, his lips parting; (8) his head tipped back, his whole face toward us, his mouth open: he calls out to someone high above him; his brows raised in the middle. (9) the call at its fullest: his mouth wide open, his eyes shining, his neck stretched, his chest and shoulders lifted, the hand with the pen pressed flat on the desk; (10) the call held: nearly the same, his eyes glistening; (11) his mouth closing, out of breath, his eyes still on us; (12) his lips pressed together, his eyes still on us, his jaw set: he has made up his mind; a small firm nod; (13) his eyes dropping; (14) his head going down; (15) bent over the page again, his hand gripping the pen harder; (16) writing again, his head down, exactly as in the first drawing. Each drawing differs from the one before by one small, even step: no jump, no drawing twice. His face is drawn with care and is the same face in every drawing, never exaggerated, never comic: a real boy, worn out and in earnest. No hand ever comes near his face or his hair. Natural proportions exactly as on his model sheet (not a big-headed cartoon); exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit by warm afternoon sunlight from OUR RIGHT: plain colours with one soft shadow tone on the side away from it, no rim light, no cast shadows.",
+   "unused": "tried: its own desk never had the size or the slope of the desks beside it; kept as the reference its acting was copied from"
+  },
+  "night_up_a": {
+   "kind": "strip",
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "night_up16",
+     "as": "the finished sheet of this piece of acting in sixteen small drawings (counted in reading order, four to a row): the new sheet shows its drawings 1, 2, 3, 4, 6 and 7 again, each exactly as it is there (the same pose, the same face, the same desk and chair, the same proportions, colours and view), only drawn much larger"
+    },
+    {
+     "id": "ask_night",
+     "as": "the classroom at night in which he sits (the one boy in the picture): this view of him and of his desk from the front and from high above, the desk's true size against him, this cold white light from the tube straight above him"
+    }
+   ],
+   "prompt": "Six large drawings of the boy at seventeen (blue-and-white school tracksuit jacket and trousers, white trainers, thin black rectangular glasses, his hair with its upright tuft) sitting at his school desk, seen from the FRONT and from high above exactly as in the references: he faces us and we look steeply down onto his desk top. In every drawing the desk IS drawn, complete (its wooden top with his open exercise book on it and a pile of books at the corner on OUR RIGHT, its metal legs down to the floor), and so are his chair behind him and his knees, lower legs and feet under the desk; the room, the floor and everything else are NOT drawn. The desk is drawn at its true size against him, as in the references: its top is about two and a half times as wide as his head and a deep shape, his elbows and forearms well inside its edges. It is late at night; alone, he has been writing for hours. He stops, lifts his face to something high above him (to us) and calls out to it to look at him; no answer comes; he bends to the page again. Six moments of that one continuous piece of acting, three in the upper row and three in the lower, all at exactly the same size, each filling its place as large as it can with clear gaps of background between; the desk, what lies on it, the chair, his seat, his legs and his feet are exactly the same and in exactly the same place in every drawing: only his head, his shoulders and his hands move. (1) bent low over the desk, writing: his head down so that we see the top of his head with its upright tuft, the pen in his right hand (on OUR LEFT) on the open exercise book, his left forearm lying on the desk; (2) the same, the pen a little further along its line; (3) he has stopped: the pen lifted a little off the page, his head still down; (4) his head rising: we see his forehead and the top of his glasses, his eyes still lowered; (5) his face lifted to us, his eyes looking straight up at us, his mouth closed, his brows a little drawn together: tired, and asking; (6) his chin a little higher, his eyes wide on us, his lips parting. His face is drawn with care and is the same face in every drawing, never exaggerated, never comic: a real boy, worn out and in earnest. No hand ever comes near his face or his hair. Natural proportions exactly as on his model sheet (not a big-headed cartoon); exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit from straight above by one cold white tube: the top of his hair and his shoulders light, his face in soft shade while it is bowed and lit when it is lifted; plain colours, no rim light, no cast shadows.",
+   "unused": "tried: its own desk never had the size or the slope of the desks beside it; kept as the reference its acting was copied from"
+  },
+  "night_up_b": {
+   "kind": "strip",
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "night_up16",
+     "as": "the finished sheet of this piece of acting in sixteen small drawings (counted in reading order, four to a row): the new sheet shows its drawings 8, 9, 11, 12, 13 and 14 again, each exactly as it is there (the same pose, the same face, the same desk and chair, the same proportions, colours and view), only drawn much larger"
+    },
+    {
+     "id": "ask_night",
+     "as": "the classroom at night in which he sits (the one boy in the picture): this view of him and of his desk from the front and from high above, the desk's true size against him, this cold white light from the tube straight above him"
+    }
+   ],
+   "prompt": "Six large drawings of the boy at seventeen (blue-and-white school tracksuit jacket and trousers, white trainers, thin black rectangular glasses, his hair with its upright tuft) sitting at his school desk, seen from the FRONT and from high above exactly as in the references: he faces us and we look steeply down onto his desk top. In every drawing the desk IS drawn, complete (its wooden top with his open exercise book on it and a pile of books at the corner on OUR RIGHT, its metal legs down to the floor), and so are his chair behind him and his knees, lower legs and feet under the desk; the room, the floor and everything else are NOT drawn. The desk is drawn at its true size against him, as in the references: its top is about two and a half times as wide as his head and a deep shape, his elbows and forearms well inside its edges. It is late at night; alone, he has been writing for hours. He stops, lifts his face to something high above him (to us) and calls out to it to look at him; no answer comes; he bends to the page again. Six moments of that one continuous piece of acting, three in the upper row and three in the lower, all at exactly the same size, each filling its place as large as it can with clear gaps of background between; the desk, what lies on it, the chair, his seat, his legs and his feet are exactly the same and in exactly the same place in every drawing: only his head, his shoulders and his hands move. (1) his head tipped back, his whole face toward us, his mouth open: he calls out to someone high above him; his brows raised in the middle; (2) the call at its fullest: his mouth wide open, his eyes shining, his neck stretched, his chest and shoulders lifted, the hand with the pen pressed flat on the desk; (3) his mouth closing, out of breath, his eyes still on us; (4) his lips pressed together, his eyes still on us, waiting for an answer that does not come; his shoulders sinking; (5) his eyes dropping, his head beginning to go down; (6) bent over the page again, his head down, his hand gripping the pen harder. His face is drawn with care and is the same face in every drawing, never exaggerated, never comic: a real boy, worn out and in earnest. No hand ever comes near his face or his hair. Natural proportions exactly as on his model sheet (not a big-headed cartoon); exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit from straight above by one cold white tube: the top of his hair and his shoulders light, his face in soft shade while it is bowed and lit when it is lifted; plain colours, no rim light, no cast shadows.",
+   "unused": "tried: its own desk never had the size or the slope of the desks beside it; kept as the reference its acting was copied from"
+  },
+  "hall_up_a": {
+   "kind": "strip",
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "hall_up16",
+     "as": "the finished sheet of this piece of acting in sixteen small drawings (counted in reading order, four to a row): the new sheet shows its drawings 1, 2, 3, 4, 6 and 7 again, each exactly as it is there (the same pose, the same face, the same desk and chair, the same proportions, colours and view), only drawn much larger"
+    },
+    {
+     "id": "ask_hall",
+     "as": "the examination hall in which he sits (the boy with glasses and the upright tuft in the second row from the front, third from the left): this view of him and of his desk from the front and from high above, the desk's true size against him, his white summer shirt, this warm afternoon sunlight from our right"
+    }
+   ],
+   "prompt": "Six large drawings of the boy at eighteen (white short-sleeved summer school shirt with a thin blue trim at the collar, dark-blue school trousers with a white stripe, white trainers, thin black rectangular glasses, his hair with its upright tuft) sitting at his school desk, seen from the FRONT and from high above exactly as in the references: he faces us and we look steeply down onto his desk top. In every drawing the desk IS drawn, complete (its wooden top with his examination paper and his answer sheet on it, no books, its metal legs down to the floor), and so are his chair behind him and his knees, lower legs and feet under the desk; the room, the floor and everything else are NOT drawn. The desk is drawn at its true size against him, as in the references: its top is about twice as wide as his head and a deep shape, his elbows and forearms well inside its edges. It is the last paper of the examination that decides his life. In the middle of it he stops, lifts his face to something high above him (to us) and calls out to it to look at him; then he sets his jaw and bends to the paper again. Six moments of that one continuous piece of acting, three in the upper row and three in the lower, all at exactly the same size, each filling its place as large as it can with clear gaps of background between; the desk, what lies on it, the chair, his seat, his legs and his feet are exactly the same and in exactly the same place in every drawing: only his head, his shoulders and his hands move. (1) bent low over the desk, writing: his head down so that we see the top of his head with its upright tuft, the pen in his right hand (on OUR LEFT) on the examination paper, his left forearm lying on the desk; (2) the same, the pen a little further along its line; (3) he has stopped: the pen lifted a little off the page, his head still down; (4) his head rising: we see his forehead and the top of his glasses, his eyes still lowered; (5) his face lifted to us, his eyes looking straight up at us, his mouth closed, his brows a little drawn together: strained, and asking; (6) his chin a little higher, his eyes wide on us, his lips parting. His face is drawn with care and is the same face in every drawing, never exaggerated, never comic: a real boy, strained and in earnest. No hand ever comes near his face or his hair. Natural proportions exactly as on his model sheet (not a big-headed cartoon); exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit by warm afternoon sunlight from OUR RIGHT: plain colours with one soft shadow tone on the side away from it, no rim light, no cast shadows.",
+   "unused": "tried: its own desk never had the size or the slope of the desks beside it; kept as the reference its acting was copied from"
+  },
+  "hall_up_b": {
+   "kind": "strip",
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "hall_up16",
+     "as": "the finished sheet of this piece of acting in sixteen small drawings (counted in reading order, four to a row): the new sheet shows its drawings 8, 9, 11, 12, 13 and 14 again, each exactly as it is there (the same pose, the same face, the same desk and chair, the same proportions, colours and view), only drawn much larger"
+    },
+    {
+     "id": "ask_hall",
+     "as": "the examination hall in which he sits (the boy with glasses and the upright tuft in the second row from the front, third from the left): this view of him and of his desk from the front and from high above, the desk's true size against him, his white summer shirt, this warm afternoon sunlight from our right"
+    }
+   ],
+   "prompt": "Six large drawings of the boy at eighteen (white short-sleeved summer school shirt with a thin blue trim at the collar, dark-blue school trousers with a white stripe, white trainers, thin black rectangular glasses, his hair with its upright tuft) sitting at his school desk, seen from the FRONT and from high above exactly as in the references: he faces us and we look steeply down onto his desk top. In every drawing the desk IS drawn, complete (its wooden top with his examination paper and his answer sheet on it, no books, its metal legs down to the floor), and so are his chair behind him and his knees, lower legs and feet under the desk; the room, the floor and everything else are NOT drawn. The desk is drawn at its true size against him, as in the references: its top is about twice as wide as his head and a deep shape, his elbows and forearms well inside its edges. It is the last paper of the examination that decides his life. In the middle of it he stops, lifts his face to something high above him (to us) and calls out to it to look at him; then he sets his jaw and bends to the paper again. Six moments of that one continuous piece of acting, three in the upper row and three in the lower, all at exactly the same size, each filling its place as large as it can with clear gaps of background between; the desk, what lies on it, the chair, his seat, his legs and his feet are exactly the same and in exactly the same place in every drawing: only his head, his shoulders and his hands move. (1) his head tipped back, his whole face toward us, his mouth open: he calls out to someone high above him; his brows raised in the middle; (2) the call at its fullest: his mouth wide open, his eyes shining, his neck stretched, his chest and shoulders lifted, the hand with the pen pressed flat on the desk; (3) his mouth closing, out of breath, his eyes still on us; (4) his lips pressed together, his eyes still on us, his jaw set: he has made up his mind; a small firm nod; (5) his eyes dropping, his head beginning to go down; (6) bent over the page again, his head down, his hand gripping the pen harder. His face is drawn with care and is the same face in every drawing, never exaggerated, never comic: a real boy, strained and in earnest. No hand ever comes near his face or his hair. Natural proportions exactly as on his model sheet (not a big-headed cartoon); exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit by warm afternoon sunlight from OUR RIGHT: plain colours with one soft shadow tone on the side away from it, no rim light, no cast shadows.",
+   "unused": "tried: its own desk never had the size or the slope of the desks beside it; kept as the reference its acting was copied from"
+  },
+  "ask_night_unit": {
+   "kind": "cutout",
+   "from": "ask_night",
+   "plate": "ask_night_nohim",
+   "boxes": [
+    [
+     800,
+     335,
+     1095,
+     742
+    ]
+   ],
+   "match": true,
+   "stand": 400
+  },
+  "ask_hall_unit": {
+   "kind": "cutout",
+   "from": "ask_hall",
+   "plate": "ask_hall_nohim",
+   "boxes": [
+    [
+     590,
+     375,
+     860,
+     712
+    ]
+   ],
+   "match": true,
+   "stand": 400
+  },
+  "ask_night_k1": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 1,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "change": true,
+   "keys": [
+    [
+     "ask_night_unit",
+     0
+    ],
+    [
+     "ask_night_unit",
+     0
+    ],
+    [
+     "ask_night_unit",
+     0
+    ],
+    [
+     "ask_night_unit",
+     0
+    ]
+   ],
+   "refs": [
+    {
+     "id": "night_up_a",
+     "as": "a sheet of this same piece of acting drawn earlier: how his head, his face, his shoulders and his hands look in each moment (its drawings 1 to 4): draw them so in the copies; but its desk is wrong and is NOT copied: the desk, the chair and the view stay exactly as in the copies"
+    }
+   ],
+   "prompt": "Four places in one row, each holding the same drawing: the boy at seventeen in his blue-and-white school tracksuit at his desk, cut out of a frame of this film, seen from the front and from above. Change each copy only as described; in every copy the desk and everything that lies on it, his chair, his legs and his feet, the patch of floor under him, the view from above, the light and the manner of painting stay exactly as they are, in their place and at their size: only his head, his shoulders, his upper body and his hands change. It is late at night; alone in the classroom, he has been writing for hours. He stops, lifts his face to something high above him (to us) and calls out to it to look at him; no answer comes; he bends to the page again. (1) exactly as it is: bent low over the desk, writing, his head down; (2) the same, only the writing hand with the pen a little further along its line; (3) he has stopped: the pen lifted a little off the page, his head still down; (4) his head rising and his back beginning to straighten: we see his forehead and the top of his glasses, his eyes still lowered. His face is drawn with care and is the same face in every copy, never exaggerated, never comic: a real boy, worn out and in earnest; his hair with its upright tuft, his thin black rectangular glasses. No hand comes near his face or his hair. Natural proportions exactly as on his model sheet; hands drawn simply but correctly."
+  },
+  "ask_night_k2": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 1,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "change": true,
+   "keys": [
+    [
+     "ask_night_unit",
+     0
+    ],
+    [
+     "ask_night_unit",
+     0
+    ],
+    [
+     "ask_night_unit",
+     0
+    ],
+    [
+     "ask_night_unit",
+     0
+    ]
+   ],
+   "refs": [
+    {
+     "id": "night_up_a",
+     "as": "a sheet of this same piece of acting drawn earlier (the first of two): how his head, his face, his shoulders and his hands look in each moment (drawings 5 and 6 of the first sheet and drawings 1 and 2 of the second): draw them so in the copies; but its desk is wrong and is NOT copied: the desk, the chair and the view stay exactly as in the copies"
+    },
+    {
+     "id": "night_up_b",
+     "as": "a sheet of this same piece of acting drawn earlier (the second of two): how his head, his face, his shoulders and his hands look in each moment (drawings 5 and 6 of the first sheet and drawings 1 and 2 of the second): draw them so in the copies; but its desk is wrong and is NOT copied: the desk, the chair and the view stay exactly as in the copies"
+    }
+   ],
+   "prompt": "Four places in one row, each holding the same drawing: the boy at seventeen in his blue-and-white school tracksuit at his desk, cut out of a frame of this film, seen from the front and from above. Change each copy only as described; in every copy the desk and everything that lies on it, his chair, his legs and his feet, the patch of floor under him, the view from above, the light and the manner of painting stay exactly as they are, in their place and at their size: only his head, his shoulders, his upper body and his hands change. It is late at night; alone in the classroom, he has been writing for hours. He stops, lifts his face to something high above him (to us) and calls out to it to look at him; no answer comes; he bends to the page again. (1) sitting up, his face lifted to us, his eyes looking straight up at us, his mouth closed, his brows a little drawn together: tired, and asking; (2) his chin a little higher, his eyes wide on us, his lips parting; (3) his head tipped back, his whole face toward us, his mouth open: he calls out to someone high above him; his brows raised in the middle; (4) the call at its fullest: his mouth wide open, his eyes shining, his neck stretched, his chest and shoulders lifted, the hand with the pen pressed flat on the desk. His face is drawn with care and is the same face in every copy, never exaggerated, never comic: a real boy, worn out and in earnest; his hair with its upright tuft, his thin black rectangular glasses. No hand comes near his face or his hair. Natural proportions exactly as on his model sheet; hands drawn simply but correctly."
+  },
+  "ask_night_k3": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 1,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "change": true,
+   "keys": [
+    [
+     "ask_night_unit",
+     0
+    ],
+    [
+     "ask_night_unit",
+     0
+    ],
+    [
+     "ask_night_unit",
+     0
+    ],
+    [
+     "ask_night_unit",
+     0
+    ]
+   ],
+   "refs": [
+    {
+     "id": "night_up_b",
+     "as": "a sheet of this same piece of acting drawn earlier: how his head, his face, his shoulders and his hands look in each moment (its drawings 3 to 6): draw them so in the copies; but its desk is wrong and is NOT copied: the desk, the chair and the view stay exactly as in the copies"
+    }
+   ],
+   "prompt": "Four places in one row, each holding the same drawing: the boy at seventeen in his blue-and-white school tracksuit at his desk, cut out of a frame of this film, seen from the front and from above. Change each copy only as described; in every copy the desk and everything that lies on it, his chair, his legs and his feet, the patch of floor under him, the view from above, the light and the manner of painting stay exactly as they are, in their place and at their size: only his head, his shoulders, his upper body and his hands change. It is late at night; alone in the classroom, he has been writing for hours. He stops, lifts his face to something high above him (to us) and calls out to it to look at him; no answer comes; he bends to the page again. (1) sitting up, his mouth closing, out of breath, his eyes still on us; (2) his lips pressed together, his eyes still on us, waiting for an answer that does not come, his shoulders sinking; (3) his eyes dropping, his head beginning to go down; (4) bent low over the page again, his head down, his hand gripping the pen harder. His face is drawn with care and is the same face in every copy, never exaggerated, never comic: a real boy, worn out and in earnest; his hair with its upright tuft, his thin black rectangular glasses. No hand comes near his face or his hair. Natural proportions exactly as on his model sheet; hands drawn simply but correctly."
+  },
+  "ask_hall_k1": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 1,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "change": true,
+   "keys": [
+    [
+     "ask_hall_unit",
+     0
+    ],
+    [
+     "ask_hall_unit",
+     0
+    ],
+    [
+     "ask_hall_unit",
+     0
+    ],
+    [
+     "ask_hall_unit",
+     0
+    ]
+   ],
+   "refs": [
+    {
+     "id": "hall_up_a",
+     "as": "a sheet of this same piece of acting drawn earlier: how his head, his face, his shoulders and his hands look in each moment (its drawings 1 to 4): draw them so in the copies; but its desk is wrong and is NOT copied: the desk, the chair and the view stay exactly as in the copies"
+    }
+   ],
+   "prompt": "Four places in one row, each holding the same drawing: the boy at eighteen in his white summer school shirt at his desk, cut out of a frame of this film, seen from the front and from above. Change each copy only as described; in every copy the desk and everything that lies on it, his chair, his legs and his feet, the patch of floor under him, the view from above, the light and the manner of painting stay exactly as they are, in their place and at their size: only his head, his shoulders, his upper body and his hands change. It is the last paper of the examination that decides his life. In the middle of it he stops, lifts his face to something high above him (to us) and calls out to it to look at him; then he sets his jaw and bends to the paper again. (1) exactly as it is: bent low over the desk, writing, his head down; (2) the same, only the writing hand with the pen a little further along its line; (3) he has stopped: the pen lifted a little off the page, his head still down; (4) his head rising and his back beginning to straighten: we see his forehead and the top of his glasses, his eyes still lowered. His face is drawn with care and is the same face in every copy, never exaggerated, never comic: a real boy, strained and in earnest; his hair with its upright tuft, his thin black rectangular glasses. No hand comes near his face or his hair. Natural proportions exactly as on his model sheet; hands drawn simply but correctly."
+  },
+  "ask_hall_k2": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 1,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "change": true,
+   "keys": [
+    [
+     "ask_hall_unit",
+     0
+    ],
+    [
+     "ask_hall_unit",
+     0
+    ],
+    [
+     "ask_hall_unit",
+     0
+    ],
+    [
+     "ask_hall_unit",
+     0
+    ]
+   ],
+   "refs": [
+    {
+     "id": "hall_up_a",
+     "as": "a sheet of this same piece of acting drawn earlier (the first of two): how his head, his face, his shoulders and his hands look in each moment (drawings 5 and 6 of the first sheet and drawings 1 and 2 of the second): draw them so in the copies; but its desk is wrong and is NOT copied: the desk, the chair and the view stay exactly as in the copies"
+    },
+    {
+     "id": "hall_up_b",
+     "as": "a sheet of this same piece of acting drawn earlier (the second of two): how his head, his face, his shoulders and his hands look in each moment (drawings 5 and 6 of the first sheet and drawings 1 and 2 of the second): draw them so in the copies; but its desk is wrong and is NOT copied: the desk, the chair and the view stay exactly as in the copies"
+    }
+   ],
+   "prompt": "Four places in one row, each holding the same drawing: the boy at eighteen in his white summer school shirt at his desk, cut out of a frame of this film, seen from the front and from above. Change each copy only as described; in every copy the desk and everything that lies on it, his chair, his legs and his feet, the patch of floor under him, the view from above, the light and the manner of painting stay exactly as they are, in their place and at their size: only his head, his shoulders, his upper body and his hands change. It is the last paper of the examination that decides his life. In the middle of it he stops, lifts his face to something high above him (to us) and calls out to it to look at him; then he sets his jaw and bends to the paper again. (1) sitting up, his face lifted to us, his eyes looking straight up at us, his mouth closed, his brows a little drawn together: strained, and asking; (2) his chin a little higher, his eyes wide on us, his lips parting; (3) his head tipped back, his whole face toward us, his mouth open: he calls out to someone high above him; his brows raised in the middle; (4) the call at its fullest: his mouth wide open, his eyes shining, his neck stretched, his chest and shoulders lifted, the hand with the pen pressed flat on the desk. His face is drawn with care and is the same face in every copy, never exaggerated, never comic: a real boy, strained and in earnest; his hair with its upright tuft, his thin black rectangular glasses. No hand comes near his face or his hair. Natural proportions exactly as on his model sheet; hands drawn simply but correctly."
+  },
+  "ask_hall_k3": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 1,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "change": true,
+   "keys": [
+    [
+     "ask_hall_unit",
+     0
+    ],
+    [
+     "ask_hall_unit",
+     0
+    ],
+    [
+     "ask_hall_unit",
+     0
+    ],
+    [
+     "ask_hall_unit",
+     0
+    ]
+   ],
+   "refs": [
+    {
+     "id": "hall_up_b",
+     "as": "a sheet of this same piece of acting drawn earlier: how his head, his face, his shoulders and his hands look in each moment (its drawings 3 to 6): draw them so in the copies; but its desk is wrong and is NOT copied: the desk, the chair and the view stay exactly as in the copies"
+    }
+   ],
+   "prompt": "Four places in one row, each holding the same drawing: the boy at eighteen in his white summer school shirt at his desk, cut out of a frame of this film, seen from the front and from above. Change each copy only as described; in every copy the desk and everything that lies on it, his chair, his legs and his feet, the patch of floor under him, the view from above, the light and the manner of painting stay exactly as they are, in their place and at their size: only his head, his shoulders, his upper body and his hands change. It is the last paper of the examination that decides his life. In the middle of it he stops, lifts his face to something high above him (to us) and calls out to it to look at him; then he sets his jaw and bends to the paper again. (1) sitting up, his mouth closing, out of breath, his eyes still on us; (2) his lips pressed together, his eyes still on us, his jaw set: he has made up his mind; (3) his eyes dropping, his head beginning to go down; (4) bent low over the page again, his head down, his hand gripping the pen harder. His face is drawn with care and is the same face in every copy, never exaggerated, never comic: a real boy, strained and in earnest; his hair with its upright tuft, his thin black rectangular glasses. No hand comes near his face or his hair. Natural proportions exactly as on his model sheet; hands drawn simply but correctly."
+  },
+  "ask_night_act": {
+   "kind": "changed",
+   "unit": "ask_night_unit",
+   "of": [
+    "ask_night_k1",
+    "ask_night_k2",
+    "ask_night_k3"
+   ],
+   "within": [
+    [
+     858,
+     335
+    ],
+    [
+     976,
+     335
+    ],
+    [
+     986,
+     395
+    ],
+    [
+     1006,
+     445
+    ],
+    [
+     1000,
+     470
+    ],
+    [
+     992,
+     485
+    ],
+    [
+     990,
+     551
+    ],
+    [
+     830,
+     551
+    ],
+    [
+     826,
+     485
+    ],
+    [
+     840,
+     445
+    ],
+    [
+     856,
+     395
+    ]
+   ],
+   "below": 0.58,
+   "stand": 400,
+   "scale": 1.5
+  },
+  "ask_hall_act": {
+   "kind": "changed",
+   "unit": "ask_hall_unit",
+   "of": [
+    "ask_hall_k1",
+    "ask_hall_k2",
+    "ask_hall_k3"
+   ],
+   "within": [
+    [
+     670,
+     375
+    ],
+    [
+     780,
+     375
+    ],
+    [
+     790,
+     425
+    ],
+    [
+     818,
+     485
+    ],
+    [
+     824,
+     525
+    ],
+    [
+     816,
+     575
+    ],
+    [
+     634,
+     575
+    ],
+    [
+     626,
+     525
+    ],
+    [
+     632,
+     485
+    ],
+    [
+     660,
+     425
+    ]
+   ],
+   "below": 0.64,
+   "stand": 400,
+   "scale": 1.5
+  }
+ }
+}

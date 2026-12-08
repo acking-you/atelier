@@ -1,0 +1,80 @@
+{
+ "assets": {
+  "boy_run": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy running to the right in pure side view, wearing the hat, laughing: the eight successive phases of one complete run cycle for hand-drawn animation. Phases: 1 the right foot strikes the ground in front (left arm forward, right arm back); 2 the body sinks over the bent right leg; 3 the right leg pushes off behind, the left knee driving forward; 4 flight, both feet off the ground; 5 the left foot strikes the ground in front (right arm forward, left arm back); 6 the body sinks over the bent left leg; 7 the left leg pushes off behind, the right knee driving forward; 8 flight. The arms always swing opposite to the legs, elbows bent; the body leans slightly forward; hair, hat brim and T-shirt react to the movement."
+  },
+  "boy_walk": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy walking to the right in pure side view, wearing the hat, relaxed and cheerful: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot is on its toes behind, the left arm swings forward and the right arm back; 2 down: weight sinks onto the bent right leg, the left foot peels off behind; 3 passing: the right leg stands straight under the body, the bent left leg passes it, the arms hang by the sides; 4 up: he rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot is on its toes behind, the right arm swings forward and the left arm back; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg stands straight under the body, the bent right leg passes it; 8 up: he rises on the left toes, the right knee swings forward. An arm always swings forward together with the opposite leg, never with the leg of its own side."
+  },
+  "boy_dog_sit": {
+   "kind": "strip",
+   "who": [
+    "boy",
+    "dog"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "tall": 0.62,
+   "prompt": "The two together (the standing dog's back comes up to the boy's hip), seen in three-quarter view from behind and to the side, the boy sitting on the ground with his knees up and no hat, the dog beside him on his right: 1 the boy sits looking ahead into the distance, his face quiet and far away, hands loose on his knees, the dog sitting next to him looking the same way; 2 the dog turns its head to him and leans in; 3 the dog pushes its nose under his hand; 4 the boy's hand rests on the dog's head, he looks down at it with a small smile."
+  },
+  "anchor_field": {
+   "kind": "plate",
+   "layout": 21,
+   "refs": [
+    {
+     "id": "vil_ridge_bg",
+     "as": "an earlier painting of the same fields: keep its style, palette, brushwork and the look of its rice and water"
+    }
+   ],
+   "prompt": "The rice fields outside a village in the south of China on an early summer morning, seen from low down at the head of a narrow earth ridge path that runs straight away from us through flooded paddies of young rice toward far low blue mountains (keep the layout's composition): the path starts at the bottom centre and narrows into the distance; on the right a great old camphor tree beside a clump of bamboo, on the left willows and smaller trees; morning mist over the far fields, a thread of smoke from a village roof far away, the sun low and soft behind thin cloud, the water between the rows mirroring the sky."
+  },
+  "anchor_road": {
+   "kind": "plate",
+   "layout": 292,
+   "refs": [
+    {
+     "id": "vil_ridge_bg",
+     "as": "an earlier painting of the same countryside: keep its style, palette and brushwork"
+    }
+   ],
+   "prompt": "The road out of the village in the early morning, seen exactly from the side (keep the layout's composition): a pale earth-and-gravel road runs level across the whole picture in the lower third, grey concrete utility poles with sagging wires stand along its far edge, beyond it paddies of green rice lie in thin mist, then a far line of trees and low blue mountains; near the right edge one old camphor tree and the gable end of a white village house with a tiled roof; a low sun behind haze, long soft light, wild grass along the near verge."
+  },
+  "anchor_camphor": {
+   "kind": "plate",
+   "layout": 55.2,
+   "refs": [
+    {
+     "id": "vil_ridge_bg",
+     "as": "an earlier painting of the same countryside: keep its style and brushwork"
+    }
+   ],
+   "prompt": "The entrance of the village under its great old camphor tree in high summer (keep the layout's composition): the huge tree stands at the left, its thick dark trunk and wide dense crown reaching over the upper left half of the picture; under it a long flat stone seat; an earth road passes in front and runs off to the right past paddies of deep green rice toward a far line of village roofs and low hills; a few utility poles with wires in the distance; warm late-afternoon light, dappled shade under the tree."
+  },
+  "anchor_school": {
+   "kind": "plate",
+   "layout": 284,
+   "prompt": "A county-town middle school in China on a clear afternoon, seen from the street exactly from the side (keep the layout's composition): a long four-storey teaching building faced in white tile with red-brown trim along its open corridors, rows of blue-framed classroom windows, stands behind a low wall topped with a black iron railing between square gateposts; in the foreground a concrete pavement with weeds in its cracks and two clipped shrubs; a pale blue sky with a few high clouds, warm light from the left."
+  },
+  "anchor_ginkgo": {
+   "kind": "plate",
+   "layout": 165,
+   "prompt": "An avenue of tall old ginkgo trees on a university campus in late autumn at golden hour, seen from the middle of the path looking straight down it (keep the layout's composition): two rows of dark trunks recede to a bright vanishing point, crowns of pure golden-yellow leaves meet overhead, the path and the grass on both sides are carpeted with fallen leaves, the low sun straight ahead pours long shafts of light between the trunks and their shadows stretch toward us."
+  },
+  "anchor_overpass": {
+   "kind": "plate",
+   "layout": 261.5,
+   "people": true,
+   "prompt": "A pedestrian overpass in a big Chinese city at night just after rain, seen from the side and a little below (keep the layout's composition): the long steel footbridge with glass-and-rail parapets and a row of tall street lamps crosses the whole picture from left to right at mid height, a stair comes down at its right end; beneath it a wide wet road where the lights of passing cars are streaks of white and red reflected in the asphalt (only blurred light, no car is drawn); behind, dark towers with grids of small lit windows under a deep blue night sky; cool blue light everywhere, warm pools under the lamps, the wet deck of the bridge shining. No people anywhere."
+  }
+ }
+}

@@ -1,0 +1,941 @@
+{
+ "assets": {
+  "cam_gate": {
+   "kind": "plate",
+   "layout": 150.5,
+   "people": true,
+   "prompt": "The main gate of a big university in a Chinese city on a bright late-summer morning, seen from the middle of the paved plaza in front of it at standing eye height (keep the layout's composition): a broad pale-stone gate of three square piers carrying a flat lintel with a plain dark plaque on it (no writing) stands across the middle of the picture; a long red cloth banner, plain but for a row of small gold ornaments, hangs under the lintel; through the wide central opening a shaded avenue of big green trees with the first yellow leaves leads to a columned library building, and there, far away and tiny, a few people with suitcases walk in; glass and concrete towers of the city stand in light morning haze on both sides behind the campus wall and its trees; in front of each wing of the gate a red pop-up welcome tent shades a table in a white cloth (nobody at the tables); the plaza of pale grey paving is wide and empty in the lower half of the picture; a deep clear blue sky with a few soft white clouds fills the upper third. Morning sun from the upper left, crisp short shadows to the right."
+  },
+  "cam_arrive_a": {
+   "kind": "strip",
+   "n": 6,
+   "rows": 2,
+   "anchor": "bbox",
+   "prompt": "Six drawings of one family arriving at university, walking away from us, seen exactly from behind, all three walking together toward something far ahead: on the left the father (a short sturdy man of about forty-five in a pale beige short-sleeved shirt and grey trousers) pulling a big dark-blue rolling suitcase behind him with his right hand, in the middle their son (eighteen, thin, black hair, a white T-shirt, dark jeans, a black backpack), on the right the mother (short permed hair, a light green blouse, dark trousers) carrying a rolled-up flowered quilt in a net bag on her arm and turning her head toward her son as she talks. The six drawings are the six successive phases of their walk cycle for hand-drawn animation: each person's legs and arms alternate from drawing to drawing (a left step, the passing position, a right step, the passing position, and so on), the three not in step with one another, bodies bobbing a little; the suitcase's wheels roll behind the father. In drawing 4 the son glances up at something high ahead."
+  },
+  "cam_arrive_b": {
+   "kind": "strip",
+   "n": 6,
+   "rows": 2,
+   "anchor": "bbox",
+   "key": "green",
+   "prompt": "Six drawings of a mother and her daughter arriving at university, walking away from us, seen exactly from behind, side by side and close together: the daughter (eighteen, a long black ponytail, a pale yellow T-shirt, light blue jeans, white trainers) pulls a small orange rolling suitcase with her left hand; the mother (about forty-five, short black hair, a white blouse with small blue dots, navy trousers) carries a red plastic washbasin with a thermos flask standing in it on her right hip, her other hand on her daughter's back. The six drawings are the six successive phases of their walk cycle for hand-drawn animation: each person's legs and arms alternate from drawing to drawing (a left step, the passing position, a right step, the passing position, and so on), the two not quite in step, the ponytail swinging; in drawings 3 and 4 the daughter turns her head to her mother, smiling."
+  },
+  "cam_gate_me": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 8,
+   "rows": 2,
+   "prompt": "Eight drawings of the student arriving at the university gate, seen exactly from behind, with his dark grey backpack and a dark-teal hard rolling suitcase whose handle is pulled up: 1 standing still with his feet a little apart, his right hand on the suitcase handle beside him, looking straight ahead; 2 the same stance, his head tipped right back, looking up at something high in front of him; 3 still looking up, his head turned a little to the left, his free hand rising to the backpack strap. Drawings 4 to 8 are five successive phases of his walk away from us, pulling the suitcase which rolls behind him at his right side: 4 the left foot steps forward, right arm back on the handle; 5 passing: the right leg swings past the standing left leg; 6 the right foot steps forward, his left arm swinging forward; 7 passing: the left leg swings past; 8 the left foot steps forward again, like 4. The far heel lifts as each step pushes off; the backpack bounces a little."
+  },
+  "cam_volunteers": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_gate",
+     "as": "the place: they stand behind the white-clothed table under the red welcome tent at the left of this gate; light them as this morning is lit"
+    }
+   ],
+   "prompt": "Four drawings of two university volunteers in matching white T-shirts and dark trousers standing side by side, full figures, seen from the front (they will stand behind a table, which is not drawn): a cheerful young woman with a short ponytail on the left and a lanky young man with a buzz cut on the right, close together, shoulders touching. 1 both smiling, the young woman raising her right hand to wave; 2 she waves broadly, the young man leans forward and holds out a folded sheet of paper in front of him; 3 she waves with her hand to the other side, he laughs and points back over his shoulder with his thumb; 4 both laughing, his hand down, her arm coming down."
+  },
+  "cam_ride_bg": {
+   "kind": "plate",
+   "layout": 153.5,
+   "refs": [
+    {
+     "id": "anchor_ginkgo",
+     "as": "the ginkgo avenue of this campus seen down its length: the same avenue, the same old trees, the same gold, the same style; here it is seen from the side"
+    }
+   ],
+   "prompt": "The same ginkgo avenue of the reference painting, now seen exactly from the side, as the backdrop of a tracking shot that follows riders along it: a straight level path paved with pale flagstones and carpeted with fallen gold leaves runs across the whole width of the picture in the lowest quarter; behind it, on a strip of lawn strewn with leaves, a row of tall old ginkgo trees stands at irregular spacing, their dark trunks lit from the left, their crowns of pure gold filling the upper part of the picture and meeting the edges; between the trunks, far behind, a sunlit lawn and the low warm-grey walls and windows of old campus buildings with tiled roofs, and patches of blue autumn sky in the gaps of the canopy. Clear autumn afternoon, sun from the upper left, soft shadows of the trunks falling to the right on the lawn. The path is empty and level from the left edge to the right edge."
+  },
+  "cam_walk_back": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 8,
+   "rows": 2,
+   "prompt": "Eight full-body drawings of the student walking away from us, seen exactly from behind, wearing his dark grey backpack, relaxed and unhurried: the eight successive drawings of one complete walk cycle for hand-drawn animation. 1 contact: the right heel strikes the ground in front (the right foot looks a little higher and shorter, the left shoe's sole shows behind as it is on its toes), the left arm swings forward and the right arm back; 2 down: weight on the bent right leg, the left foot lifting off behind; 3 passing: the right leg straight under him, the left leg bent and swinging past it, arms by his sides; 4 up: rising on the right toes, the left foot reaching forward; 5 contact with the left heel, the right arm forward and the left arm back; 6 down on the bent left leg; 7 passing: the left leg straight, the right leg swinging past; 8 up on the left toes, the right foot reaching forward. An arm always swings with the opposite leg. Hair and hood move a little with each step."
+  },
+  "cam_dorm": {
+   "kind": "plate",
+   "layout": 169,
+   "prompt": "A four-person student dormitory room in a Chinese university at night, seen from the doorway end at the height of someone sitting on a low stool (keep the layout's camera): along both side walls steel-framed bunk beds over built-in desks, ladders, hung towels and jackets, a quilt hanging over a rail, books and a desk lamp on a desk at the left; at the far wall a window showing the blue night of the city with many small lit windows; a warm desk lamp and a string of small warm bulbs along a top bunk light the room golden, the corners in soft blue shadow. In the middle of the floor, in the lower half of the picture, an empty open space of tiled floor (a low table with people will be added there)."
+  },
+  "cam_insert": {
+   "kind": "plate",
+   "prompt": "Seen straight down from above onto the corner of a low wooden folding table at night, close up, lit warm by a lamp from the upper left: across the top edge the curved rim of a steaming pot of red hotpot broth with chili and greens, at the left a small white bowl with a pair of wooden chopsticks resting across it, a can of soda, a few peanut shells, a paper napkin; the middle and right of the tabletop are clear plain wood (a phone and a hand will be added there)."
+  },
+  "cam_lake": {
+   "kind": "plate",
+   "layout": 175,
+   "prompt": "A small lake on a university campus on an autumn night, seen from low over the water toward the near bank (keep the layout's composition): the bank runs level across the whole picture at a little above the middle of the height: a low stone edge at the water with a grass lip above it and a gravel path behind; a black iron lamp post just left of centre throws a warm pool of light on the path and the grass; behind, dark willows and round trees, between them far dormitory blocks with a few lit windows, a deep blue starry sky with a round moon at the upper left. The path in the lamp's pool is empty (a bench with two people will be added there). Below the stone edge, the lower forty per cent of the picture is calm dark lake water."
+  },
+  "cam_desk": {
+   "kind": "plate",
+   "prompt": "Seen straight down from above onto a student's dormitory desk at night, close up, lit by a warm desk lamp from the upper left with soft shadows to the lower right: a plain, worn, light wooden desktop; at the top edge a mug with a pencil, a few stacked textbooks at the right edge, a charging cable curling at the left; the middle of the desk clear (a sketchbook and hands will be added there)."
+  },
+  "cam_underbed": {
+   "kind": "plate",
+   "layout": 180.4,
+   "prompt": "At floor level under a dormitory bunk bed at night, the camera lying on the floor: in the lower part of the picture and at the right, pale floor tiles lit warm by a lamp out of the picture at the right; the gap under the bed runs back toward the upper left into deep darkness, a few dusty forgotten things just visible in the gloom (a single shoe, a rolled sleeping mat); across the top of the picture the bed's metal frame and the hanging edge of a blue quilt. The lit floor at the right and in the middle is clear."
+  },
+  "cam_rain": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "anchor_ginkgo",
+     "as": "the ginkgo avenue of this campus: the same place from the same spot, keep every tree and the path where they are"
+    }
+   ],
+   "prompt": "The same ginkgo avenue of the reference painting, from the same spot looking down its length, but now in late autumn on a grey rainy evening: most leaves have fallen, the crowns thin and dull gold against a pale grey sky, the path dark and wet, shining with reflections and shallow puddles, wet leaves stuck flat on it, a few lamp posts along the path just lit, cold mist swallowing the far end of the avenue; no sun, soft grey diffuse light, cool colours. Do not paint the falling rain itself (it will be added)."
+  },
+  "cam_fair": {
+   "kind": "plate",
+   "layout": 188.5,
+   "prompt": "A big job fair inside an exhibition hall, seen at standing eye height from inside the crowd area (keep the layout's composition): a row of company booths along the back, white panels and coloured header boards bearing only abstract coloured bars and simple shapes, white tables with stacks of paper and small stands, steel roof trusses and long rows of bright tube lights high above, a pale grey floor; flat cool white fluorescent light. The floor of the hall is empty (a crowd will be added)."
+  },
+  "cam_library": {
+   "kind": "plate",
+   "prompt": "A university library reading room at night, seen from the front of the room at the eye height of someone sitting: long wooden reading tables placed across the room one behind another, receding into the distance in two halves on either side of a central aisle; each table has a row of green-shaded brass reading lamps, all lit, their warm pools on the empty tables, wooden chairs behind the tables facing us, empty; tall dark bookshelves line both side walls; at the far end a tall window of many square panes shows the blue night city with lit windows, a round wall clock above it with a plain face; warm lamplight low, deep blue shadow high up. The nearest table runs across the bottom of the picture, its front edge low in the frame."
+  },
+  "cam_wash": {
+   "kind": "plate",
+   "prompt": "The shared washroom of a student dormitory late at night, cold and quiet, lit by one bare fluorescent tube: a long white washbasin trough with chrome taps against the far wall, above it a wide plain mirror across the wall; we look at it from behind and a little to the left of where a person would stand at the middle tap. In the room itself, on the right-hand wall near us, an open doorway to a dim corridor with warm light, empty; the mirror reflects the room behind, so that same open doorway appears in the mirror at the right of centre, empty, with the corridor light. Pale green tiles, a mop in a bucket in the corner, a drip of water. Nobody in the room and nobody in the mirror."
+  },
+  "cam_ride_me": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 8,
+   "rows": 2,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cam_ride_bg",
+     "as": "the avenue he rides along: light him as this autumn afternoon is lit, sun from the upper left"
+    }
+   ],
+   "prompt": "Eight drawings of the student (without his backpack) riding a blue city bicycle, pure side view, riding to the right, the whole bicycle drawn with him (both wheels with thin spokes, the chain, the pedals and cranks, the saddle and the handlebar), the same size in every drawing. He sits on the saddle, both hands on the handlebar, happy. Drawings 1 to 4 are one complete turn of the pedals, smiling ahead: 1 the near crank straight up (near knee high, far leg stretched down); 2 the near crank forward, horizontal; 3 the near crank straight down (near leg stretched, far knee high); 4 the near crank back, horizontal. Drawings 5 to 8 are the same four crank positions in the same order while he laughs with his mouth open and his head turned back over his left shoulder toward someone riding behind him. The near leg and arm in normal colours, the far leg and arm in the darker shadow tone; the hoodie and hair flutter back in the wind."
+  },
+  "cam_ride_tall": {
+   "kind": "strip",
+   "who": [
+    "mates"
+   ],
+   "n": 8,
+   "rows": 2,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cam_ride_bg",
+     "as": "the avenue he rides along: light him as this autumn afternoon is lit, sun from the upper left"
+    }
+   ],
+   "prompt": "Eight drawings of the tall roommate only (the one with the wavy shoulder-length hair, the rust-orange hoodie and black jeans), his guitar in its soft black case slung on his back, riding a black bicycle, pure side view, riding to the right, the whole bicycle drawn with him (both wheels with thin spokes, the chain, the pedals and cranks, the saddle and the handlebar), the same size in every drawing. He sits upright on the saddle, relaxed, one hand on the handlebar. Drawings 1 to 4 are one complete turn of the pedals, grinning ahead: 1 the near crank straight up; 2 the near crank forward; 3 the near crank straight down; 4 the near crank back. Drawings 5 to 8 are the same four crank positions while he turns his head back over his left shoulder, talking and laughing to someone behind him. The far leg in the shadow tone; his hair streams back."
+  },
+  "cam_ride_glasses": {
+   "kind": "strip",
+   "who": [
+    "mates"
+   ],
+   "n": 8,
+   "rows": 2,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cam_ride_bg",
+     "as": "the avenue he rides along: light him as this autumn afternoon is lit, sun from the upper left"
+    }
+   ],
+   "prompt": "Eight drawings of the small roommate only (the one with the round glasses, the navy-and-white striped sweater and khaki trousers), riding a dark-red bicycle with a wicker basket on the front holding a paper bag, pure side view, riding to the right, the whole bicycle drawn with him (both wheels with thin spokes, the chain, the pedals and cranks, the saddle and the handlebar), the same size in every drawing. Drawings 1 to 4 are one complete turn of the pedals, seated, laughing: 1 the near crank straight up; 2 the near crank forward; 3 the near crank straight down; 4 the near crank back. Drawings 5 to 8 are the same four crank positions with him standing up on the pedals, leaning forward over the handlebar to catch up, pumping hard, grinning with determination, the bicycle leaning a little from side to side. The far leg in the shadow tone."
+  },
+  "cam_ride_catch": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 5,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cam_ride_me",
+     "as": "the earlier drawings of him on this bicycle: keep him and the bicycle exactly the same, same size"
+    }
+   ],
+   "prompt": "Five drawings of the student on his blue bicycle, pure side view, riding to the right, the whole bicycle drawn with him (both wheels with thin spokes, the chain, the pedals and cranks, the saddle and the handlebar), the same size in every drawing, coasting with the pedals level and the near crank forward: 1 riding with both hands on the handlebar, looking up into the air above and ahead of him, mouth open in wonder; 2 his right hand leaves the handlebar and reaches up high, fingers open, still looking up; 3 his hand high above his head, fingers closing round a falling gold ginkgo leaf; 4 his hand down in front of his chest holding the small gold ginkgo leaf by its stalk, looking at it, delighted; 5 holding the leaf up beside his face to show it, his head turned back over his left shoulder, laughing."
+  },
+  "cam_ride_trunks": {
+   "kind": "layer",
+   "n": 3,
+   "refs": [
+    {
+     "id": "cam_ride_bg",
+     "as": "the avenue: the same ginkgo trees in the same light and brushwork"
+    }
+   ],
+   "prompt": "Three separate tall pieces of scenery side by side: the lower trunks of three old ginkgo trees standing close to the camera, each rising from its own foot at the bottom of its space straight up out of the top of its space, thick, with rough dark bark lit warm on the left side and cool in shadow on the right, a few low twigs with gold leaves on one of them, a few fallen gold leaves round each foot. Each piece about a quarter as wide as it is tall."
+  },
+  "cam_dorm_laugh": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 4,
+   "rows": 2,
+   "anchor": "bbox",
+   "tall": 0.75,
+   "refs": [
+    {
+     "id": "cam_dorm",
+     "as": "the room they sit in at night: light them as this room is lit, warm lamplight with blue shadows"
+    }
+   ],
+   "prompt": "Four drawings of the three friends round a low folding table on the floor of their dormitory at night, seen from the front across the table at the height of the table top: on the table a pot of steaming red hotpot broth on a small electric stove, bowls, chopsticks, cans of soda, and a smartphone lying flat on the table near the front edge, in front of the student. The student (no backpack, sleeves pushed up) sits in the middle behind the table on a low stool facing us; the tall roommate (rust-orange hoodie) sits on a stool at the left end of the table, turned toward the others, playing his acoustic guitar on his knee; the small roommate with round glasses (striped sweater) sits at the right end, turned toward the others, holding chopsticks. Everything, the table and all, is drawn in every drawing. 1 all three laughing, the tall one strumming with his hand down, the small one's head thrown back; 2 the same moment a half beat later: the tall one's strumming hand up, singing, the small one laughing with his eyes shut and lifting a piece of food from the pot, the student laughing with his head tipped the other way; 3 the phone's screen has lit up bright white-blue: the student looks down at it, his laugh fading, the other two still laughing and singing; 4 the phone still lit: the student looks at it with a quiet small smile, the others still laughing."
+  },
+  "cam_dorm_silence": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 4,
+   "rows": 2,
+   "anchor": "bbox",
+   "tall": 0.75,
+   "refs": [
+    {
+     "id": "cam_dorm_laugh",
+     "as": "the earlier drawings of this same moment: keep the three, the table and everything on it exactly the same, the same size and place"
+    },
+    {
+     "id": "cam_dorm",
+     "as": "the room they sit in at night: light them as this room is lit"
+    }
+   ],
+   "prompt": "Four more drawings of the same three friends round the same low table with the hotpot, the same view, continuing the moment: 1 the phone still lit; the student leans forward and his right hand covers the phone, his thumb on its side button, his face calm with a small smile, the two others still laughing; 2 the phone's screen now dark: the student's hand lifts off it, he turns his head toward the tall roommate, smiling; 3 the student laughs with them, sitting back, his hands on his knees; the tall one strums, the small one laughs with his mouth wide; 4 all three laughing, the tall one's strumming hand up, the small one raising his soda can. The phone lies on the table with its screen dark in drawings 2 to 4."
+  },
+  "cam_phone": {
+   "kind": "prop",
+   "who": [
+    "grandma"
+   ],
+   "n": 2,
+   "prompt": "Two drawings of the same smartphone lying flat, seen straight from above, portrait orientation, large: 1 an incoming call: the screen lit, in its upper middle a small round portrait of the grandmother of the attached sheet smiling warmly (a tiny picture, head and shoulders), below it near the bottom a round green button and a round red button, nothing else on the screen, no writing at all; 2 the same phone with its screen dark (black glass with a soft grey reflection)."
+  },
+  "cam_insert_hand": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 3,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cam_insert",
+     "as": "the table his hand lies on, seen from above at night: light the hand as this table is lit"
+    }
+   ],
+   "prompt": "Three drawings of the student's right hand and forearm in the pushed-up sleeve of his olive hoodie, seen straight from above as they lie on a table, the forearm coming in from the bottom right toward the upper left: 1 the hand resting relaxed, palm down, fingers loosely curled; 2 the fingers lift and spread a little, hesitating; 3 the hand slides a little further, the index finger reaching out, the thumb tucked."
+  },
+  "cam_bench": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "girl"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "tall": 0.72,
+   "refs": [
+    {
+     "id": "cam_lake",
+     "as": "the place: they sit on the path in the lamp light by this lake at night; light them as this place is lit, warm lamp light from our left, blue night all round"
+    }
+   ],
+   "prompt": "Four drawings of the student and the girl sitting close together on a slatted wooden park bench with black iron ends (the bench drawn with them, front view), seen from the front, sharing a pair of white wired earphones: one earbud in his left ear, one in her right ear, the two wires joining between them and running down to a phone in his hand on his knee. 1 both listening with their eyes half closed, heads nodding a little to the music; 2 the same, their heads tipped the other way, she smiles; 3 she leans her head toward his shoulder, he glances at her; 4 her head rests on his shoulder with her eyes closed and a small smile, he looks down at her with a soft smile."
+  },
+  "cam_lake_boy": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 3,
+   "anchor": "bbox",
+   "tall": 0.6,
+   "prompt": "Three drawings of the boy, wearing his straw hat, sitting on the ground seen from the front, knees drawn up and arms wrapped round them, quiet: 1 looking ahead, calm; 2 his head tipped a little to one side, looking up toward someone at his left; 3 his chin resting on his knees with a small smile."
+  },
+  "cam_book_shut": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "boy"
+   ],
+   "n": 5,
+   "anchor": "bbox",
+   "tall": 1,
+   "refs": [
+    {
+     "id": "cam_desk",
+     "as": "the desk the book lies on, seen from above at night: light the book and hands as this desk is lit"
+    }
+   ],
+   "prompt": "Five drawings, seen straight from above, of a child's old sketchbook with a worn sky-blue cardboard cover lying on a desk, and the student's two hands in the olive hoodie sleeves coming in from the bottom edge (the boy's model sheet is only for the crayon drawing of the dog and the colours of his world). 1 the book open flat: on the left page a child's crayon drawing of a yellow dog with a curled tail, on the right page a crayon drawing of a kite over striped green and gold rice fields under a big orange sun (wobbly crayon lines, a small child's hand); his right hand's fingertips rest on the edge of the dog drawing, his left hand holds the left edge of the book; 2 his right hand lifts the right half of the book (the page and the back cover) at its outer edge, starting to fold it over; 3 the right half stands upright on its spine, seen edge-on as a thin strip, his hand holding it; 4 the right half nearly closed over the left page; 5 the book closed, the plain worn sky-blue back cover on top, his right hand lying flat on it, his left hand at its edge."
+  },
+  "cam_box": {
+   "kind": "prop",
+   "n": 1,
+   "prompt": "One drawing of a small plain brown cardboard box, the size of a shoebox, with its lid on, tied round with a white string, worn corners, seen from the front and a little above."
+  },
+  "cam_girl_walk": {
+   "kind": "strip",
+   "who": [
+    "girl"
+   ],
+   "n": 8,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_rain",
+     "as": "the place: the wet avenue on a grey rainy evening; light her as this place is lit, soft grey light"
+    }
+   ],
+   "prompt": "Eight full-body drawings of the girl walking away from us in the rain, seen exactly from behind, holding a plain dark navy umbrella over her head with her right hand (the umbrella open, its top and her back visible, her bob and shoulders under it), her shoulder bag on her left shoulder: the eight successive drawings of one complete walk cycle for hand-drawn animation. 1 contact: the right heel strikes the ground in front, the left foot on its toes behind (its sole visible); 2 down on the bent right leg; 3 passing: the left leg swings past the straight right leg; 4 up on the right toes; 5 contact with the left heel, the right foot on its toes behind; 6 down on the bent left leg; 7 passing: the right leg swings past; 8 up on the left toes. Her free arm swings with the opposite leg; the dress swings with each step; the umbrella bobs a little."
+  },
+  "cam_girl_pause": {
+   "kind": "strip",
+   "who": [
+    "girl"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_girl_walk",
+     "as": "the earlier drawings of her walking away under this umbrella: keep her, the umbrella and the size exactly"
+    }
+   ],
+   "prompt": "Three drawings of the girl seen from behind under her dark navy umbrella, standing still on the wet path: 1 stopped, her feet together, her head a little bowed; 2 her head and shoulders turned halfway to the left, as if to look back, her face seen in lost profile, sad, the umbrella tilting; 3 her head turned forward again, the umbrella straight, about to walk on."
+  },
+  "cam_rain_me": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_rain",
+     "as": "the place: the wet avenue on a grey rainy evening; light him as this place is lit"
+    }
+   ],
+   "prompt": "Four full-body drawings of the student standing still in the rain without an umbrella, seen from behind and a little to his left (three-quarter view from behind, facing away into the picture), no backpack, his hair and olive hoodie soaked dark and clinging, his hands hanging at his sides: 1 standing straight, watching someone far ahead; 2 his shoulders sinking a little; 3 his head lowering; 4 his head down, his right hand closing into a loose fist."
+  },
+  "cam_rain_face": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cam_rain",
+     "as": "the place behind him: a grey rainy evening; light him as this place is lit, soft grey light"
+    }
+   ],
+   "prompt": "Four drawings of the student's head and shoulders, three-quarter view facing left, in the rain: his wet hair flattened on his forehead, raindrops on his glasses, the olive hoodie soaked dark, water running down his face. 1 looking ahead into the distance, lips pressed together; 2 his eyes lowering; 3 his eyes shut, brows drawn together, his mouth tight; 4 eyes shut, his head bowed a little more."
+  },
+  "cam_fair_crowd_a": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_fair",
+     "as": "the hall they stand in: light them as this hall is lit, flat cool white tube light from above"
+    }
+   ],
+   "prompt": "Four drawings of the same tight knot of five young job seekers in dark suits seen from behind (three-quarter from behind for the two at the ends), standing pressed close together, shoulders touching, facing away toward the booths ahead, full figures: a stocky young man in a charcoal suit, a young woman in a dark grey skirt suit with a low bun, a tall thin young man in navy, a young man in black with a folder, a short young woman in a dark trouser suit with a ponytail; all holding sheets of paper. The four drawings are moments of their restless waiting: 1 two of them hold their papers up high over their heads, the others crane their necks; 2 the knot shuffles forward a half step, a different two raise their papers, the stocky one turns his head to talk to the woman beside him; 3 they lean forward together as one, papers held out in front of them; 4 they settle back, one checks her watch, one lowers his arm, one rises on her toes to see."
+  },
+  "cam_fair_crowd_b": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 2,
+   "anchor": "feet",
+   "key": "green",
+   "refs": [
+    {
+     "id": "cam_fair",
+     "as": "the hall they stand in: light them as this hall is lit, flat cool white tube light from above"
+    },
+    {
+     "id": "cam_fair_crowd_a",
+     "as": "an earlier group in the same crowd: draw these people in the same style, at the same scale"
+    }
+   ],
+   "prompt": "Four drawings of another group of four young job seekers in dark suits, full figures, at the same scale: two seen from behind, one seen in side view facing left, one in three-quarter view from the front, all close together and touching shoulders, as part of a pressing crowd: a young man in a black suit with a red tie holding a résumé above his head, a young woman in a dark navy suit with short hair clutching a folder, a lanky young man in grey looking at his phone, a round-faced young man in a too-big black suit wiping his forehead with a handkerchief. 1 as described; 2 the one with the résumé jumps a little to be seen, the young woman turns to look behind her; 3 they all surge a half step forward, the phone one bumped and looking up; 4 settling, the round-faced one fans himself with his papers, the young woman raises her folder."
+  },
+  "cam_fair_me": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_fair",
+     "as": "the hall they stand in: light them as this hall is lit, flat cool white tube light from above"
+    },
+    {
+     "id": "cam_fair_crowd_a",
+     "as": "the crowd he stands in: draw him in the same style and at the same scale as these people"
+    }
+   ],
+   "prompt": "Six drawings of the student alone at a crowded job fair (the crowd round him is not drawn), dressed for it: a pale blue shirt buttoned to the collar, no jacket, dark trousers, black shoes, his glasses and his hair as on the sheet, holding his résumé in a clear plastic sleeve. Full figure, three-quarter view from the front-right, his body turned toward our left where the booths are, both feet on the floor in every drawing except where said. 1 he stands on his toes holding the résumé up high in his right hand, hopeful, looking left over the heads; 2 jostled by the crowd pressing past behind him, he staggers a step toward our left, knees bent, the paper swinging down, his glasses knocked askew, mouth open in surprise; 3 he catches his balance, one foot out to the side, his free hand pushing his glasses back up; 4 he lifts the résumé high again with a set, determined face; 5 bumped again from behind, he lurches half a step forward, the paper crumpling against his chest, his eyes squeezed shut; 6 he stands still holding the résumé flat against his chest with both hands, shoulders dropped, head lowered, tired."
+  },
+  "cam_library_dark": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "cam_library",
+     "as": "the same room from the same spot: keep every shape where it is, every table, lamp, chair, shelf and window exactly"
+    }
+   ],
+   "prompt": "The same library reading room from exactly the same spot, now near midnight: every green reading lamp is switched off except the one on the nearest table at the left, which still glows warm over its pool of light; the rest of the room is dark blue, the tables and chairs only faintly lit by the night city through the big window, whose lit windows are fewer now; deep shadow in the shelves."
+  },
+  "cam_lib_pair": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 2,
+   "anchor": "bbox",
+   "tall": 0.55,
+   "refs": [
+    {
+     "id": "cam_library",
+     "as": "the reading room they sit in: light them as this room is lit, warm green-shaded lamp light from in front of them and below, blue night above"
+    }
+   ],
+   "prompt": "Four drawings of two students sitting side by side at a library reading table, seen from the front, drawn from the head down to the table top only: everything below the table top is cut off by a straight horizontal line (the table itself is not drawn, only the things lying on it: open books, a notebook, a pencil case, a water bottle). On the left a young woman in a mustard sweater with her hair tied up, on the right a young man in a grey hoodie with short hair. 1 she turns a page of her big book, he writes in his notebook bent forward; 2 she reads with her chin on her hand, he writes on; 3 she turns another page, he stops and taps the pencil on his lips; 4 she reads, he writes again."
+  },
+  "cam_lib_rub": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 2,
+   "anchor": "bbox",
+   "tall": 0.55,
+   "key": "green",
+   "refs": [
+    {
+     "id": "cam_library",
+     "as": "the reading room he sits in: light him as this room is lit"
+    },
+    {
+     "id": "cam_lib_pair",
+     "as": "other readers in the same room: the same style, the same scale, cut off at the table top in the same way"
+    }
+   ],
+   "prompt": "Four drawings of one student sitting alone at a library reading table, seen from the front, drawn from the head down to the table top only: everything below the table top is cut off by a straight horizontal line (the table itself not drawn; on it a thick open textbook and a laptop shown from behind its lid, which carries no logo). A young man with a buzz cut in a dark red sweater, very tired. 1 reading, his head propped on one hand; 2 he rubs his eyes with both hands; 3 a big yawn; 4 reading again, slumped, his cheek on his fist."
+  },
+  "cam_lib_leave": {
+   "kind": "strip",
+   "n": 4,
+   "rows": 2,
+   "anchor": "bbox",
+   "tall": 0.95,
+   "refs": [
+    {
+     "id": "cam_library",
+     "as": "the reading room she sits in: light her as this room is lit"
+    },
+    {
+     "id": "cam_lib_pair",
+     "as": "other readers in the same room: the same style, the same scale, cut off at the table top in the same way"
+    }
+   ],
+   "prompt": "Four drawings of one student at a library reading table, seen from the front, drawn from the head down to the table top only: everything below the table top is cut off by one straight horizontal line at the same height in every drawing (the table itself not drawn). A young woman with long straight black hair in a pale green cardigan. 1 sitting, reading, a book open in front of her on the table; 2 she closes the book and slides it toward her; 3 she stands up behind the table (seen from the thighs up above the cut line), putting a tote bag on her shoulder, the book under her arm; 4 standing, turning away to our right to leave, seen in three-quarter view from behind."
+  },
+  "cam_lib_me": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 4,
+   "rows": 2,
+   "anchor": "bbox",
+   "tall": 0.6,
+   "refs": [
+    {
+     "id": "cam_library",
+     "as": "the reading room he sits in: light him as this room is lit, warm lamp light from in front and below, blue night all round"
+    },
+    {
+     "id": "cam_lib_pair",
+     "as": "other readers in the same room: the same style, cut off at the table top in the same way"
+    }
+   ],
+   "prompt": "Four drawings of the student sitting alone at a library reading table late at night, seen from the front, drawn from the head down to the table top only: everything below the table top is cut off by one straight horizontal line at the same height in every drawing (the table itself not drawn; on it open books, a notebook, a pen). His olive hoodie, his glasses, tired. 1 bent over, writing in the notebook; 2 writing, his other hand in his hair; 3 his chin propped on his hand, staring at the page, tired; 4 sitting back in his chair, his hands loose on the table, looking up and away over our heads, quiet."
+  },
+  "cam_wash_me": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 4,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_wash",
+     "as": "the washroom he stands in at night: light him as this room is lit, one cold fluorescent tube above"
+    }
+   ],
+   "prompt": "Four full-body drawings of the student seen exactly from behind, standing at a washbasin late at night (the basin is not drawn): he leans forward with both straight arms reaching ahead to the basin's rim, his head hanging down between his shoulders, his olive hoodie, tired. 1 as described, still; 2 his shoulders rise with a slow breath; 3 his shoulders sink, his head a little lower; 4 his head lower still, one hand lifting off the rim a little."
+  },
+  "cam_mirror_boy": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three full-body drawings of the boy in his straw hat standing still, seen from the front, quiet, looking straight ahead at someone in front of him with calm, kind, slightly sad eyes, his arms by his sides: 1 as described; 2 his head tilts a little to one side; 3 one hand lifts a little at his side, as if about to wave, a small smile."
+  },
+  "cam_fair_crowd_c": {
+   "kind": "strip",
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_fair",
+     "as": "the hall they stand in: light them as this hall is lit, flat cool white tube light from above"
+    },
+    {
+     "id": "cam_fair_crowd_a",
+     "as": "another group in the same crowd: draw these people in the same style, at the same scale"
+    }
+   ],
+   "prompt": "Six drawings of the same short queue of three young job seekers waiting their turn at a job fair, standing one behind the other in a line seen exactly from the side, all facing to our left, close together, full figures at the same scale: in front a young woman in a dark grey trouser suit with a high ponytail, holding a folder; in the middle a thin young man in a navy suit and glasses reading his résumé; at the back a broad young man in a charcoal suit with a sheet of paper. Both feet on the floor in every drawing; they wait, shift and fidget on the spot. 1 waiting: the woman looks ahead, the middle one reads, the last one looks at his watch; 2 they shift their weight onto the front foot and lean a little forward, the woman rises on her toes to see past the people ahead; 3 the middle one turns his head back to say something to the last one, who answers; 4 the woman raises her folder up beside her head as if to be noticed, the middle one looks up from his paper; 5 the last one fans himself with his paper and loosens his collar, the woman lowers the folder; 6 all three settle back on their heels, the woman glances back over her shoulder at the long wait."
+  },
+  "cam_box_push": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 4,
+   "rows": 1,
+   "anchor": "bbox",
+   "tall": 1,
+   "refs": [
+    {
+     "id": "cam_underbed",
+     "as": "the floor under the bed where this happens: light them as this place is lit, warm lamp light from the right, darker toward the left"
+    },
+    {
+     "id": "cam_box",
+     "as": "the box: draw the same box, now seen from the side at floor level"
+    }
+   ],
+   "prompt": "Four drawings, at floor level and seen exactly from the side, of a small plain brown cardboard box (the size of a shoebox, lid on, tied round with a white string, worn corners) standing on the floor at the left, and the student's right hand and forearm in the olive hoodie sleeve coming in from the right edge of each drawing and touching it; box and hand are drawn at the same size in all four drawings, the box always the same. 1 the hand's flat palm is pressed against the right end of the box, fingers together, pushing it to the left; 2 the same push a moment later, the fingers spread a little with the effort, the wrist bent; 3 the push is over: the palm lifts away, the fingertips just leaving the box, a small gap between them; 4 the hand drawn back a little to the right, relaxed, fingers curling loosely, a clear gap between it and the box, which stands alone."
+  },
+  "cam_d_a": {
+   "kind": "key",
+   "composite": 147.6,
+   "who": [
+    "student"
+   ],
+   "refs": [
+    {
+     "id": "cam_gate",
+     "as": "the same place: the gate, the plaza, the tents and the city behind; keep their shapes and the light"
+    }
+   ],
+   "prompt": "A bright late-summer morning in a big Chinese city: the main gate of a university seen from the plaza in front of it, the camera tilted UP: the upper two thirds of the picture are clear blue sky with a few soft white clouds and the crown of the gate, a broad pale stone gateway with a plain dark name board on its top (blank: no characters, no marks that read as words) and a long red banner across it with no writing; tall city towers stand behind it at the sides. In the bottom quarter of the picture only the far part of the plaza shows: the tops of the red welcome tents at both sides, the green trees and the main building through the gate, and the heads and shoulders of a few families walking in toward the gate with their luggage, seen from behind, small. Nobody near the camera. Nothing in the air."
+  },
+  "cam_e_a": {
+   "kind": "key",
+   "composite": 152,
+   "who": [
+    "student",
+    "mates"
+   ],
+   "refs": [
+    {
+     "id": "cam_ride_bg",
+     "as": "the same ginkgo avenue from the side: keep its trees, path and lawn, its light"
+    }
+   ],
+   "prompt": "A sunny autumn afternoon on the university's ginkgo avenue seen exactly from the side: a row of old ginkgo trees in full gold across the picture, sunlight through the leaves, a paved path running straight across the lower third of the picture with a strip of lawn and fallen gold leaves on the ground. Three friends ride bicycles along the path from left to right, in pure side view, one behind the other with a bicycle length between them, all three wheels of each bicycle ON the path: in front, at the right, the tall roommate (wavy shoulder-length hair, rust-orange hoodie, black jeans, his guitar in its black soft case on his back) on a black bicycle, his head turned back over his shoulder to talk to the others; in the middle, the student (nineteen, round glasses, the upright tuft of hair, olive hoodie, blue jeans, white sneakers), no backpack, on a light-blue city bicycle, laughing; at the left, a little behind, the small roommate (round glasses, navy-and-white striped sweater, khaki trousers) on a dark-red bicycle. Each rider with his bicycle is about a third of the picture's height (larger than in the composite), their feet on the pedals, hands on the handlebars. No blurred tree trunk in the foreground (remove the dark blurred trunk of the composite). No leaves in the air: fallen leaves lie only on the ground."
+  },
+  "cam_f_a": {
+   "kind": "key",
+   "composite": 162.9,
+   "who": [
+    "student"
+   ],
+   "refs": [
+    {
+     "id": "anchor_ginkgo",
+     "as": "the same ginkgo avenue seen down its length: keep its trees, path, perspective and golden light"
+    }
+   ],
+   "prompt": "Golden hour on the ginkgo avenue, looking straight down its length: two rows of old ginkgo trees in full gold meet toward a low sun at the far end, the paved path between them glowing, fallen gold leaves on the ground, long shadows of the trunks lying across the path toward us. the student (nineteen, round glasses, the upright tuft of hair, olive hoodie, blue jeans, white sneakers), with his dark grey backpack, walks away from us down the middle of the path, seen exactly from behind, in mid-stride (his left foot forward and planted, his right heel lifting), arms swinging easily; he is about a quarter of the picture's height, standing in the lower middle of the picture, his feet on the path, his long shadow stretching back toward the camera. He is lit from in front by the low sun: a warm rim of light round his hair and shoulders. No leaves in the air (the composite's falling leaves are removed): leaves lie only on the ground. One sun."
+  },
+  "cam_g_a": {
+   "kind": "key",
+   "composite": 168.7,
+   "who": [
+    "student",
+    "mates"
+   ],
+   "refs": [
+    {
+     "id": "cam_dorm",
+     "as": "the same dormitory room: keep the bunks, the desk, the window and the lamp light"
+    }
+   ],
+   "prompt": "Night in a four-person university dormitory, warm lamplight, the blue night city in the window. Round a low folding table on the floor, seen from the front across the table at the height of the table top: a hotpot of red broth on a small electric stove in the middle of the table, bowls, chopsticks, a few soda cans, and a smartphone lying flat on the table near its front edge in front of the student, its screen dark. The three friends SIT on low stools (the stools under them, their feet on the floor): the student (nineteen, round glasses, the upright tuft of hair, olive hoodie, blue jeans, white sneakers), sleeves pushed up, in the middle behind the table facing us, laughing; the tall roommate (wavy shoulder-length hair, rust-orange hoodie) at the left end of the table turned toward the others, playing his acoustic guitar on his knee, singing; the small roommate (round glasses, navy-and-white striped sweater) at the right end turned toward the others, laughing, chopsticks in his hand. Each has two arms; the guitar is held correctly (left hand on the neck, right hand at the sound hole). Seated, they are about half the picture's height. No steam in the air."
+  },
+  "cam_h_a": {
+   "kind": "key",
+   "composite": 173.5,
+   "who": [
+    "student",
+    "girl"
+   ],
+   "refs": [
+    {
+     "id": "cam_lake",
+     "as": "the same lake bank at night: keep the lamp post, the trees, the far dormitory blocks, the moon and the water"
+    }
+   ],
+   "prompt": "A calm autumn night by the small campus lake, framed CLOSER than the composite: the bank runs level across the picture a little below the middle; a black iron lamp post just left of centre throws a warm pool of light on the path; dark willows and round trees behind, far dormitory blocks with a few lit windows, a deep blue sky, a round moon at the upper left. On a slatted wooden park bench with black iron ends standing ON the path in the lamp's pool, right of the lamp post, the student and the girl SIT close together, side by side, shoulders touching, seen from the front: the student (nineteen, round glasses, the upright tuft of hair, olive hoodie, blue jeans, white sneakers) on the left; the girl (black chin-length bob, cream cardigan over a light-blue dress, white socks, brown shoes) on the right. They share a pair of white wired earphones: one earbud in his left ear, one in her right ear, the wire joining between them and running down to a phone in his hand on his knee. Both listen with their eyes half closed, small smiles. Seated on the bench, they are about a third of the picture's height; the bench's legs stand on the path. Below the low stone edge of the bank, the lower third of the picture is dark lake water, calm, with a soft rippled reflection of the lamp, the bench and the two of them. Nobody else anywhere: the stone edge to the right of the bench is empty."
+  },
+  "cam_k_a": {
+   "kind": "key",
+   "composite": 187.1,
+   "who": [
+    "student"
+   ],
+   "refs": [
+    {
+     "id": "cam_fair",
+     "as": "the same exhibition hall: keep the booths, the lighting and the floor"
+    }
+   ],
+   "prompt": "A crowded job fair in a big exhibition hall under flat cold white light: along the back a row of company booths with plain coloured banner panels (blocks of colour only, no letters, no logos that read as words), recruiters behind tables. The hall is packed with young job seekers in dark suits and white shirts, all different people (men and women, different heights, hair, builds; nobody repeated or mirrored), alive and busy: knots pressing toward the booths, arms raised holding up blank white résumés, heads craning, people turning to talk, someone checking a phone, someone squeezing through sideways, a queue shuffling along a booth; near the camera some backs and shoulders cut by the frame. Left of centre in the middle distance, the student (nineteen, round glasses, the upright tuft of hair) dressed for the day in a pale blue shirt buttoned to the collar, no jacket, dark trousers, black shoes, stands on his toes holding his résumé in a clear plastic sleeve up high in his right hand, hopeful, looking left over the heads toward a booth; he is about four tenths of the picture's height, his feet on the floor among the others. Everyone stands on the floor and is the right size for their distance. The right half of the picture is crowd and booths only (nothing important there)."
+  },
+  "cam_g2_a": {
+   "kind": "key",
+   "composite": 170,
+   "who": [
+    "student",
+    "grandma"
+   ],
+   "refs": [
+    {
+     "id": "cam_insert",
+     "as": "the same table top seen from above: keep its wood, the bowls and the warm lamp light"
+    }
+   ],
+   "prompt": "Seen straight down from above onto the low wooden folding table at night, close up, warm lamplight from the upper left: the edge of the red hotpot and its stove at the top of the picture, a bowl with chopsticks across it and a soda can at the left. In the middle of the picture a smartphone lies flat on the wood, portrait way up, tilted a little: an incoming call: its screen lit bright, in its upper middle a small round portrait of the grandmother smiling warmly (head and shoulders, grey hair in a bun), near its bottom one round green button and one round red button, nothing else on the screen, no writing at all. At the right, the student's right hand and forearm in the pushed-up olive hoodie sleeve lie relaxed on the table beside the phone, fingers loose, the arm coming in from the right edge of the picture. The phone is about half the picture's height. No steam in the air."
+  },
+  "cam_i_a": {
+   "kind": "key",
+   "composite": 178.2,
+   "who": [
+    "student",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cam_desk",
+     "as": "the same desk from above: keep its wood, the lamp light and the things at its edges"
+    }
+   ],
+   "prompt": "Seen straight down from above onto a student's dormitory desk at night, warm desk-lamp light from the upper left. In the middle of the picture a child's old sketchbook with a worn sky-blue cardboard cover lies open flat, filling about two thirds of the picture's height: on the left page a child's crayon drawing of a yellow dog with a curled tail, on the right page a crayon drawing of a red-and-yellow diamond kite over striped green and gold rice fields under a big orange sun (wobbly crayon lines by a small child's hand; the boy's sheet only gives the colours of his world). No writing on the pages. The student's two hands in olive hoodie sleeves come in from the bottom edge: his left hand holds the left edge of the book, his right fingertips rest on the edge of the right page. Two hands only, each with five fingers."
+  },
+  "cam_i2_a": {
+   "kind": "key",
+   "composite": 180,
+   "who": [
+    "student"
+   ],
+   "refs": [
+    {
+     "id": "cam_underbed",
+     "as": "the same place at floor level under the bunk: keep the floor tiles, the bed frame and the dark"
+    }
+   ],
+   "prompt": "At floor level under a dormitory bunk bed at night, the camera lying on the floor: pale floor tiles in the lower part of the picture, the dark underside of the bed's frame across the top, deep shadow under the bed toward the left and the back. A small plain brown cardboard box the size of a shoebox, lid on, tied round with a white string, sits ON the floor right of centre at the edge of the shadow, half in the lamp light from the room at the right; the student's right hand in an olive hoodie sleeve, coming in from the right edge of the picture, is flat against the box's right side, pushing it in. The box is about a quarter of the picture's height. Its bottom rests on the tiles with a soft contact shadow."
+  },
+  "cam_j_a": {
+   "kind": "key",
+   "composite": 181,
+   "who": [
+    "student",
+    "girl"
+   ],
+   "refs": [
+    {
+     "id": "cam_rain",
+     "as": "the same ginkgo avenue in grey rain: keep its trees, the wet path, the perspective and the grey light"
+    },
+    {
+     "id": "anchor_ginkgo",
+     "as": "the same avenue on a sunny day: the place, for its shapes only"
+    }
+   ],
+   "prompt": "A grey rainy evening on the ginkgo avenue, looking straight down its length: the old ginkgo trees mostly bare now, a few gold leaves left, the wet paved path shining and reflecting the grey sky, puddles, fallen leaves stuck to the ground, grey mist far away. The girl (black chin-length bob, cream cardigan over a light-blue dress) walks away from us down the middle of the path under a plain dark navy umbrella held over her head, seen exactly from behind, about a fifth of the picture's height, her feet on the wet path with their reflections. In the left foreground the student (round glasses, the upright tuft of hair, olive hoodie and jeans soaked dark, no umbrella, no backpack) stands still on the path, seen in three-quarter view from behind, facing into the picture, watching her go, his arms hanging; he is about half the picture's height, his feet on the path with a soft reflection under them. No raindrops or streaks in the air (rain is added later): only the wet ground, the puddles and the grey light."
+  },
+  "cam_l1_a": {
+   "kind": "key",
+   "composite": 191.6,
+   "who": [
+    "student"
+   ],
+   "refs": [
+    {
+     "id": "cam_library",
+     "as": "the same reading room: keep the tables, the green lamps, the shelves, the window and the clock"
+    }
+   ],
+   "prompt": "A university library reading room at night, seen from the front at the eye height of someone sitting: long wooden reading tables across the room one behind another, receding on both sides of a central aisle; green-shaded brass reading lamps on every table, ALL lit, their warm pools on the wood; wooden chairs; tall dark bookshelves along the side walls; at the far end a tall window of many square panes with the blue night city, a round wall clock above it with a plain face (no numbers). At the nearest table, in the lower left of the picture, the student (round glasses, the upright tuft of hair, olive hoodie) sits facing us, writing in a notebook under his own green lamp, books stacked beside him; seated, he fills about half of the picture's height, his forearms resting on the table. At the other tables about nine other students sit facing us, each a different person (men and women, different hair, clothes, builds), each doing something different and alive: one turns a page, two lean together whispering over one book, one writes fast, one stretches her arms above her head, one rubs his eyes under his glasses, one rests her chin on her hand, one packs a book into a bag; all sit on their chairs with their forearms or books on the tables, the right size for their distance. Pages and books show no writing."
+  },
+  "cam_m_a": {
+   "kind": "key",
+   "composite": 197,
+   "who": [
+    "student",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cam_wash",
+     "as": "the same washroom: keep the trough, the taps, the mirror, the tiles and the two doorways (the real one at the right, empty; its reflection in the mirror)"
+    }
+   ],
+   "prompt": "The shared washroom of a student dormitory late at night, cold and quiet, one bare fluorescent tube, pale green tiles: a long white washbasin trough with chrome taps along the far wall, a wide plain mirror above it. We stand behind the student: he (olive hoodie, blue jeans, the upright tuft of hair) stands at the trough in the middle of the picture, seen exactly from behind, leaning forward with both hands on the trough's front rim, his head hanging down; he is cut by the bottom of the picture at the hips and fills about two thirds of its height; the tap at his right hand is running, a thin stream of water into the trough. In the mirror: his own reflection, seen from the front, his head bowed so that only his hair and the top of his glasses show (his face is not seen); and at the right of the mirror, the reflection of the open doorway behind us, where the boy (eight years old, straw hat with a red band, faded yellow T-shirt, navy shorts, sandals, the upright tuft of hair) stands in the reflected doorway, full figure, small and far, quietly looking at the student's back; he is lit warm and golden by a summer light of his own, a soft glow round him in the cold room. In the room itself, at the right edge of the picture, the real open doorway is EMPTY: nobody stands in it. Nothing else in the mirror."
+  },
+  "cam_d_b": {
+   "kind": "key",
+   "composite": 151.9,
+   "who": [
+    "student"
+   ],
+   "refs": [
+    {
+     "id": "cam_d_a",
+     "as": "the same shot four seconds earlier, when the camera was tilted up at the sky: the same gate, banner, towers, clouds and light, in the same style"
+    }
+   ],
+   "prompt": "The same bright late-summer morning, the camera now level at standing eye height on the plaza in front of the university's main gate: the broad pale stone gateway with its blank dark name board and red banner (no writing) in the upper middle, the tall city towers at the sides, green trees and the main building seen through the gate, red welcome tents with white-clothed tables at both sides. the student (nineteen, round glasses, the upright tuft of hair, olive hoodie, blue jeans, white sneakers), with his dark grey backpack, walks away from us toward the gate down the open middle of the plaza, seen exactly from behind, in mid-stride, pulling a dark-teal hard rolling suitcase on its wheels at his right side by its raised handle; he is about a third of the picture's height, in the lower middle, his feet and the suitcase's wheels on the paving with soft shadows. Around him, smaller and further on, two families walk toward the gate with their luggage, seen from behind; at each tent a volunteer in a white T-shirt stands behind the table, one waving. Everyone stands on the paving at the right size for their distance. Nothing in the air."
+  },
+  "cam_e_b": {
+   "kind": "key",
+   "composite": 156.35,
+   "who": [
+    "student",
+    "mates"
+   ],
+   "refs": [
+    {
+     "id": "cam_e_a",
+     "as": "the same tracking shot four seconds earlier: the same three riders, bicycles, clothes, sizes and places in the picture, the same avenue and light"
+    }
+   ],
+   "prompt": "The same tracking shot along the ginkgo avenue four seconds later, the camera having moved right with the riders: a further stretch of the same avenue (old ginkgo trees in full gold, the paved path across the lower third, lawn and fallen leaves on the ground), the trees at other places in the picture. The three ride from left to right in pure side view in the same order, the same size and nearly the same places in the picture as before: in front at the right the tall roommate (wavy hair, rust-orange hoodie, guitar in its black soft case on his back) on his black bicycle, now facing forward, laughing; in the middle the student (round glasses, the upright tuft of hair, olive hoodie, jeans) on his light-blue bicycle, laughing, looking ahead at the tall one; behind at the left the small roommate (round glasses, striped sweater) on his dark-red bicycle. All wheels on the path, feet on the pedals, hands on the handlebars. No leaves in the air."
+  },
+  "cam_f_b": {
+   "kind": "key",
+   "edit": "cam_f_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "Six seconds later: the student has walked on down the middle of the path, away from us, and is now far down the avenue toward the low sun, about a tenth of the picture's height, still seen exactly from behind in mid-stride with his backpack, his long shadow stretching back along the path behind him. Nothing else changes."
+  },
+  "cam_g_b": {
+   "kind": "key",
+   "edit": "cam_g_a",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "prompt": "A moment later: the phone lying on the table in front of the student has lit up: its screen bright white-blue (a tiny round picture on it, no writing), its cool light on the table and on his hands and face; the student looks down at it, his laugh fading into a quiet face. The other two go on laughing: the tall one strumming with his hand up, singing; the small one laughing with his eyes shut. Nobody moves from his stool."
+  },
+  "cam_g3_b": {
+   "kind": "key",
+   "edit": "cam_g_a",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "prompt": "Two seconds later: the phone on the table in front of the student is dark again (its screen black glass), his right hand lies flat on the table beside it; the student has turned back to the tall one and laughs with the others again, a little quieter than they do. The tall one strums and sings; the small one laughs. Nobody moves from his stool."
+  },
+  "cam_g4_a": {
+   "kind": "key",
+   "edit": "cam_g2_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "A little later: the phone's screen is dark (black glass with a faint reflection of the lamp, nothing on it), and the hand is gone: the table at the right is empty wood. Everything else exactly as it is."
+  },
+  "cam_i_b": {
+   "kind": "key",
+   "edit": "cam_i_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "Two seconds later: the sketchbook has been closed: its right half folded over onto the left half, so the closed book now lies where the left page was, showing its plain worn sky-blue back cover (nothing drawn or written on it); his right hand lies flat on the closed cover, his left hand at its left edge. The desk where the right page was is now bare wood. Nothing else changes."
+  },
+  "cam_i2_b": {
+   "kind": "key",
+   "edit": "cam_i2_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "A second later: the box has been pushed in under the bed, deeper into the shadow, now left of centre and a little further away, only its top edge and its white string catching a faint light; his hand has let go and rests on the floor tiles at the right, at the edge of the shadow, fingers open. Nothing else changes."
+  },
+  "cam_h_b": {
+   "kind": "key",
+   "composite": 178,
+   "who": [
+    "student",
+    "girl",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cam_h_a",
+     "as": "the same shot four seconds earlier, before the camera tilted down: the same bench, the same two people, clothes and earphones, the same lamp, bank and water, the same night light"
+    }
+   ],
+   "prompt": "The same night at the campus lake after the camera has tilted down toward the water: the low stone edge of the bank now runs across the picture at about a third of its height from the top; above it, the lower half of the bench on the lamp-lit path with the student and the girl sitting on it, seen from the front and cut at the shoulders by the top of the picture, her head now resting on his shoulder. To the right of the bench the stone edge is EMPTY: nobody sits there. Below the stone edge, the lower two thirds of the picture are the dark calm lake: in it the rippled, upside-down reflection of the bench and the two of them (her head on his shoulder), the gold streak of the lamp's reflection, and, just to the right of their reflection, directly below the empty stretch of the stone edge, the reflection of the boy (eight years old, straw hat with a red band, faded yellow T-shirt, navy shorts, sandals, the upright tuft of hair) sitting on the stone edge, upside down in the water, knees drawn up and arms round them, looking toward the two of them, glowing warm and golden with a summer light of his own. The boy exists only in the water: there is nobody on the bank above his reflection."
+  },
+  "cam_j_b": {
+   "kind": "key",
+   "edit": "cam_j_a",
+   "who": [
+    "student",
+    "girl"
+   ],
+   "prompt": "Four seconds later: the girl has walked on, further away down the middle of the path, about an eighth of the picture's height, still under her dark navy umbrella, seen from behind. The student has not moved from the spot: the same place, his feet exactly where they were; only his head has gone down and his right hand has closed into a loose fist."
+  },
+  "cam_k_b": {
+   "kind": "key",
+   "edit": "cam_k_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "Four seconds later: the knot behind him has pushed past toward the booths; he has been jostled half a step to the left and now stands holding his résumé flat against his chest with both hands, his glasses a little askew, his shoulders dropped, his head lowered, tired. The crowd round him has moved on: the same kind of people, some in other places, still pressing toward the booths, papers raised. The hall, the booths and the light stay exactly the same."
+  },
+  "cam_e2_a": {
+   "kind": "key",
+   "composite": 156.5,
+   "who": [
+    "student",
+    "mates"
+   ],
+   "refs": [
+    {
+     "id": "cam_e_a",
+     "as": "the same three friends on the same bicycles on the same ginkgo avenue a moment before, seen wider: keep their faces, clothes, bicycles, the place and the light"
+    }
+   ],
+   "prompt": "Closer now, the camera tracking beside the riders in pure side view along the ginkgo avenue on a sunny autumn afternoon: old ginkgo trunks and gold canopy behind, sunlight through the leaves, the paved path across the bottom of the picture, fallen gold leaves on the ground. The student (round glasses, the upright tuft of hair, olive hoodie, blue jeans, white sneakers, no backpack) rides his light-blue city bicycle from left to right in the middle of the picture, laughing at something the tall one says; he and his bicycle fill about six tenths of the picture's height, both wheels on the path, feet on the pedals, hands on the handlebars. Ahead of him at the right, cut by the right edge of the picture, the tall roommate (wavy shoulder-length hair, rust-orange hoodie, guitar in its black soft case on his back) on his black bicycle, looking back over his shoulder, talking. The small roommate is not in the picture yet. No leaves in the air."
+  },
+  "cam_e2_b": {
+   "kind": "key",
+   "composite": 162.5,
+   "who": [
+    "student",
+    "mates"
+   ],
+   "refs": [
+    {
+     "id": "cam_e2_a",
+     "as": "the same tracking shot six seconds earlier: the same riders, faces, clothes, bicycles, sizes and the same avenue and light"
+    }
+   ],
+   "prompt": "The same close tracking shot beside the riders along the ginkgo avenue six seconds later (a further stretch of the same avenue, the same light). The student (round glasses, the upright tuft of hair, olive hoodie) rides his light-blue bicycle from left to right in the middle of the picture at the same size as before, steering with his left hand, and holds up in his right hand, at shoulder height, a single gold ginkgo leaf by its stalk, showing it to the others, beaming. The small roommate (round glasses, navy-and-white striped sweater) has caught up and rides on his dark-red bicycle just behind him at the left, level with his back wheel, laughing; the tall roommate (wavy hair, rust-orange hoodie, guitar on his back) rides ahead at the right, cut by the right edge, looking back at the leaf, laughing. All wheels on the path, feet on the pedals. The leaf is in his fingers; nothing else in the air."
+  },
+  "cam_j2_a": {
+   "kind": "key",
+   "composite": 184.9,
+   "who": [
+    "student",
+    "girl"
+   ],
+   "refs": [
+    {
+     "id": "cam_j_a",
+     "as": "the same rainy evening on the same ginkgo avenue a moment before: keep his face, hair, glasses and soaked olive hoodie, and the place and the grey light"
+    }
+   ],
+   "prompt": "Close on the student in the grey rain on the ginkgo avenue: his head and shoulders in profile, facing right, filling the left half of the picture (from the top of his hair to below his shoulders): round glasses with drops of water on the lenses, his hair soaked flat on his forehead (the tuft drooping), the olive hoodie soaked dark, his face quiet and sad, looking right, down the avenue. To the right, out of focus and soft in the grey mist, the wet avenue runs away into the distance between bare dark trees, and far away on it the girl's small dark navy umbrella goes away, tiny. No raindrops or streaks in the air (rain is added later); only wet surfaces and drops lying on his glasses and skin."
+  },
+  "cam_l2_a": {
+   "kind": "key",
+   "edit": "cam_l1_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "Later the same night: the wall clock's hands have moved on by forty minutes. Only four readers are still there: the student at the near left table, now reading with his chin on his left hand; the long-haired young woman at the near right table turning a page; the man in glasses at the middle right rubbing his eyes; the girl in the purple sweater at the middle right writing. Everyone else has gone.  The lamps of every table where nobody sits any more are switched off (their green shades dark, no pool of light), so the room is darker there; the chairs of those who left are empty and pushed in, their tables bare. Nobody new appears. The room, the camera, the window and the shelves stay exactly the same."
+  },
+  "cam_l3_a": {
+   "kind": "key",
+   "edit": "cam_l1_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "Later still: the wall clock's hands have moved on by another forty minutes. Only two readers are left: the student at the near left table, writing again, bent over his notebook; and the long-haired young woman at the near right table, sliding her book into her tote bag, about to leave. Everyone else has gone.  The lamps of every table where nobody sits any more are switched off (their green shades dark, no pool of light), so the room is darker there; the chairs of those who left are empty and pushed in, their tables bare. Nobody new appears. The room, the camera, the window and the shelves stay exactly the same."
+  },
+  "cam_l4_a": {
+   "kind": "key",
+   "edit": "cam_l1_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "Near midnight: the wall clock's hands have moved on again. The student sits alone at the near left table, writing, under the only lamp still lit in the whole room; every other lamp is off and every other seat empty; the room around his pool of warm light is deep blue darkness, the window's night city glowing faintly.  The lamps of every table where nobody sits any more are switched off (their green shades dark, no pool of light), so the room is darker there; the chairs of those who left are empty and pushed in, their tables bare. Nobody new appears. The room, the camera, the window and the shelves stay exactly the same."
+  },
+  "cam_m_b": {
+   "kind": "key",
+   "edit": "cam_m_a",
+   "who": [
+    "student",
+    "boy"
+   ],
+   "prompt": "A moment later: the student has not moved from the spot (the same stance, hands on the rim); only his head hangs a little lower and his shoulders have sunk. In the mirror the small boy in the reflected doorway still stands there in his own warm light, now with his head tilted a little to one side, looking at the student's back. The real doorway at the right stays empty. The tap still runs."
+  },
+  "cam_l4_b": {
+   "kind": "key",
+   "edit": "cam_l4_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "Two seconds later: the student has put down his pen, sat back in his chair and lifted his head, looking up and away over the empty dark room toward the far window, his face tired and quiet. He has not moved from his chair; nothing else changes."
+  },
+  "cam_j2_b": {
+   "kind": "key",
+   "edit": "cam_j2_a",
+   "who": [
+    "student",
+    "girl"
+   ],
+   "prompt": "Two seconds later: he has shut his eyes, his head bowed a little lower; far away down the avenue the girl's umbrella is smaller still, almost gone into the grey mist. Nothing else changes."
+  }
+ }
+}

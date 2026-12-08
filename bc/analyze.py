@@ -1,4 +1,5 @@
-"""Build bc/data/timeline.json from the recording and its LRC (run once; the film reads only the JSON).
+"""Build bc/data/timeline.json from the recording and its LRC (run once; the film reads only the
+JSON).
 
     python -m bc.analyze
 
@@ -11,8 +12,7 @@ rather than bar lines: the drop out of the bridge (259.05 s, the full band stops
 the last chorus (278.08 s, k = 500). No lyric text is stored: cues carry the 0-based LRC line
 index, its stamp, its character count and the time the line may stay up.
 
-This is the one Python file of the work: librosa measures the recording, the film itself is drawn
-in TypeScript (bc/README.md) and reads only the JSON.
+librosa measures the recording here, once; the film (bc/film) reads only the JSON.
 """
 from __future__ import annotations
 
@@ -70,7 +70,8 @@ def read_lrc():
         m = re.match(r"\[(\d+):(\d+(?:\.\d+)?)\](.*)", raw)
         if not m:
             continue
-        groups = [len(g) for g in m.group(3).split()]          # phrase groups (character counts only)
+        # phrase groups (character counts only)
+        groups = [len(g) for g in m.group(3).split()]
         rows.append((i, int(m.group(1)) * 60 + float(m.group(2)), sum(groups), groups))
     return rows
 
@@ -130,8 +131,8 @@ def main():
         nxt_is_text = j + 1 < len(rows) and rows[j + 1][2] > 0
         t_end = min(nxt, t + MAX_HOLD, LAST_SOUND)
         sec = [s for s in SECTIONS if s[1] <= t + 0.6][-1][0]        # a pickup belongs to its bar
-        cues.append({"lrc": i, "t": round(t, 3), "t_end": round(t_end, 3), "n_chars": n, "groups": groups,
-                     "next_is_text": bool(nxt_is_text), "section": sec})
+        cues.append({"lrc": i, "t": round(t, 3), "t_end": round(t_end, 3), "n_chars": n,
+                     "groups": groups, "next_is_text": bool(nxt_is_text), "section": sec})
 
     sections = []
     for j, (sid, t0, kind) in enumerate(SECTIONS):
@@ -141,19 +142,23 @@ def main():
                          "loud": round(float(loud[m].mean()), 3),
                          "lrc": [c["lrc"] for c in cues if c["section"] == sid]})
     data = {
-        "meta": {"audio": str(AUDIO.relative_to(ROOT)), "lrc": str(LRC.relative_to(ROOT)), "duration": round(dur, 4),
-                 "fps": FPS, "n_frames": n_frames, "bpm": 108.0, "beat0": BEAT0, "beat_s": round(BEAT_S, 7),
+        "meta": {"audio": str(AUDIO.relative_to(ROOT)), "lrc": str(LRC.relative_to(ROOT)),
+                 "duration": round(dur, 4),
+                 "fps": FPS, "n_frames": n_frames, "bpm": 108.0, "beat0": BEAT0,
+                 "beat_s": round(BEAT_S, 7),
                  "curve_hz": CURVE_HZ, "header_lines": HEADER_LINES, "last_sound": LAST_SOUND},
         "sections": sections, "cues": cues, "beats": beats, "bars": bars, "onsets": onsets,
         "curves": {k: [round(float(x), 3) for x in v]
-                   for k, v in dict(loud=loud, fast=fast, hit=hit, kick=kick, bright=bright).items()},
+                   for k, v in dict(loud=loud, fast=fast, hit=hit, kick=kick,
+                                    bright=bright).items()},
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, separators=(",", ":")))
-    print(f"{OUT}: {dur:.3f} s, {n_frames} frames, {len(beats)} beats, {len(bars)} bars, {len(cues)} cues, "
-          f"{len(onsets)} onsets")
+    print(f"{OUT}: {dur:.3f} s, {n_frames} frames, {len(beats)} beats, {len(bars)} bars, "
+          f"{len(cues)} cues, {len(onsets)} onsets")
     for s in sections:
-        print(f"  {s['id']:7s} {s['t0']:8.3f} {s['t1']:8.3f}  {s['kind']:9s} loud {s['loud']:.2f}  lrc {s['lrc']}")
+        print(f"  {s['id']:7s} {s['t0']:8.3f} {s['t1']:8.3f}  {s['kind']:9s} loud {s['loud']:.2f}"
+              f"  lrc {s['lrc']}")
 
 
 if __name__ == "__main__":

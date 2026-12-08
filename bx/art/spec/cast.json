@@ -1,0 +1,153 @@
+{
+ "cast": {
+  "boy": {
+   "sheet": "boy_sheet",
+   "is": "the boy (eight years old)",
+   "keep": "his face, hair, straw hat, clothes, colours, line quality and proportions"
+  },
+  "boy_winter": {
+   "sheet": "boy_winter_sheet",
+   "is": "the boy in his winter clothes",
+   "keep": "his face, hair, red padded jacket, scarf, colours, line quality and proportions"
+  },
+  "boy12": {
+   "sheet": "boy12_sheet",
+   "is": "the boy at twelve",
+   "keep": "his face, hair, clothes, colours, line quality and proportions"
+  },
+  "teen": {
+   "sheet": "teen_sheet",
+   "is": "the boy at thirteen in his school tracksuit (no glasses)",
+   "keep": "his face, hair, tracksuit, colours, line quality and proportions"
+  },
+  "teen_g": {
+   "sheet": "teen_glasses_sheet",
+   "is": "the schoolboy at seventeen with glasses",
+   "keep": "his face, hair, glasses, tracksuit, colours, line quality and proportions"
+  },
+  "student": {
+   "sheet": "student_sheet",
+   "is": "the young man as a university student",
+   "keep": "his face, hair, glasses, olive hoodie, colours, line quality and proportions"
+  },
+  "man": {
+   "sheet": "man_sheet",
+   "is": "the man at twenty-five, the office worker",
+   "keep": "his face, hair, glasses, light-blue shirt, lanyard, colours, line quality and proportions"
+  },
+  "grandma": {
+   "sheet": "grandma_sheet",
+   "is": "the grandmother",
+   "keep": "her face, hair, jacket, colours, line quality and proportions"
+  },
+  "mom": {
+   "sheet": "mom_sheet",
+   "is": "the mother",
+   "keep": "her face, hair, red jacket, colours, line quality and proportions"
+  },
+  "dad": {
+   "sheet": "dad_sheet",
+   "is": "the father",
+   "keep": "his face, hair, navy jacket, colours, line quality and proportions"
+  },
+  "dog": {
+   "sheet": "dog_sheet",
+   "is": "the yellow village dog",
+   "keep": "its build, coat, curled tail, colours and line quality"
+  },
+  "pal": {
+   "sheet": "pal_sheet",
+   "is": "the school friend",
+   "keep": "his round face, buzz cut, tracksuit, colours, line quality and proportions"
+  },
+  "mates": {
+   "sheet": "mates_sheet",
+   "is": "the two university roommates (the tall one with the guitar, the small one with round glasses)",
+   "keep": "their faces, hair, clothes, colours, line quality and proportions"
+  },
+  "girl": {
+   "sheet": "girl_sheet",
+   "is": "the girl",
+   "keep": "her face, bob, cardigan, dress, colours, line quality and proportions"
+  }
+ },
+ "assets": {
+  "boy_sheet": {
+   "kind": "sheet",
+   "prompt": "The character is an eight-year-old village boy from the rice-growing countryside of southern China: short tousled dark-brown hair with one small upright tuft at the crown, a round friendly face, warm sun-tanned skin, bright dark eyes; a faded sunflower-yellow short-sleeved T-shirt that is a little too big, dark navy shorts, brown sandals; his woven straw hat has a wide brim and a red ribbon band. Top row: four full-body standing views of the same boy wearing the straw hat, evenly spaced, same height, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings of the same boy without the hat: laughing with his mouth open, smiling with his eyes closed, quiet and a little sad looking down, wide-eyed in wonder looking up. An eight-year-old is about four and a half heads tall."
+  },
+  "dog_sheet": {
+   "kind": "sheet",
+   "prompt": "The character is a medium-sized yellow village dog of the Chinese countryside: short sandy-yellow coat, cream muzzle, chest and paws, upright pointed ears, a bushy curled tail, dark kind eyes, lean and lively, no collar. Top row: four standing views at the same scale: side view facing right, three-quarter view, front view, back view. Bottom row: the same dog sitting upright and attentive (side view facing right); lying flopped down on its belly with its chin on its paws; barking with its front legs braced; looking up with its head tilted and tongue out."
+  },
+  "boy_winter_sheet": {
+   "kind": "sheet",
+   "who": [
+    "boy"
+   ],
+   "prompt": "The same boy in winter, at New Year: a bright red padded cotton jacket with a stand collar and cloth buttons, a hand-knitted cream scarf, dark blue padded trousers, black cloth shoes; no hat, his hair with its small upright tuft uncovered, cheeks red from the cold. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: open-mouthed wonder looking up; laughing; crying with tears running down and his mouth pressed shut; wiping his eyes with his sleeve."
+  },
+  "boy12_sheet": {
+   "kind": "sheet",
+   "who": [
+    "boy"
+   ],
+   "prompt": "The same boy four years later, twelve years old: taller and leaner (about five and a half heads tall), the same hair with its small upright tuft, the same face a little longer; a white short-sleeved shirt with a small red scarf knotted at the collar, dark blue trousers, white canvas shoes, a worn blue school backpack. No hat. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: a shy smile; looking back over his shoulder; determined; tired."
+  },
+  "teen_sheet": {
+   "kind": "sheet",
+   "who": [
+    "boy12"
+   ],
+   "prompt": "The same boy at thirteen, starting middle school in the county town: about six heads tall, thin, the same hair with its small upright tuft; the blue-and-white tracksuit that is a school uniform in China (a zipped white jacket with royal-blue shoulders, sleeves and collar; royal-blue trousers with a white stripe down the side), white trainers. No glasses, no hat, no red scarf. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: nervous and wide-eyed; a small smile; homesick with his eyes down; laughing."
+  },
+  "teen_glasses_sheet": {
+   "kind": "sheet",
+   "who": [
+    "teen"
+   ],
+   "prompt": "The same boy at seventeen: a little taller (about six and a half heads tall), the same hair with its upright tuft, the same blue-and-white school tracksuit, and now thin black rectangular glasses. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings with the glasses: concentrating; laughing openly; exhausted with shadows under his eyes; looking back over his shoulder with a quiet face."
+  },
+  "student_sheet": {
+   "kind": "sheet",
+   "who": [
+    "teen_g"
+   ],
+   "prompt": "The same young man at nineteen, a university student: about seven heads tall, the same hair with its upright tuft, the same thin black rectangular glasses; an olive-green hoodie, faded blue jeans, white trainers, a dark grey backpack. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: a carefree laugh; a soft smile; hurt and silent; tired."
+  },
+  "man_sheet": {
+   "kind": "sheet",
+   "who": [
+    "student"
+   ],
+   "prompt": "The same man at twenty-five, an office worker in a big city: the same hair with its upright tuft, the same thin black rectangular glasses, a tired, gentle face; a light-blue shirt with the sleeves rolled to the elbow and the top button open, an office lanyard with a white badge round his neck, dark grey trousers, black shoes. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: worn out with heavy eyelids; startled; out of breath with his mouth open; a slow real smile with wet eyes."
+  },
+  "grandma_sheet": {
+   "kind": "sheet",
+   "prompt": "The character is a village grandmother of about seventy from the rice country of southern China: small and a little bent, silver-grey hair in a low bun, a kind, wrinkled round face, a dusty-blue cotton jacket with small pale flowers and cloth buttons, loose dark grey trousers, black cloth shoes. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: a warm smile with crinkled eyes; calling out; worried; a brave smile while waving goodbye with one raised hand."
+  },
+  "mom_sheet": {
+   "kind": "sheet",
+   "prompt": "The character is a young mother of about thirty, a migrant worker home in her village for New Year: black hair tied in a low ponytail, a gentle, tired face, a brick-red padded winter jacket, a grey knitted scarf, dark trousers, black ankle boots. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: a loving smile; laughing; holding back tears with a smile; eyes closed, cheek pressed down as in a hug."
+  },
+  "dad_sheet": {
+   "kind": "sheet",
+   "prompt": "The character is a father of about thirty-three, a migrant worker home in his village for New Year: short black hair, a square, honest, sun-browned face with a little stubble, broad shoulders; a dark navy padded work jacket over a grey sweater, dark trousers, worn brown work boots. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: a broad laugh; looking up; a quiet, heavy face; a small reassuring smile."
+  },
+  "pal_sheet": {
+   "kind": "sheet",
+   "who": [
+    "teen"
+   ],
+   "prompt": "A different boy: the hero's best friend at school, thirteen years old, wearing the same school tracksuit as in the attached sheet but unzipped over a white T-shirt: stocky, a round cheerful face, a black buzz cut, small bright eyes and a wide grin, white trainers. He is a little shorter and broader than the boy of the attached sheet. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: a huge grin; laughing with his eyes shut; offering something with raised eyebrows; out of breath and happy."
+  },
+  "mates_sheet": {
+   "kind": "sheet",
+   "prompt": "Two university roommates, about twenty. The tall one: lanky, shoulder-length wavy dark hair, an easy grin, a rust-orange hoodie, black jeans, an acoustic guitar in a soft case on his back. The small one: short neat black hair, round wire glasses, a gentle bookish face, a navy-and-white striped sweater, khaki trousers. Top row: the tall one three times at the same height (front view, side view facing right, back view), then the small one three times (front view, side view facing right, back view), all on one ground line with their true difference in height. Bottom row: two head-and-shoulder drawings of each: the tall one laughing, the tall one singing; the small one smiling shyly, the small one laughing."
+  },
+  "girl_sheet": {
+   "kind": "sheet",
+   "prompt": "The character is a nineteen-year-old university student: a chin-length black bob with a fringe, a calm, bright face, a cream-white knitted cardigan over a pale blue dress that reaches below the knee, white socks and brown loafers, a small canvas shoulder bag. Top row: four full-body standing views of the same character at the same height, evenly spaced, feet on one line: front view, three-quarter view, side view facing right, back view. Bottom row: four larger head-and-shoulder drawings: a quiet smile; laughing behind her hand; eyes closed, listening; sad, looking away."
+  }
+ }
+}

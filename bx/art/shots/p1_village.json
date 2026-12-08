@@ -1,0 +1,270 @@
+{
+ "shots": {
+  "vil_b1": {
+   "t0": 9.75,
+   "t1": 14.75,
+   "tail": 0.1,
+   "in": 1,
+   "first": "vil_b_a",
+   "camera": "The camera tracks to the right along the ridge beside them at their running pace, at the boy's height, steadily, without ever cutting or jumping; the far fields, the mountains and the sun hardly move, the rice close behind the path slides past evenly.",
+   "say": "An early summer morning on the ridge between the paddies. The boy in the straw hat and yellow T-shirt runs to the right along the footpath on the ridge at an even, quick running pace, laughing, his face turned up toward the upper right, now and then reaching forward with his right hand; the yellow dog bounds along the path just behind him, always behind him. From <13.6>s a narrow ditch cutting across the path comes into view ahead of him at the right; at <14.19>s he leaps across it with his arms flung out and lands on the path beyond it at <14.75>s, and runs on without stopping; the dog leaps the ditch just behind him. Both stay on the path the whole time; the landscape stays the same landscape; nobody else appears."
+  },
+  "vil_b2": {
+   "t0": 14.75,
+   "t1": 18.48,
+   "tail": 0.1,
+   "first": "@vil_b1",
+   "camera": "The camera tracks on to the right beside them at the same pace without a break, slows down as he slows, and comes gently to rest when he stops; from then on it does not move. The landscape stays the same landscape throughout: nothing in it changes or jumps.",
+   "say": "The boy in the straw hat has just landed beyond the ditch and runs straight on to the right along the ridge path at the same running pace, laughing, looking up toward the upper right; the yellow dog runs past him and goes ahead. At <16.42>s he slows to a trot, then to a walk, and at <17.5>s he stops on the path; standing still, he raises his right hand high and waves toward the upper right, breathing hard, smiling. The dog stops on the path two lengths ahead of him and looks back at him, its tail wagging. Once stopped, the boy's feet stay planted."
+  },
+  "vil_c": {
+   "t0": 18.48,
+   "t1": 24.73,
+   "tail": 0.1,
+   "first": "vil_c_a",
+   "last": "vil_c_b",
+   "res": 2208,
+   "camera": "The camera is locked off and does not move.",
+   "say": "A big summer morning, seen from low behind the boy. At <18.75> the boy in the straw hat lifts the brim of his hat and looks out along the path. At <19.3> he sets off down the path straight away from the camera, walking steadily, one step to each beat, his arms swinging; he stays in the middle of the path and grows smaller as he goes. He does not turn round. The yellow dog sits on the path behind him until <20.2>, then gets up and trots after him, catches up by <22.6> to one length behind him and walks on behind him at his pace. The water of the paddies glitters; nothing else moves."
+  },
+  "vil_d": {
+   "t0": 24.73,
+   "t1": 29.13,
+   "tail": 0.1,
+   "first": "vil_d_a",
+   "last": "vil_d_b",
+   "res": 2208,
+   "camera": "The camera is locked off and does not move.",
+   "say": "Noon, a strong wind over the hill. The boy in the straw hat runs up the footpath to the right, two strides to every beat, holding the spool up, looking back at his kite, laughing; the red and yellow kite climbs on the wind behind him at the upper left, its string taut, its ribbon tail fluttering. At <26.9> he slows, at <27.35> he turns round on the path to face back to the left, and by <27.75> he stands still, his left hand shading his eyes, laughing up at the kite, which climbs on high and small at the upper left. The long grass and his T-shirt ripple in the wind. Once he stands, his feet stay planted; the kite string stays joined to his spool."
+  },
+  "vil_e": {
+   "t0": 29.13,
+   "t1": 33.24,
+   "tail": 0.1,
+   "first": "vil_e_a",
+   "last": "vil_e_b",
+   "res": 2208,
+   "camera": "Seen from straight above; the camera is locked off and does not move.",
+   "say": "The boy lies on his back in the grass, arms spread wide, eyes closed, breathing slowly; his arms and legs do not move and the kite string stays at his finger. At <29.4> the yellow dog pads in from the right edge through the grass, at <30.95> it lies down along his side and at <31.4> it flops onto its side against him, its eyes half closing. At <31.9> his smile widens; at <32.8> he opens his eyes and looks straight up. The grass sways in the wind; his straw hat stays where it lies."
+  },
+  "vil_f": {
+   "t0": 33.24,
+   "t1": 36.21,
+   "tail": 0.1,
+   "first": "vil_f_a",
+   "last": "vil_f_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "An afternoon on the hilltop. Far away the small white minibus drives steadily up the road, away from us, along the road's curves, raising a little dust, and goes over the far rise out of sight by <35.3>. The boy sits still in the grass, looking after it; his head sinks a little. At <34.5> the dog turns its head to him, at <35.3> it nudges his hand with its nose, and at <35.75> he lays his right hand on the dog's head. Both stay seated where they are; the grass ripples in the wind."
+  },
+  "vil_g": {
+   "t0": 36.21,
+   "t1": 38.31,
+   "tail": 0.1,
+   "first": "vil_g_a",
+   "last": "vil_g_b",
+   "res": 2208,
+   "camera": "The camera is locked off and does not move.",
+   "say": "New Year's Eve, through the lit window: the family laughs together at the table. At <37.45> the boy in the red padded jacket slips down from his seat below the edge of the table and is gone to the left; the father, the mother and the grandmother turn their heads to the left after him, laughing. The grown-ups stay seated. The lantern by the door sways a little; the wall, the door and the window bars do not move."
+  },
+  "vil_g2": {
+   "t0": 38.31,
+   "t1": 42.27,
+   "tail": 0.1,
+   "first": "vil_g2_a",
+   "last": "vil_g2_b",
+   "camera": "The camera is locked off inside the doorway and does not move.",
+   "say": "New Year's Eve, looking out from the doorway into the yard. The boy in the red padded jacket runs out across the yard away from the camera with his fizzing sparkler, one stride to each half beat, getting smaller; at <40.3> he stops in the middle of the yard and raises the sparkler high over his head, looking up at the sky, and stands there. At <39.25> his father in the navy jacket steps out from the bottom right of the picture and walks after him across the yard, and by <41.6> stands still two steps behind him at his right, looking up at the sky. The sparkler fizzes the whole time. The door posts, the wall and the gate do not move; the sky stays empty.",
+   "sky": [
+    [
+     115,
+     95
+    ],
+    [
+     1815,
+     95
+    ],
+    [
+     1815,
+     255
+    ],
+    [
+     1500,
+     255
+    ],
+    [
+     1500,
+     385
+    ],
+    [
+     1150,
+     385
+    ],
+    [
+     1150,
+     320
+    ],
+    [
+     780,
+     320
+    ],
+    [
+     780,
+     385
+    ],
+    [
+     420,
+     385
+    ],
+    [
+     420,
+     265
+    ],
+    [
+     115,
+     265
+    ]
+   ],
+   "sky_tol": 0.09
+  },
+  "vil_h": {
+   "t0": 42.27,
+   "t1": 46.45,
+   "tail": 1.5,
+   "first": "vil_h_a",
+   "last": "vil_h_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "New Year's Eve in the yard, seen from low down under a wide night sky. The boy in the red padded jacket sits on his father's shoulders and looks up at the sky at the upper right with wonder; at <42.53>s, <43.08>s, <43.64>s and <44.19>s he flings both arms up high in delight and brings his hands back down to his father's head; at <45.31>s and <45.86>s again; from <46.3>s he wraps both arms round his father's head and rests his cheek on his hair, eyes half closed, smiling. The father stands still, both hands holding the boy's shins, laughing up at the sky; his feet do not move. In the lit doorway at the left the mother and the grandmother stand on the doorstep looking up and smiling; they stay where they are. The sky stays empty and dark the whole time: no fireworks, no sparks, no light in it.",
+   "sky": [
+    [
+     0,
+     0
+    ],
+    [
+     1920,
+     0
+    ],
+    [
+     1920,
+     715
+    ],
+    [
+     1575,
+     715
+    ],
+    [
+     1575,
+     640
+    ],
+    [
+     1260,
+     640
+    ],
+    [
+     1260,
+     715
+    ],
+    [
+     500,
+     715
+    ],
+    [
+     445,
+     600
+    ],
+    [
+     0,
+     265
+    ]
+   ],
+   "sky_tol": 0.09
+  },
+  "vil_i": {
+   "t0": 46.45,
+   "t1": 50.97,
+   "tail": 0.1,
+   "first": "vil_i_a",
+   "last": "vil_i_b",
+   "res": 2208,
+   "camera": "The camera is locked off and does not move.",
+   "say": "A grey winter dawn in front of the grandmother's house. From <46.9> the small white minibus drives in from the left edge of the picture along the frosty road, its wheels rolling, slows down and stops at <48.6> in front of the house, rocking once on its springs; at <49.0> its sliding door slides open, and it stays where it is. At <48.35> the mother in the red jacket crouches down on one knee and hugs the boy tight; he throws his arms round her neck and hides his face on her shoulder. At <48.9> the father lays his right hand on the boy's head. At <48.7> the grandmother at her gate presses her hand to her chest. The dog sits still beside them. Nobody walks away."
+  },
+  "vil_j": {
+   "t0": 50.97,
+   "t1": 54.19,
+   "tail": 0.8,
+   "first": "vil_j_a",
+   "last": "vil_j_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "A grey winter morning. The small white coach drives steadily away down the road and by <53.4>s it has disappeared behind the bare trees at the far bend. The little boy in the red padded jacket runs after it, away from the camera; at <52.5>s he stumbles and slows, and by <53.2>s he stands still in the middle of the road, his arms hanging and his head sinking. The grandmother in the blue flowered jacket walks up from the foreground, stops beside him at <53.4>s and lays her hand on his shoulder; they stand like that."
+  },
+  "vil_k_summer": {
+   "t0": 54.19,
+   "t1": 56.42,
+   "tail": 0.8,
+   "first": "vil_k_summer_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "A late summer afternoon under the great tree. The boy sits on the stone seat and swings his dangling legs, back and forth, looking down the road; the dog beside the seat pants, its ears twitch, and it turns its head to look up at him. Dappled light flickers on the ground as the leaves stir."
+  },
+  "vil_k_autumn": {
+   "t0": 56.42,
+   "t1": 58.64,
+   "tail": 0.8,
+   "first": "vil_k_autumn_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Harvest. The grandmother, bent over, cuts the ripe rice with her sickle, stroke after stroke; the boy wades through the rice to her with a sheaf in his arms and holds it out to her, and she looks up at him. The gold rice sways in the wind."
+  },
+  "vil_k_winter": {
+   "t0": 58.64,
+   "t1": 60.86,
+   "tail": 0.8,
+   "first": "vil_k_winter_a",
+   "last": "vil_k_winter_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Deep winter, a still grey day. Far away a small white coach drives steadily along the far road from the right to the left, without stopping. The boy in the red padded jacket stands by the snowy stone seat and does not move from the spot: his feet stay planted exactly where they are, his body is still, his breath makes a small cloud; only his head turns slowly to the left to follow the coach. Nothing else moves."
+  },
+  "vil_k_spring": {
+   "t0": 60.86,
+   "t1": 63.08,
+   "tail": 0.9,
+   "first": "vil_k_spring_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "A spring morning. The twelve-year-old boy with his school backpack walks to the right along the earth road at an easy, steady pace, across the picture; the yellow dog trots along just behind him, its tail up."
+  },
+  "vil_l1": {
+   "t0": 63.08,
+   "t1": 65.6,
+   "tail": 0.1,
+   "first": "vil_l_a",
+   "last": "vil_l_m",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Sunrise on the village road, seen from the side. The twelve-year-old boy in the white shirt and red scarf, with his school bag, quilt roll and washbasin, walks steadily to the right along the road, one step to each beat, and passes behind the near out-of-focus pole, which hides him completely by <65.5>. The yellow dog trots along the near edge of the road beside him at his pace and comes out on the right of the pole. In her gateway the grandmother waves her raised right hand, then at <64.6> lowers it to her chest, watching him go. The minibus stands still on the road at the right with its door shut. The pole does not move."
+  },
+  "vil_l2": {
+   "t0": 65.6,
+   "t1": 68.45,
+   "tail": 0.1,
+   "first": "vil_l_m",
+   "last": "vil_l_door",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Sunrise on the village road. The boy steps out from behind the near pole at <65.8>, now thirteen, in his white-and-blue school tracksuit with the same school bag, quilt roll and washbasin, and walks on to the right at the same steady pace, one step to each beat, toward the waiting minibus. At <66.9> the yellow dog stops at the edge of the road and sits down to watch him. At <67.98> the minibus's sliding door slides open; his last steps turn toward the door, and at <68.45> he puts his right foot up on its step and his left hand on the door frame. The minibus does not move. The grandmother stands in her gateway, her hand on her chest."
+  },
+  "vil_l3": {
+   "t0": 68.45,
+   "t1": 69.75,
+   "tail": 0.1,
+   "first": "vil_l_door",
+   "last": "vil_l_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The boy in the tracksuit climbs up into the minibus; at <68.85> his face appears at the side window just behind the door, looking back. At <69.1> the sliding door slides shut. At <69.45> the minibus starts off and rolls slowly forward to the right along the road, its wheels turning. The dog sits watching it and lifts its head; the grandmother raises her hand and waves again."
+  },
+  "vil_m": {
+   "t0": 69.75,
+   "t1": 71.45,
+   "tail": 0.1,
+   "first": "vil_m_a",
+   "last": "vil_m_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Sunrise over the paddies, wide. The small white minibus drives steadily away along the winding earth road to the right, following its curve, its wheels on the road, a little smaller and paler in the morning haze as it goes. Nothing else moves but the mist over the far fields."
+  }
+ }
+}

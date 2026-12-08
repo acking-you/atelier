@@ -1,0 +1,158 @@
+{
+ "shots": {
+  "sch_arrive": {
+   "t0": 71.45,
+   "t1": 74.19,
+   "tail": 0.1,
+   "first": "sch_arrive_a",
+   "last": "sch_arrive_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "A clear early summer morning at the county-town bus station. The small white minibus with the blue stripe drives in from the left along the concrete bay, braking smoothly, its wheels rolling on the ground, and comes to a stop at <72.5>s; it rocks once gently on its springs and then stays where it is. At <72.8>s its sliding passenger door slides open. At <73.3>s the thirteen-year-old boy in the white-and-blue tracksuit, with his school bag, rolled quilt and red washbasin, steps down out of the doorway onto the concrete, one foot and then the other; by <73.9>s he stands beside the minibus and turns his head to look toward the town at the right. The two travellers on the bench under the canopy stay seated."
+  },
+  "sch_walkup": {
+   "t0": 74.19,
+   "t1": 77.77,
+   "tail": 0.85,
+   "first": "sch_walkup_a",
+   "last": "sch_walkup_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "A summer morning on the town street. The thirteen-year-old boy with his school bag, quilt roll and red washbasin walks steadily away from the camera up the middle of the road toward the school gate at the far end, at an easy walking pace, his hands on the straps of his bag; he grows smaller as he goes and stays in the middle of the road. On the far cross road the woman on the small scooter rides on steadily to the right along the cross road in front of the school gate and goes out of sight behind the corner house at the right by <75.6>s. The parked scooters stay where they are; only the leaves of the street trees stir."
+  },
+  "sch_eyetest": {
+   "t0": 80.61,
+   "t1": 82.59,
+   "tail": 0.6,
+   "first": "sch_eyetest_a",
+   "last": "sch_eyetest_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "In the school clinic the boy squints hard at the eye chart. At <81.2>s he raises the new glasses and puts them on with his right hand; he blinks twice, at <81.7>s his eyes open wide behind the lenses, and by <82.1>s a small surprised smile. He does not move from his place; the eye chart does not change."
+  },
+  "sch_dormwide": {
+   "t0": 82.59,
+   "t1": 85.31,
+   "tail": 0.1,
+   "first": "sch_dormwide_a",
+   "last": "sch_dormwide_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Night in the dormitory, cold moonlight. On the near-left top bunk the boy with glasses sits hugging his knees, looking at the phone in his hands; at <83.7>s its screen goes dark; his hands sink, he lays the phone by his pillow and by <84.5>s he lies down curled on his side facing the wall at the left, his back to the aisle, and stays like that. Across the aisle the school friend on the near-right top bunk turns his head toward him at <83.9>s, reaches under his pillow, and by <85.0>s sits up on his bunk with a bag of snacks in his hand, looking across. Each boy stays on his own bunk. The sleepers on the far bunks do not move."
+  },
+  "sch_bunks": {
+   "t0": 85.31,
+   "t1": 87.02,
+   "tail": 0.1,
+   "first": "sch_bunks_a",
+   "last": "sch_bunks_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Close on the two top bunks in the moonlight. The school friend holds the bag of snacks out over the head rails toward the boy with glasses, who lies with his back to him. At <85.6>s the boy looks round over his shoulder, props himself up on his elbow and turns toward his friend; at <85.9>s his right hand reaches out and stops halfway, hesitating; at <86.3>s he takes one snack from the bag; at <86.5>s he gives a first shy smile, and both laugh softly. Neither boy leaves his own bunk; the head rails stay between them.",
+   "sky": [[634, 294], [1282, 294], [1282, 560], [634, 560]]
+  },
+  "sch_study": {
+   "t0": 87.02,
+   "t1": 89.8,
+   "tail": 0.1,
+   "first": "sch_study_a",
+   "last": "sch_study_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Evening self-study under the fluorescent tubes. Every student stays bent over a page, writing, pens moving; nobody else looks up. The boy with glasses at the near right writes; at <88.1>s he lifts his head and turns it toward the moon in the window at the left and gazes at it; at <89.4>s he lowers his head to his page and writes on. Nobody leaves a seat; the light does not flicker."
+  },
+  "sch_drill": {
+   "t0": 89.8,
+   "t1": 96.12,
+   "tail": 0.7,
+   "first": "sch_drill_a",
+   "last": "sch_drill_b",
+   "camera": "The camera holds on him for a moment, then pulls back and rises steadily and smoothly until the whole sports field is in view, and holds.",
+   "say": "Morning exercises. From <90.6>s the camera pulls back and up, smoothly, until by <95.6>s the boy with glasses is one small figure among hundreds of students in rows across the field. All the students do the same exercise together, in time: arms straight out to the sides; arms up over the head at <91.1>s; arms out to the sides again at <92.2>s; a turn of the upper body to the left at <93.3>s and back to the front at <94.4>s; arms straight out to the sides from <95.5>s to the end. A few are a moment late. Nobody walks; everyone keeps their place in the rows, feet on the grass."
+  },
+  "sch_hoops": {
+   "t0": 96.12,
+   "t1": 100.36,
+   "tail": 0.1,
+   "first": "sch_hoops_a",
+   "last": "sch_hoops_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Sunset on the basketball court; the building's long shadow creeps steadily to the right across the court all through the shot. The school friend dribbles the ball, bouncing it on the court with his right hand; at <97.9>s he passes it with both hands to the boy with glasses, who catches it at <98.2>s, bends his knees, jumps and shoots at <98.6>s; the ball flies in a high arc and drops through the hoop at <99.2>s, bounces on the court under the hoop and rolls slowly away. The boy lands just as the shadow reaches him. At <99.6>s his friend runs over, grabs his wrist, and the two run off together to the right, out of the shadow into the last of the sun. There is one ball only, always in a hand, in the air or on the court."
+  },
+  "sch_ride": {
+   "t0": 100.36,
+   "t1": 103.0828,
+   "tail": 0.1,
+   "first": "sch_ride_a",
+   "last": "sch_ride_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "From behind on the river road at sunset. The two boys ride their bicycles away from the camera down the road toward the low sun, side by side, pedalling steadily, growing smaller as they go, their wheels always on the road. At <101.3>s the school friend on the left speeds up and pulls ahead; at <101.8>s he looks back over his shoulder, laughing. At <102.7>s the boy with glasses on the right rises off his saddle and stands on the pedals to catch him. The river glitters; nothing else moves on the road."
+  },
+  "sch_pass": {
+   "t0": 103.0828,
+   "t1": 106.32,
+   "tail": 0.1,
+   "first": "sch_pass_a",
+   "last": "sch_pass_b",
+   "camera": "The camera tracks to the right beside the riders at their speed and closes in slowly on the boy with glasses.",
+   "say": "Side on, the race along the river road. The school friend on the far lane pedals steadily, seated, laughing. The boy with glasses on the near lane stands on his pedals, pumping hard, and gains on him: at <104.1>s he draws level, and by <105.4>s he has pulled clear ahead, his hair blown back. The near verge streams past soft and blurred, the road slides past under the turning wheels, the river and the sun far behind hardly move. Both bicycles stay on the road, each in its own lane."
+  },
+  "sch_glance": {
+   "t0": 106.32,
+   "t1": 107.53,
+   "tail": 0.1,
+   "first": "sch_glance_a",
+   "last": "sch_glance_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The boy with glasses sits still on his stopped bicycle at the right edge, turned round, looking back along the road; he does not move, only breathes. Far back on the empty road the small child in the straw hat stands still, watching him, glowing softly in his own warm light; at <107.0>s a breath of wind lifts the hem of his T-shirt and he puts one hand to his hat. He does not walk."
+  },
+  "sch_hall": {
+   "t0": 107.53,
+   "t1": 111.97,
+   "tail": 0.1,
+   "first": "sch_hall_a",
+   "last": "sch_hall_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The exam on a hot June day. Every student stays in their seat and writes, pens moving over the papers; the two ceiling fans turn slowly and steadily. The boy with glasses in the middle writes; at <109.75>s he lifts his head and looks up at the clock above the blackboard; by <111.0>s he lowers his head again and writes on. Nobody stands up, turns round or changes place.",
+   "res": 2208
+  },
+  "sch_face": {
+   "t0": 111.97,
+   "t1": 114.19,
+   "tail": 0.1,
+   "first": "sch_face_a",
+   "last": "sch_face_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Facing him, close. His pen runs along the line, writing steadily; at <112.9>s a drop of sweat runs down from his temple over his cheek; at <113.6>s he pushes his glasses up his nose with a finger of his left hand and goes straight back to writing. The blurred glare of the windows behind him shimmers. Nothing else changes."
+  },
+  "sch_tick": {
+   "t0": 114.19,
+   "t1": 116.42,
+   "tail": 0.1,
+   "first": "sch_tick_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The wall clock in the June glare. The clock face stays exactly as it is: it has no hands, and none appear. The patch of hot sunlight on the wall shimmers, and the soft shadow of a turning ceiling fan's blades sweeps across the sunlit wall, round and round, steadily. Nothing else moves."
+  },
+  "sch_bell": {
+   "t0": 116.42,
+   "t1": 118.64,
+   "tail": 0.1,
+   "first": "sch_face_b",
+   "last": "sch_bell_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The final bell. He stops writing and at <116.9>s lays his pen down on the desk, leans back in his chair and lets out a long breath, his shoulders dropping; by <117.7>s he turns his face up toward the bright windows at the right and smiles, eyes half closed, and stays like that, breathing."
+  },
+  "sch_fling": {
+   "t0": 118.64,
+   "t1": 120.86,
+   "tail": 0.1,
+   "first": "sch_fling_a",
+   "last": "sch_fling_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "At the open windows of the top floor. The boy with glasses and his friend hold up their stacks of papers, glance at each other at <118.9>s, and at <119.1>s fling them up high with both arms; the sheets fly straight up and out of the top of the picture at once. They keep their arms up, laughing and cheering, bobbing a little. At the windows to either side the classmates fling their stacks at <119.0>s and <119.4>s and cheer. Everyone stays in their own window."
+  },
+  "sch_sky": {
+   "t0": 120.86,
+   "t1": 127.527,
+   "tail": 0.1,
+   "first": "sch_sky_a",
+   "last": "sch_sky_b",
+   "camera": "The camera holds a moment, then tilts up steadily from the building into the sky.",
+   "say": "The school building wide on a bright June day; the tiny students at the open windows wave their arms. From <121.2>s the camera tilts up smoothly and steadily, the building sinking out of the bottom of the picture, until by <126.5>s only the deep blue sky and the great white clouds fill the frame; the clouds drift slowly. Nothing flies in the air."
+  }
+ }
+}

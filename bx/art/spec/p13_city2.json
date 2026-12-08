@@ -1,0 +1,1537 @@
+{
+ "cast": {},
+ "assets": {
+  "pl_master": {
+   "kind": "picture",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cty_board_b",
+     "as": "another frame from the same film: keep this train's design, its colours and its light"
+    }
+   ],
+   "prompt": "An evening rush hour on an underground platform, painted as one frame of an animated film. A level view from the platform at a standing adult's eye height with a 40 mm lens, almost square to the train, just oblique enough to see the door's sill and the depth of the carriage's vestibule. The last car of the grey-green train with its dark green band stands at the platform: its trailing end is at 36% of the width (left of it, the empty track bed and the dark mouth of the tunnel), its rear door is open, the doorway from 52% to 70% of the width with its sill at platform height, and inside the doorway the carriage is packed under tired cream light: four passengers pressed together, the nearest a woman holding a bulky canvas tote bag at hip height just inside the sill. On the platform two commuters wait in front of the doorway with their backs to us (a man in a grey jacket and a woman with a backpack), and behind them, a little to the right, the young man (light-blue shirt, dark trousers, glasses, a shoulder bag across his body), seen three-quarters from behind, about 565 px tall from his shoes to the top of his hair, both shoes on the platform. At 25% of the width, near the platform's edge and apart from everyone, stands the boy (straw hat with a red band, yellow T-shirt, dark shorts, sandals), about 390 px from his sandals to the top of his hat, his face turned toward the young man; nobody looks at him. Grey tiled platform with the yellow tactile strip along its edge; the station's tiled far wall beyond the track with one lit advertisement panel. Every head and the whole hat lie well inside the picture, with clear space above them. Nobody has a glow or an outline of light around them: there is only the light of the place on things."
+  },
+  "call_master": {
+   "kind": "picture",
+   "who": [
+    "man"
+   ],
+   "prompt": "His small rented room in the city at night, painted as one frame of an animated film. A 50 mm view from just behind the young man's right cheek: he sits on the edge of a narrow bed pushed against the wall, his right elbow braced on his knee, holding his phone upright in his right hand a little left of the centre of the picture. The phone is about 485 px tall in the 941 px tall picture, its screen turned toward us at a slight angle and lit an even pale grey, blank: nothing at all on it. On the right of the picture we see the arm of his glasses, his ear, his cheek, the corner of his smiling mouth and his rolled sleeve. On the left: a work shirt drying on a hanger hooked on the window latch, the small window with the lights of the city, a cheap desk lamp giving him a warm light from the side. A small, a little shabby, warm room; deep evening blue outside. Nobody has a glow or an outline of light around them: there is only the light of the place on things."
+  },
+  "gm_master": {
+   "kind": "picture",
+   "aspect": "portrait",
+   "who": [
+    "grandma"
+   ],
+   "prompt": "What the grandmother's phone camera sees during a video call, painted as one frame of an animated film: the grandmother in her village kitchen in the evening under a bare ceiling bulb, seen from the chest up, holding the phone at arm's length, smiling and talking, her grey hair in a bun, her blue jacket with small white flowers. Behind her the kitchen: a whitewashed wall, an old stove, a window gone dark blue, a string of dried red peppers. The phone's slightly wide angle makes her face a little large. Warm yellow bulb light."
+  },
+  "roof2_master": {
+   "kind": "picture",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "cty_pan_roof_a",
+     "as": "another frame from the same film: keep the colleague's design (short black hair, cream shirt) and the roof's light"
+    }
+   ],
+   "prompt": "The flat roof of an office building at sunset, painted as one frame of an animated film. A 50 mm waist-up two-shot from slightly behind and to the side: two young office workers rest their forearms on the low concrete parapet, each holding a can of beer: at 38% of the width the young man (brown hair, glasses, light-blue shirt with rolled sleeves), at 65% his colleague (broad-shouldered, short black hair, a cream shirt with rolled sleeves), the two turned three-quarters toward each other and laughing. Both men's shoulders, elbows, wrists and hands with their cans lie wholly inside the picture and well apart, a quiet patch of peach sky between the two cans. Behind them the city's towers at dusk and a water tank on the next roof; warm low sun from the left. Nobody has a glow or an outline of light around them: there is only the light of the place on things."
+  },
+  "ot2_master": {
+   "kind": "picture",
+   "who": [
+    "man"
+   ],
+   "prompt": "A lit office window high in a tower at night, seen from outside in the dark, painted as one frame of an animated film. The window, a tall rectangle in the middle of the picture about 45% of its width, framed by the dark navy facade, with a few other windows dark or dimly lit around it. Inside, under warm yellow light, the young man (light-blue shirt, sleeves rolled, glasses) sits in profile facing right at his desk, typing on his keyboard, his monitor at the right glowing on his face; beside his wrist a takeaway box with chopsticks, gone cold, and a mug. His head, shoulders, forearms and hands on the keyboard are all inside the window."
+  },
+  "mid_master": {
+   "kind": "picture",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cty_office_b",
+     "as": "another frame from the same film: keep this office and its night light"
+    },
+    {
+     "id": "road_op_a",
+     "as": "another frame from the same film: the footbridge seen below is this one (its stairs, handrail and lamps)"
+    }
+   ],
+   "prompt": "Inside an office tower at midnight, painted as one frame of an animated film. A 40 mm view from behind and to the left of the young man at his desk: he sits at the right of the picture, about 425 px tall, his hands on his keyboard, the cold blue light of his monitor on his face; the desk's edge and the keyboard cross the lower third. Behind him the dark open office, a few distant desks still lit. The left half of the picture is a floor-to-ceiling window: in its dark glass a faint reflection of his glasses and his monitor, and through it, far below, a footbridge over a wet street, with one tall street lamp at the top of its stairs making a warm pool of light around 42% of the width of the picture; the handrail bends there where the stairs go down. In the pool of light stands the boy, very small from this height: a straw hat, a yellow T-shirt. Deep blue night, the streets shining after rain. Nobody has a glow or an outline of light around them: there is only the light of the place on things."
+  },
+  "fb_master": {
+   "kind": "picture",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "road_op_a",
+     "as": "another frame from the same film: this is the same footbridge (its glass and steel handrail, its stairs, its lamps, the city beyond); the glow around the boy there is wrong and must not be copied"
+    }
+   ],
+   "prompt": "The upper landing of a city footbridge at night after rain, painted as one frame of an animated film, its stairs going down at the left of the picture where the handrail bends. A 45 mm view at the eye height of an eight-year-old child. A single tall street lamp stands a little behind the boy and to one side; its warm light falls on the top of his straw hat, on one cheek and on a shoulder. The boy (bare-headed now, untidy hair, yellow T-shirt, dark shorts, sandals) stands at 43% of the width, about 405 px tall in the 941 px tall picture, holding out his straw hat in both hands, crown up, its red band toward us. The young man (light-blue shirt with rolled sleeves, dark trousers, glasses) kneels in front of him at 60% of the width, his left foot planted and his right knee on the wet deck, his eyes level with the boy's, his right palm under the near side of the brim: both of them are holding the hat. A long broken reflection of the lamp runs over the wet deck toward us and past his knee; beyond the handrail the city's lights, soft and blurred; a few drops hang from the rail. The handrail runs below their faces. Deep blue night, warm lamplight; the rain has stopped. Nobody has a glow or an outline of light around them: there is only the light of the place on things."
+  },
+  "pl_empty": {
+   "kind": "key",
+   "edit": "pl_master",
+   "prompt": "The same picture with nobody in it and without the train: the empty platform; its floor, its tiles and its yellow strip continue where the people stood, and beyond the platform's edge the empty track bed, the station's tiled far wall with its lit advertisement and the tunnel's mouth continue where the train was, all along the picture. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_open": {
+   "kind": "key",
+   "edit": "pl_master",
+   "prompt": "The same picture without the people waiting on the platform (the two commuters, the young man and the boy): the platform floor and its yellow strip continue where they stood. The train, its open door and the packed passengers inside it stay exactly as they are. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_c1": {
+   "kind": "key",
+   "edit": "pl_master",
+   "prompt": "The same picture a moment later: the two commuters step into the train: the man in the grey jacket has one foot on the sill and leans into the packed doorway, the woman with the backpack steps up right behind him. The young man and the boy stay exactly as they are. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "call_h1": {
+   "kind": "key",
+   "edit": "call_master",
+   "prompt": "The same picture a moment later: the young man leans a little toward his phone and opens his mouth wide, as if someone were about to feed him something through the screen; his eyes are bright. The phone stays exactly where it is in his hand, its screen blank. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "gm_v3": {
+   "kind": "key",
+   "edit": "gm_master",
+   "prompt": "The same picture a moment later: the grandmother holds a peeled mandarin segment up to the camera, so close that it is big in the lower middle of the picture and hides her mouth; her eyes twinkle, teasing. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "aspect": "portrait"
+  },
+  "self_v0": {
+   "kind": "picture",
+   "aspect": "portrait",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "call_master",
+     "as": "another frame from the same film: his room and its light, seen from the other side"
+    }
+   ],
+   "prompt": "What the young man's phone camera sees during a video call at night, painted as one frame of an animated film: his face and shoulders from the front, from a little below, in his small rented room, his face lit by the screen's cool light and a warm desk lamp from the side; on the wall behind him a hanger with a shirt. He smiles at the screen."
+  },
+  "roof2_empty": {
+   "kind": "key",
+   "edit": "roof2_master",
+   "prompt": "The same picture without the two men: the parapet, the roof, the water tank, the city and the sky continue where they were. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "roof_d1": {
+   "kind": "key",
+   "edit": "roof2_master",
+   "prompt": "The same picture a moment later: the colleague at the right lifts his can toward the young man, his eyes on his friend's face, inviting a toast; the young man at the left is still laughing, his can where it was. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "ot2_empty": {
+   "kind": "key",
+   "edit": "ot2_master",
+   "prompt": "The same picture without the young man: his empty office chair, the desk, the keyboard, the monitor, the mug and the takeaway box stay exactly where they are, and the office behind him continues where he was. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "ot_d1": {
+   "kind": "key",
+   "edit": "ot2_master",
+   "prompt": "The same picture a moment later: the young man's hands move on the keyboard: his left index and middle fingers press keys and his right hand lifts a little above the keys; his eyes on the screen. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_empty": {
+   "kind": "key",
+   "edit": "mid_master",
+   "prompt": "The same picture without the young man: his empty office chair stays exactly where it is, the desk, the keyboard and the monitor too, and the office continues where he was. The tiny boy far below stays. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_m3": {
+   "kind": "key",
+   "edit": "mid_master",
+   "prompt": "The same picture a moment later: the young man has stopped typing; his hands rest on the keyboard and he turns his head toward the window at the left, looking down through it. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_empty": {
+   "kind": "key",
+   "edit": "fb_master",
+   "prompt": "The same picture without the young man and the boy: the wet landing with the reflections of the lamp, the handrail and the stairs continue where they were. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g01": {
+   "kind": "key",
+   "edit": "fb_master",
+   "prompt": "The same picture, a little earlier: the young man is not there yet. The boy stands alone at the same place, wearing his straw hat with the red band on his head, his arms at his sides, looking toward the right of the picture, where someone is coming. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_shut": {
+   "kind": "key",
+   "edit": "pl_open",
+   "prompt": "The same picture a moment later: the train's rear door has closed. Its two sliding leaves fill the doorway and meet in its middle with a thin dark rubber seal; they are painted like the car's side (grey-green, the dark green band at the same height), and each has one tall window with rounded corners and a narrow frame, from about a fifth of the way down the door to a little below its middle and nearly as wide as the leaf, so that someone standing just inside would be seen through it from the chest up; through the windows the passengers inside are seen as before. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_c2": {
+   "kind": "key",
+   "edit": "pl_c1",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the man in the grey jacket is inside the doorway, pressed in among the passengers; the woman with the backpack has one foot on the sill and pushes in behind him; the young man takes one step toward the door. The boy stays exactly as he is. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_c3": {
+   "kind": "key",
+   "edit": "pl_c2",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: both commuters are inside the doorway, pressed in among the passengers with their backs to us; the young man stands right at the door's edge, about to get in. The boy stays exactly as he is. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m1": {
+   "kind": "key",
+   "edit": "pl_c3",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man pulls his shoulder bag flat against his ribs with his left arm and turns his right shoulder toward the packed doorway, about to back in. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m2": {
+   "kind": "key",
+   "edit": "pl_m1",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man backs into the doorway: his right heel goes over the sill, his back presses against the passengers inside, his left shoe is still on the platform. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m3": {
+   "kind": "key",
+   "edit": "pl_m2",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man is stuck: the canvas tote bag of the woman inside, at hip height, blocks him; his back is against it, his trailing left shoe still outside on the platform, his face tight. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m4": {
+   "kind": "key",
+   "edit": "pl_m3",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the woman with the tote bag feels the pressure and lifts her bag up to her chest; the young man slides in a little. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m5": {
+   "kind": "key",
+   "edit": "pl_m4",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man draws his left foot in over the sill: both his feet are inside now; he stands in the left half of the doorway facing out toward us, pressed against the others, clutching his bag to his chest, his face in the upper part of the doorway. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m6": {
+   "kind": "key",
+   "edit": "pl_m5",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: standing pressed in the doorway, facing us, the young man looks to the left of the picture, at the boy on the platform; his eyes widen. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m7": {
+   "kind": "key",
+   "edit": "pl_m6",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: still looking at the boy, the young man raises his right hand, fingertips forward, to the height of his face, as if reaching for a window pane just in front of him. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m8": {
+   "kind": "key",
+   "edit": "pl_m7",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man's right palm is flat and facing us at the height of his face, as if pressed against a window pane just in front of him; his face is close behind it and he still looks at the boy. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_b1": {
+   "kind": "key",
+   "edit": "pl_master",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: only the boy moves: his eyes, and then his chin, follow toward the right of the picture, as if he watched something go away to the right. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_b2": {
+   "kind": "key",
+   "edit": "pl_b1",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: only the boy moves: a gust of wind lifts one side of his hat's brim, and his hand rises toward it. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_b3": {
+   "kind": "key",
+   "edit": "pl_b2",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: only the boy moves: his thumb catches the turned-up edge of his brim and holds it there; he still looks to the right. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "call_h2": {
+   "kind": "key",
+   "edit": "call_h1",
+   "refs": [
+    {
+     "id": "call_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he realizes he has been fooled: his mouth closes, his eyebrows go up, a smile begins. The phone stays exactly where it is, its screen blank. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "call_h3": {
+   "kind": "key",
+   "edit": "call_h2",
+   "refs": [
+    {
+     "id": "call_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he laughs: his cheek pushes up against his glasses, his eyes almost close, his shoulders shake. The phone stays exactly where it is, its screen blank. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "call_h4": {
+   "kind": "key",
+   "edit": "call_h3",
+   "refs": [
+    {
+     "id": "call_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: still laughing, he tilts his head back a little. The phone stays exactly where it is, its screen blank. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "gm_v1": {
+   "kind": "key",
+   "edit": "gm_master",
+   "refs": [],
+   "prompt": "The same picture a moment later: she brings the phone too close, as old people do: one of her eyes and the bridge of her nose fill the picture, a little out of focus, the kitchen hardly seen behind. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "aspect": "portrait"
+  },
+  "gm_v2": {
+   "kind": "key",
+   "edit": "gm_master",
+   "refs": [],
+   "prompt": "The same picture a moment later: she has just moved the phone farther away: the picture is tilted, the kitchen leaning, her face coming back into view, smiling. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "aspect": "portrait"
+  },
+  "gm_v4": {
+   "kind": "key",
+   "edit": "gm_v3",
+   "refs": [
+    {
+     "id": "gm_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: she draws the mandarin segment back toward her own mouth, her eyes laughing. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "aspect": "portrait"
+  },
+  "gm_v5": {
+   "kind": "key",
+   "edit": "gm_v4",
+   "refs": [
+    {
+     "id": "gm_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: she pops it into her own mouth: her cheeks round, her eyes squeezed with mischief. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "aspect": "portrait"
+  },
+  "gm_v6": {
+   "kind": "key",
+   "edit": "gm_v5",
+   "refs": [
+    {
+     "id": "gm_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: chewing, she laughs at him, one hand over her mouth. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "aspect": "portrait"
+  },
+  "self_v1": {
+   "kind": "key",
+   "edit": "self_v0",
+   "refs": [],
+   "prompt": "The same picture a moment later: he leans toward the screen and opens his mouth wide, as if about to be fed. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "aspect": "portrait"
+  },
+  "self_v2": {
+   "kind": "key",
+   "edit": "self_v1",
+   "refs": [],
+   "prompt": "The same picture a moment later: he laughs, his eyes nearly closed, his shoulders up. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "aspect": "portrait"
+  },
+  "roof_d2": {
+   "kind": "key",
+   "edit": "roof_d1",
+   "refs": [
+    {
+     "id": "roof2_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man answers: he brings his can up toward his colleague's. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "roof_d3": {
+   "kind": "key",
+   "edit": "roof_d2",
+   "refs": [
+    {
+     "id": "roof2_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the two cans almost touch, their rims close together between the two men. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "roof_d4": {
+   "kind": "key",
+   "edit": "roof_d3",
+   "refs": [
+    {
+     "id": "roof2_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the two cans touch rim to rim, a clink; both men grin. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "roof_d5": {
+   "kind": "key",
+   "edit": "roof_d4",
+   "refs": [
+    {
+     "id": "roof2_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the cans have bounced a few centimetres apart; the colleague's eyes crease with laughter. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "roof_d6": {
+   "kind": "key",
+   "edit": "roof_d5",
+   "refs": [
+    {
+     "id": "roof2_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man lowers his wrist, his can coming down toward the parapet; he is still smiling. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "ot_d2": {
+   "kind": "key",
+   "edit": "ot_d1",
+   "refs": [
+    {
+     "id": "ot2_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: his right index finger presses a key while his left hand lifts a little. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "ot_d3": {
+   "kind": "key",
+   "edit": "ot_d2",
+   "refs": [
+    {
+     "id": "ot2_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: his left thumb taps the space bar, both hands low on the keys. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "ot_d4": {
+   "kind": "key",
+   "edit": "ot_d3",
+   "refs": [
+    {
+     "id": "ot2_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: both his hands hover just above the keys while his eyes read the screen. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_m1": {
+   "kind": "key",
+   "edit": "mid_master",
+   "refs": [
+    {
+     "id": "mid_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he types: his left hand presses keys, his right hand lifted a little. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_m2": {
+   "kind": "key",
+   "edit": "mid_m1",
+   "refs": [
+    {
+     "id": "mid_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he stops typing: one finger held in the air just above a key, his body still. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_m4": {
+   "kind": "key",
+   "edit": "mid_m3",
+   "refs": [
+    {
+     "id": "mid_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he pushes his chair back with his legs, both hands on the edge of the desk, starting to rise, still looking toward the window. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_m5": {
+   "kind": "key",
+   "edit": "mid_m4",
+   "refs": [
+    {
+     "id": "mid_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he stands, turning away from the desk toward the right, his chair rolled back behind him. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_m6": {
+   "kind": "key",
+   "edit": "mid_m5",
+   "refs": [
+    {
+     "id": "mid_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he hurries away to the right, half out of the picture already; his chair, left behind, turns slowly where it is. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_b1": {
+   "kind": "key",
+   "edit": "mid_master",
+   "refs": [
+    {
+     "id": "mid_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: only the tiny boy far below on the footbridge moves: he turns his face up toward this window. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g02": {
+   "kind": "key",
+   "edit": "fb_g01",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man runs in from the right edge of the picture, too fast, leaning forward in mid-stride at about 85% of the width; the boy draws his elbow in against his ribs, startled. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g03": {
+   "kind": "key",
+   "edit": "fb_g02",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man brakes: his leading foot plants hard at about 72% of the width, his body still tipping forward; the boy leans back a little. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g04": {
+   "kind": "key",
+   "edit": "fb_g03",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man stands at about 72%, upright again over his feet, catching his breath, his hands open at his sides; the boy watches him warily. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g05": {
+   "kind": "key",
+   "edit": "fb_g04",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man's mouth opens as if he had thought of something to say. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g06": {
+   "kind": "key",
+   "edit": "fb_g05",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he closes his mouth and takes one quiet step closer, in mid-step at about 66%. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g07": {
+   "kind": "key",
+   "edit": "fb_g06",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he stands at about 62%, his hands at his sides, waiting; the boy looks up at him. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g08": {
+   "kind": "key",
+   "edit": "fb_g07",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he begins to kneel: his knees bending, his left hand on his left thigh. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g09": {
+   "kind": "key",
+   "edit": "fb_g08",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he kneels: his left foot planted, his right knee on the wet deck at about 60%, his eyes level with the boy's, his right hand resting loosely on his knee. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g10": {
+   "kind": "key",
+   "edit": "fb_g09",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the boy takes a half step toward him. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g11": {
+   "kind": "key",
+   "edit": "fb_g10",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the boy puts his fingers under the brim of his hat. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g12": {
+   "kind": "key",
+   "edit": "fb_g11",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the boy tips the brim up, lifting the hat off his head. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g13": {
+   "kind": "key",
+   "edit": "fb_g12",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the boy lifts the hat over his hair. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g14": {
+   "kind": "key",
+   "edit": "fb_g13",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the boy brings the hat down between them, crown up, red band toward us, holding it in both hands; his hair untidy, one lock springing up; his eyes on the young man's face. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g15": {
+   "kind": "key",
+   "edit": "fb_g14",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man turns his right palm up and brings it toward the near side of the brim. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g16": {
+   "kind": "key",
+   "edit": "fb_g15",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man's palm is under the near side of the brim: both of them hold the hat. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g17": {
+   "kind": "key",
+   "edit": "fb_g16",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the boy's fingers open: the young man holds the hat alone now, in his right hand. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g18": {
+   "kind": "key",
+   "edit": "fb_g17",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man's thumb smooths the turned-up edge of the brim once; the boy watches his hand. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g19": {
+   "kind": "key",
+   "edit": "fb_g18",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: one corner of the boy's mouth lifts in a smile. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g20": {
+   "kind": "key",
+   "edit": "fb_g19",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man sees the smile and smiles back. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g21": {
+   "kind": "key",
+   "edit": "fb_g20",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man rises from his knee, bringing the hat to his lower ribs in his right hand; the boy takes one small step back. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g22": {
+   "kind": "key",
+   "edit": "fb_g21",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man stands upright holding the hat to his chest; the boy has taken a second small step back and still looks at him. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g23": {
+   "kind": "key",
+   "edit": "fb_g22",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: a gust of wind from the right: the boy's shirt hem and his bare fringe blow to the left; he looks toward the stairs at the left. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "fb_g24": {
+   "kind": "key",
+   "edit": "fb_g23",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the boy turns toward the stairs, his weight on his front foot, his back heel lifting, about to run; the young man watches him and begins to smile. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "fb_master"
+  },
+  "roof_i1": {
+   "kind": "key",
+   "edit": "roof_d1",
+   "refs": [
+    {
+     "id": "roof_d2",
+     "as": "the moment just after this one: the cans meet"
+    }
+   ],
+   "prompt": "The same picture a moment later, halfway to the attached picture of the moment after: the young man brings his can up toward his colleague's, his arm halfway between where it is here and where it is in that picture; the colleague's can stays raised. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "ot_act": {
+   "kind": "cutout",
+   "from": [
+    "ot2_master",
+    "ot_d1",
+    "ot_d2",
+    "ot_d3",
+    "ot_d4"
+   ],
+   "plate": "ot2_empty",
+   "boxes": [
+    [
+     470,
+     100,
+     1230,
+     850
+    ]
+   ]
+  },
+  "roof_act": {
+   "kind": "cutout",
+   "from": [
+    "roof2_master",
+    "roof_d1",
+    "roof_i1",
+    "roof_d2",
+    "roof_d3",
+    "roof_d5",
+    "roof_d6"
+   ],
+   "plate": "roof2_empty",
+   "boxes": [
+    [
+     180,
+     60,
+     1500,
+     941
+    ]
+   ]
+  },
+  "call_face": {
+   "kind": "cutout",
+   "from": [
+    "call_h1",
+    "call_h2",
+    "call_h3",
+    "call_h4"
+   ],
+   "plate": "call_master",
+   "boxes": [
+    [
+     940,
+     0,
+     1672,
+     941
+    ]
+   ]
+  },
+  "pl_train": {
+   "kind": "cutout",
+   "from": "pl_open",
+   "plate": "pl_empty",
+   "boxes": [
+    [
+     588,
+     60,
+     1672,
+     860
+    ]
+   ],
+   "match": true,
+   "stand": 420
+  },
+  "pl_leaves": {
+   "kind": "cutout",
+   "from": "pl_shut",
+   "plate": "pl_open",
+   "boxes": [
+    [
+     874,
+     195,
+     1050,
+     785
+    ],
+    [
+     1046,
+     195,
+     1222,
+     785
+    ]
+   ],
+   "match": true,
+   "stand": 380
+  },
+  "pl_board": {
+   "kind": "cutout",
+   "from": [
+    "pl_master",
+    "pl_c1",
+    "pl_c2",
+    "pl_c3",
+    "pl_m1",
+    "pl_m2",
+    "pl_m3",
+    "pl_m4",
+    "pl_m5"
+   ],
+   "plate": "pl_open",
+   "boxes": [
+    [
+     700,
+     80,
+     1600,
+     941
+    ]
+   ],
+   "match": true,
+   "stand": 360,
+   "matte": true,
+   "who": {
+    "pl_master": [[985, 262, 1150, 874], [995, 595, 1045, 740], [1108, 282, 1262, 874],
+      [1140, 395, 1250, 590], [1288, 198, 1482, 896], [1390, 500, 1472, 645]],
+    "pl_c1": [[972, 258, 1135, 870], [1078, 275, 1262, 870], [1130, 400, 1248, 585],
+      [1288, 198, 1482, 896], [1388, 500, 1475, 645]],
+    "pl_c2": [[1075, 280, 1185, 835], [1095, 405, 1222, 570], [1150, 195, 1475, 941],
+      [1345, 490, 1430, 612]],
+    "pl_c3": [[1060, 180, 1215, 832]],
+    "pl_m1": [[1060, 200, 1212, 836]],
+    "pl_m2": [[1048, 188, 1215, 832]],
+    "pl_m3": [[900, 228, 1216, 842]],
+    "pl_m4": [[928, 280, 1142, 802]],
+    "pl_m5": [[1018, 218, 1152, 792]]
+   },
+   "whole": {"pl_master": [], "*": [[[882, 208], [1213, 208], [1213, 771], [882, 771]]]}
+  },
+  "pl_in": {
+   "kind": "cutout",
+   "from": [
+    "pl_m5",
+    "pl_m6",
+    "pl_m7b",
+    "pl_m8b"
+   ],
+   "plate": "pl_open",
+   "boxes": [
+    [
+     868,
+     190,
+     1228,
+     800
+    ]
+   ],
+   "match": true,
+   "stand": 300,
+   "matte": true,
+   "whole": {"*": [[[882, 208], [1213, 208], [1213, 771], [882, 771]]]}
+  },
+  "pl_boy": {
+   "kind": "cutout",
+   "from": [
+    "pl_master",
+    "pl_b1",
+    "pl_b2",
+    "pl_b3"
+   ],
+   "plate": "pl_open",
+   "boxes": [
+    [
+     260,
+     340,
+     580,
+     900
+    ]
+   ],
+   "match": true,
+   "stand": 300,
+   "matte": true
+  },
+  "mid_m7": {
+   "kind": "key",
+   "edit": "mid_m6",
+   "refs": [
+    {
+     "id": "mid_master",
+     "as": "the first picture of this same shot: keep its place and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the young man is gone, out of the picture to the right. Only his office chair is left where he pushed it, rolled back from the desk and turned a little; the desk, the keyboard, the monitor still lit and the window exactly as they are. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_i34": {
+   "kind": "key",
+   "edit": "mid_m3",
+   "refs": [
+    {
+     "id": "mid_m4",
+     "as": "the moment just after this one"
+    },
+    {
+     "id": "mid_master",
+     "as": "the first picture of this same shot: keep its place and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later, halfway to the attached picture of the moment after: he pushes himself up from his chair with both hands on the desk, halfway between sitting and standing, the chair starting to roll back, his eyes on the window. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "mid_i45": {
+   "kind": "key",
+   "edit": "mid_m4",
+   "refs": [
+    {
+     "id": "mid_m5",
+     "as": "the moment just after this one"
+    },
+    {
+     "id": "mid_master",
+     "as": "the first picture of this same shot: keep its place and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later, halfway to the attached picture of the moment after: he straightens up from the desk and begins to turn toward the right, away from the window. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m7b": {
+   "kind": "key",
+   "edit": "pl_m6",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: still looking at the boy, the young man raises his other hand, the one on the right side of the picture, fingertips forward, to the height of his face and just to the right of it, as if reaching for a window pane just in front of him; his other arm still holds his bag. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "pl_m8b": {
+   "kind": "key",
+   "edit": "pl_m7b",
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: that hand, on the right side of the picture just to the right of his face, is flat with its palm toward us, as if pressed against a window pane just in front of him; his face is close behind the glass and he still looks at the boy. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_act": {
+   "kind": "cutout",
+   "from": [
+    "fb_g01",
+    "fb_e1",
+    "fb_g02",
+    "fb_g03",
+    "fb_g03b",
+    "fb_g04",
+    "fb_g05",
+    "fb_g06",
+    "fb_g07",
+    "fb_g08",
+    "fb_g08b",
+    "fb_g09",
+    "fb_g10",
+    "fb_g11",
+    "fb_g12",
+    "fb_g13",
+    "fb_g14",
+    "fb_g15",
+    "fb_g16",
+    "fb_g17",
+    "fb_g18",
+    "fb_g19",
+    "fb_g20",
+    "fb_g21",
+    "fb_g22",
+    "fb_g23",
+    "fb_g24",
+    "fb_r1",
+    "fb_r2",
+    "fb_r3"
+   ],
+   "plate": "fb_empty",
+   "boxes": [
+    [
+     0,
+     0,
+     1672,
+     941
+    ]
+   ],
+   "match": "fb_master",
+   "matte": true,
+   "floor": {"*": 798, "fb_r2": 941, "fb_r3": 941},
+   "stand": 400,
+   "who": {
+    "fb_r2": [[40, 345, 345, 770], [880, 15, 1130, 790], [888, 222, 1052, 388], [900, 275, 968, 368]],
+    "fb_r3": [[700, 100, 1290, 790]]
+   }
+  },
+  "mid_act": {
+   "kind": "cutout",
+   "from": [
+    "mid_master",
+    "mid_m1",
+    "mid_m2",
+    "mid_m3",
+    "mid_i34",
+    "mid_m4",
+    "mid_i45",
+    "mid_m5",
+    "mid_m6",
+    "mid_m7"
+   ],
+   "plate": "mid_empty",
+   "match": true,
+   "boxes": [
+    [
+     640,
+     0,
+     1672,
+     941
+    ]
+   ],
+   "matte": true,
+   "stand": 450
+  },
+  "mid_boy": {
+   "kind": "cutout",
+   "from": [
+    "mid_master",
+    "mid_b1"
+   ],
+   "plate": "mid_empty",
+   "match": true,
+   "boxes": [
+    [
+     470,
+     395,
+     600,
+     525
+    ]
+   ],
+   "matte": true,
+   "mattes": {"mid_master": "mid_master@470_395_600_525", "mid_b1": "mid_b1@470_395_600_525"},
+   "who": {
+    "mid_master": [[505, 412, 565, 515]],
+    "mid_b1": [[505, 412, 565, 515]]
+   }
+  },
+  "fb_e1": {
+   "kind": "key",
+   "edit": "fb_g01",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people, its colours and its light exactly"
+    },
+    {
+     "id": "fb_g02",
+     "as": "the moment just after this one: he is a stride further in"
+    }
+   ],
+   "match": "fb_master",
+   "prompt": "The same picture a moment later: the young man comes running in at the right edge of the picture, too fast, only his leading half in the picture yet (his front leg reaching forward, his body leaning into the run, his arm swinging), about a stride behind where he is in the attached picture of the moment after; the boy, startled, starts to draw his elbow in. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g03b": {
+   "kind": "key",
+   "edit": "fb_g03",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people, its colours and its light exactly"
+    },
+    {
+     "id": "fb_g04",
+     "as": "the moment just after this one: he stands upright"
+    }
+   ],
+   "match": "fb_master",
+   "prompt": "The same picture a moment later, halfway to the attached picture of the moment after: having braked, the young man's body comes back up over his planted feet, not yet upright, his arms settling. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "fb_g08b": {
+   "kind": "key",
+   "edit": "fb_g08",
+   "refs": [
+    {
+     "id": "fb_master",
+     "as": "the first picture of this same shot: keep its place, its people, its colours and its light exactly"
+    },
+    {
+     "id": "fb_g09",
+     "as": "the moment just after this one: he kneels"
+    }
+   ],
+   "match": "fb_master",
+   "prompt": "The same picture a moment later, halfway to the attached picture of the moment after: the young man is halfway down onto one knee, his right knee lowering toward the wet deck, his left hand on his left thigh. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "tw_master": {
+   "kind": "picture",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "pl_master",
+     "as": "another frame from the same film, a moment earlier, seen from the platform: keep this train's design (its grey-green body, its door with two tall windows and black rubber seals, its dark green band), its colours and its light"
+    },
+    {
+     "id": "pl_m8b",
+     "as": "the moment before this one seen from the platform: the young man inside the shut door, his hand on its glass, the boy on the platform"
+    }
+   ],
+   "prompt": "Inside the last car of an underground train in the evening rush hour, painted as one frame of an animated film. The view of a standing passenger about three metres from the young man, a 35 mm lens at a standing adult's eye height, level, looking at the door he squeezed in by, turned about 30 degrees toward the back of the train. The door from inside: its two tall windows with black rubber seals side by side, the left one from 33% to 52% of the picture's width, the right one from 54% to 76%, both from 24% to 62% of its height, the dark green band below them; the door and the walls are a light grey-green and cream. Through the windows, in cool station light, the platform: the station's tiled wall, a bench, the yellow strip along the platform's edge; in the right window the boy (straw hat with a red band, yellow T-shirt, dark shorts) stands near the platform's edge, small, quiet and serious, looking in at the young man. The young man (brown hair, glasses, light-blue shirt, dark navy trousers, a dark shoulder bag across his body) stands in the left third of the picture close to the door, seen three-quarters from behind: the back of his head, a sliver of his cheek and the temple of his glasses; we see him from the top of his hair down to his knees, at a natural size for a man three metres away, and his dark trousers stand out clearly against the light door behind them. His right hand rests lightly on the left window's glass at the height of his collarbone: the fingertips a little above the wrist, the wrist continuing the forearm, the elbow hanging below them, relaxed and natural. The carriage is crowded, but every passenger is wholly inside the picture: two or three stand beside and behind him, a woman holds an overhead rail, an older man stands at the right reading his phone; their heads are complete, with clear space between every head and the edges of the picture. Every head and face lies between 14% and 86% of the picture's height and well inside its left and right edges: nobody is cut off by an edge of the picture. Steady, slightly warm ceiling light; grab poles. Nobody has a glow or an outline of light around them: there is only the light of the place on things."
+  },
+  "tw_platm": {
+   "kind": "picture",
+   "who": [
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "pl_empty",
+     "as": "the same station seen from the platform: keep its tiles, its yellow strip, its colours and its light"
+    }
+   ],
+   "prompt": "An underground station's platform, painted as one frame of an animated film, the platform alone from edge to edge of the picture: no window frame, no glass, no part of a train anywhere in the picture. A level view across the platform from the height of a standing adult inside a train, a 35 mm lens, square to the platform. The platform's edge with its yellow tactile strip runs along the bottom sixth of the picture, the grey tiled floor beyond it, then the station's wall of cream tiles above a band of green tiles, a broad tiled column at 12% of the width, a wooden bench from 30% to 50%, a row of cool ceiling lights. The boy (straw hat with a red band, yellow T-shirt, dark shorts, sandals) stands near the platform's edge at 72% of the width, facing us, about 42% of the picture's height from his sandals to the top of his hat, his whole figure and his whole hat inside the picture; his face is still and serious, he is not smiling: he is watching someone he will not see again. Nobody else is on the platform. Cool, slightly greenish station light. Nobody has a glow or an outline of light around them: there is only the light of the place on things."
+  },
+  "tw_far": {
+   "kind": "picture",
+   "who": [],
+   "refs": [
+    {
+     "id": "fb_empty",
+     "as": "another frame from the same film: the same city at night after rain, its colours and its light"
+    }
+   ],
+   "prompt": "A city at night after rain seen from an elevated railway line, painted as one frame of an animated film, a level wide view with a 35 mm lens and nothing in the foreground: across the whole width, at a distance, low and middle-sized apartment blocks one behind another with irregular lit windows (homes, mostly warm, a few cool), dark gaps and lanes between them, water tanks and aerials on the roofs, a deep blue night sky over the upper third; at the very bottom a band of dark trees and street lamps. No people. The blocks are homes, not office towers: no regular grids of lit offices."
+  },
+  "tw_mid": {
+   "kind": "picture",
+   "who": [],
+   "refs": [
+    {
+     "id": "fb_empty",
+     "as": "another frame from the same film: the same city at night after rain, its colours and its light"
+    }
+   ],
+   "prompt": "Seen from an elevated railway line passing at the height of the third floor, a little above and beside the roofs: a street of old low buildings at night after rain, painted as one frame of an animated film, a 35 mm lens looking level and slightly down, nothing in the foreground. Across the width: flat roofs with water tanks and drying racks, a low roof with one warm lit room whose window we look into from above (a table, a lamp, nobody visible), dark gaps between houses, a wet lane below with its lamps reflected. No people. Deep blue night, warm windows."
+  },
+  "tw_bridge": {
+   "kind": "picture",
+   "who": [
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "fb_empty",
+     "as": "the same footbridge seen on its landing: its glass and steel handrail that bends where the stairs go down, its single tall amber lamp, its wet deck"
+    },
+    {
+     "id": "mid_empty",
+     "as": "the same footbridge seen from far above, from an office window"
+    }
+   ],
+   "prompt": "Seen from an elevated railway line passing about thirty-five metres away and a little above: a city footbridge over a wet street at night after rain, painted as one frame of an animated film, a 35 mm lens looking slightly down, nothing in the foreground. Its upper landing in the middle of the picture: the glass and steel handrail bends where the stairs go down to the left, a single tall street lamp throws a pool of amber light on the wet deck. Under the lamp, small (about 8% of the picture's height), the boy (straw hat with a red band, yellow T-shirt, dark shorts) stands alone by the handrail. The wet street below with the reflections of lamps and a passing car's red tail lights; low buildings with a few lit windows behind. Nobody has a glow or an outline of light around them: there is only the light of the place on things."
+  },
+  "tw_plat": {
+   "kind": "key",
+   "edit": "tw_platm",
+   "prompt": "The same picture without the boy: the platform's floor, its yellow strip and the tiled wall continue where he stood. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "tw_pb1": {
+   "kind": "key",
+   "edit": "tw_platm",
+   "refs": [
+    {
+     "id": "tw_platm",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "match": "tw_platm",
+   "prompt": "The same picture a moment later: the boy's eyes, and then his chin, turn a little to our left, following someone carried away on a train; his face stays still and serious; his feet do not move. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "tw_pb2": {
+   "kind": "key",
+   "edit": "tw_pb1",
+   "refs": [
+    {
+     "id": "tw_platm",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "match": "tw_platm",
+   "prompt": "The same picture a moment later: a gust of the train's wind lifts the front of his straw hat's brim; his right hand comes up toward it; he keeps looking to our left; his feet do not move. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "tw_pb3": {
+   "kind": "key",
+   "edit": "tw_pb2",
+   "refs": [
+    {
+     "id": "tw_platm",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "match": "tw_platm",
+   "prompt": "The same picture a moment later: his thumb catches the turned-up front edge of the brim and holds the hat down on his head; he keeps looking to our left, serious; his feet do not move. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "tw_empty": {
+   "kind": "key",
+   "edit": "tw_m0",
+   "prompt": "The same picture without the young man and his shoulder bag: where he stood, the door with its left window, the wall, the floor, the seats and the passengers behind him continue as they would be. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  },
+  "tw_h1": {
+   "kind": "key",
+   "edit": "tw_m0",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the train has started with a jolt: his body sways a little toward the right, his elbow gives a little, his palm stays on the same place on the glass. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_h2": {
+   "kind": "key",
+   "edit": "tw_h1",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: his head turns a little to the right, following something outside that slides away to the right; his palm stays on the glass. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_h3": {
+   "kind": "key",
+   "edit": "tw_h2",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: his head turns further to the right, as far as he can look past his own hand; his palm stays on the glass. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_h4": {
+   "kind": "key",
+   "edit": "tw_h3",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: his head comes back a little to the left and lowers a little: he is looking at the dark glass right in front of his face; his palm stays on the glass. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_h5": {
+   "kind": "key",
+   "edit": "tw_h4",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: the strength goes out of his hand: his palm slides down the glass a hand's width, the fingers still touching it, the elbow lower. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_h6": {
+   "kind": "key",
+   "edit": "tw_h5",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: his hand comes away from the glass: only the tips of his index and middle fingers still touch it. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_h7": {
+   "kind": "key",
+   "edit": "tw_h6",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: his hand has left the glass and comes down toward his bag. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_h8": {
+   "kind": "key",
+   "edit": "tw_h7",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: his right hand rests on the top of his shoulder bag; his shoulders settle; he looks out of the window. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_h9": {
+   "kind": "key",
+   "edit": "tw_h8",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: he lifts his head a little, looking out and up through the window at the city. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_h10": {
+   "kind": "key",
+   "edit": "tw_h9",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture a moment later: his head turns a little down and to the right, following something far below outside the window. Nothing else changes: every other person, the place, every colour and every light exactly as they are.",
+   "match": "tw_m0"
+  },
+  "tw_refl": {
+   "kind": "key",
+   "edit": "tw_h4",
+   "refs": [
+    {
+     "id": "tw_m0",
+     "as": "the first picture of this same shot: keep its place, its people and its light exactly"
+    }
+   ],
+   "prompt": "The same picture, but the train is now in a black tunnel: both windows of the door are black glass, the platform gone; in the left window, just beside his hand, the faint cool reflection of the young man's own face seen from the front, three-quarters (his glasses, his eyes, his brown hair, his collar), transparent, as a face looks in a dark train window. The carriage, its light, the passengers and the young man himself do not change."
+  },
+  "tw_act": {
+   "kind": "cutout",
+   "from": [
+    "tw_m0",
+    "tw_h1",
+    "tw_h2",
+    "tw_h3",
+    "tw_h4",
+    "tw_h5",
+    "tw_h6",
+    "tw_h7",
+    "tw_h8",
+    "tw_h9",
+    "tw_h10"
+   ],
+   "plate": "tw_empty",
+   "boxes": [
+    [
+     150,
+     0,
+     1000,
+     941
+    ]
+   ],
+   "match": "tw_m0",
+   "matte": "differs",
+   "stand": 450,
+   "one": true
+  },
+  "tw_boy": {
+   "kind": "cutout",
+   "from": [
+    "tw_platm",
+    "tw_pb1",
+    "tw_pb2",
+    "tw_pb3"
+   ],
+   "plate": "tw_plat",
+   "boxes": [
+    [
+     900,
+     200,
+     1500,
+     941
+    ]
+   ],
+   "match": "tw_platm",
+   "matte": true,
+   "stand": 400
+  },
+  "tw_m0": {
+   "kind": "key",
+   "edit": "tw_master",
+   "prompt": "The same picture with nobody on the platform beyond the windows: the platform, its tiled wall, its bench and its yellow strip continue where the boy stood. Nothing else changes: every other person, the place, every colour and every light exactly as they are."
+  }
+ }
+}

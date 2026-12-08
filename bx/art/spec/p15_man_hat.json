@@ -1,0 +1,40 @@
+{
+ "assets": {
+  "man_hat": {
+   "kind": "strip",
+   "n": 8,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "fd_m12",
+     "as": "this same young man seen from behind in the field, bare-headed, both arms down, the boy's straw hat with the red band held in his right hand: the first drawing is this figure, and every drawing keeps his clothes, his colours and his size"
+    },
+    {
+     "id": "man_turn",
+     "as": "this same young man a moment later, the straw hat on his head: the last drawing here is exactly the first drawing of that sheet (seen from behind, hat on, both arms hanging, hands empty), and the hat, the shirt, the trousers and the shoes are drawn and coloured exactly as there"
+    }
+   ],
+   "prompt": "Eight drawings of the young man (twenty-five: untidy brown hair, thin glasses, light-blue shirt with the sleeves rolled up, a thin dark lanyard cord at his collar, dark charcoal trousers, dark brown shoes), seen from behind, standing in one place, putting on a child's straw hat with a red band: one moment after another, in even steps, all at the same size, each standing on its row's ground line. (1) Standing upright, seen straight from behind, both arms down; he holds the straw hat by its brim in his right hand beside his right thigh; his head a little bowed, bare-headed. (2) His right arm begins to lift the hat out to his right side, the elbow bending, the hat at the height of his hip. (3) The hat at the height of his shoulder, out to the right of him, his elbow pointing out to the right. (4) The hat lifted above and a little to the right of his head, his right arm up, the elbow bent. (5) The hat held level just over the top of his head, about to come down; his head lifting. (6) The hat on his head; his right hand still rests on its crown, pressing it down; his head upright. (7) The hat on his head; his right arm coming down, half way to his side. (8) Standing upright, the hat on his head, both arms hanging at his sides, hands empty, calm. His legs and his feet do not move at all through the eight drawings, and his left arm hangs still at his left side: only his right arm, the hat and a little of his head and shoulders move. The hat is the same hat in every drawing (the same size, the same straw, the same red band). Natural proportions (not a big-headed cartoon); the arm natural, never stiff, the elbow always bent as it lifts; exactly two arms and two legs; hands drawn simply but correctly. Lit by soft, even daylight from the upper left; plain colours, no cast shadows."
+  },
+  "man_hat16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "man_hat",
+     "as": "this same action drawn in eight moments: the new sheet is the SAME action, the same man at the same size, in sixteen moments: these eight (in this order, as they are: his clothes, his hat, his colours, his proportions exactly) and one new drawing between every two of them, and one more at the end"
+    }
+   ],
+   "prompt": "Sixteen drawings of the young man (twenty-five: untidy brown hair, thin glasses, light-blue shirt with the sleeves rolled up, a thin dark lanyard cord at his collar, dark charcoal trousers, dark brown shoes), seen straight from behind, standing in one place, putting on a child's straw hat with a red band: one continuous movement in sixteen even moments, eight in the upper row and eight in the lower, all at the same size, each standing on its row's ground line. Upper row: (1) standing upright, both arms down, the straw hat held by its brim in his right hand beside his right thigh, his head a little bowed, bare-headed; (2) the hand with the hat just leaving his thigh; (3) the hat at the height of his hip, out to his right side, the elbow beginning to bend; (4) the hat at the height of his waist, further out; (5) the hat at the height of his shoulder, out to the right of him, his elbow pointing out to the right; (6) the hat a little higher than his shoulder, beginning to turn level; (7) the hat lifted above and to the right of his head, his arm up, the elbow bent; (8) the hat coming over toward the top of his head. Lower row: (9) the hat held level just over the top of his head, about to come down, his head lifting; (10) the hat touching his hair, coming down; (11) the hat on his head, his right hand on its crown, pressing it down; (12) the hat on his head, his hand just leaving the crown; (13) his right arm coming down, the hand at the height of his shoulder; (14) his right arm coming down, the hand at the height of his waist; (15) his right arm almost at his side; (16) standing upright, the hat on his head, both arms hanging at his sides, hands empty, calm. Each drawing differs from the one before by one small, even step of the right arm and the hat: no jump, no drawing twice. His legs and his feet do not move at all through the sixteen drawings, and his left arm hangs still at his left side: only his right arm, the hat and a little of his head and shoulders move. The hat is the same hat in every drawing. Natural proportions; the arm natural, never stiff; exactly two arms and two legs; hands drawn simply but correctly. Lit by soft, even daylight from the upper left; plain colours, no cast shadows."
+  }
+ }
+}

@@ -1,0 +1,752 @@
+{
+ "assets": {
+  "road_boy_barerun": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy running to the right in pure side view, BAREHEADED (no hat anywhere: his tousled dark-brown hair with its upright tuft streams back in the wind), laughing with pure joy, free and light: the eight successive phases of one complete, bounding run cycle for hand-drawn animation, with a high knee lift and a long flight phase. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Phases: 1 the right foot strikes the ground in front (left arm forward, right arm back); 2 the body sinks over the bent right leg; 3 the right leg pushes off behind, the left knee driving forward and up; 4 flight, both feet off the ground, the body at its highest; 5 the left foot strikes the ground in front (right arm forward, left arm back); 6 the body sinks over the bent left leg; 7 the left leg pushes off behind, the right knee driving forward and up; 8 flight, both feet off the ground. The arms always swing opposite to the legs, elbows bent; the body leans slightly forward; the hair and the loose yellow T-shirt react to every phase."
+  },
+  "road_man_run": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the man running to the right in pure side view, in his light-blue shirt, dark trousers, black shoes, glasses and lanyard, carrying the boy's woven straw hat (wide brim, red ribbon band) gripped by its brim in his right hand: the eight successive phases of one complete run cycle for hand-drawn animation. It is the heavy, effortful run of an office worker who never runs: the body leaning forward, the heels striking hard, the knees not lifting high, the mouth open breathing hard, the eyes fixed ahead, the shirt tail and the lanyard bouncing. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Phases: 1 the right foot strikes the ground in front (left arm forward, the right arm with the hat back); 2 the body sinks heavily over the bent right leg; 3 the right leg pushes off behind, the left knee coming forward; 4 a short flight, both feet just off the ground; 5 the left foot strikes the ground in front (the right arm with the hat forward, left arm back); 6 the body sinks heavily over the bent left leg; 7 the left leg pushes off behind, the right knee coming forward; 8 a short flight. The arms always swing opposite to the legs; the hat swings with his right hand in every drawing and is never lost."
+  },
+  "road_dawn_sky": {
+   "kind": "plate",
+   "letterbox": false,
+   "refs": [
+    {
+     "id": "anchor_field",
+     "as": "the painting directly below this one: the camera tilts down from this sky into it, so the bottom edge of this picture must continue the top edge of its sky exactly in colour, light and brushwork"
+    }
+   ],
+   "prompt": "The sky above the rice fields of the attached painting, a few minutes before sunrise, as if the camera were looking up from that painting: the bottom edge of this picture continues the top of the attached painting's sky (the same soft violet-blue with drifts of pink-lit cloud); going up, the sky deepens through soft violet into a deep dusky blue at the very top where the last few faint stars are fading; long thin clouds lit pink and gold from below lie across the lower half, a higher veil of rose cloud in the middle; three or four small dark birds far off. Only sky: no ground, no trees, no hills, no horizon, no sun disc."
+  },
+  "road_overpass_run": {
+   "kind": "plate",
+   "people": false,
+   "layout": 278.3,
+   "refs": [
+    {
+     "id": "anchor_overpass",
+     "as": "the same footbridge in the same city on the same night: keep its design, its lamps, its light, its palette and its brushwork exactly"
+    }
+   ],
+   "prompt": "The same pedestrian footbridge at night just after rain, seen exactly from the side and a little below, wider: the bridge deck with its glass-and-steel parapet and a row of tall street lamps runs from the right edge of the picture across to about one third from the left edge; there a long straight stair with a handrail comes down toward the lower left to the wet pavement of the street, its steps clearly and evenly drawn (about fourteen steps), the pavement at its foot level and free; under the bridge a wide wet road where the lights of passing cars are only streaks of white and red light reflected in the asphalt; behind, dark towers with grids of small lit windows under a deep blue night sky; cool blue light, warm pools under the lamps, the wet deck and steps shining. The deck's walking surface and the steps are free for people to run on."
+  },
+  "road_ginkgo_side": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "anchor_ginkgo",
+     "as": "the same ginkgo avenue on the same campus: keep its trees, its gold, its light and its brushwork"
+    }
+   ],
+   "prompt": "The same campus avenue of tall old ginkgo trees in late autumn at dusk, now seen exactly from the side across its paved path, as for a tracking shot: the path runs perfectly level across the whole width in the lower quarter of the picture, carpeted with fallen golden leaves; behind it a row of thick dark ginkgo trunks at irregular intervals, their golden crowns filling the top of the picture; between and behind the trunks a lawn strewn with leaves, more ginkgo trees and the pale walls of old campus buildings with a few lit windows; the low sun to the right throws long shadows of the trunks across the path toward the left; warm rosy-gold dusk light. Every band runs level across the whole width."
+  },
+  "road_station": {
+   "kind": "plate",
+   "layout": 129,
+   "prompt": "A small county-town railway station in late summer, late afternoon, seen standing on the platform and looking straight across the track (keep the layout's camera, but there is NO train: the track is empty): the lower fifth of the picture is the near platform of pale worn concrete with a painted safety line along its edge; beyond the edge, at middle height, the low empty track bed with its rails; beyond the track a low fence, a few trees and poles, golden fields, then far hazy blue mountains; a big warm sky with the sun low on the upper right behind thin cloud, long golden backlight, everything rimmed with gold. A lamp post on the platform at the far right."
+  },
+  "road_carriage": {
+   "kind": "plate",
+   "layout": 132.5,
+   "prompt": "The inside of an old green-train hard-seat carriage in a late-summer afternoon, seen from the aisle looking straight at the window wall (keep the layout's composition): one big window in the upper middle with a rounded aluminium frame and a sliding pane, the bright countryside outside it soft and golden; under the window a small fixed table with a thermos flask and two oranges on it; a tied cream curtain at the window's left side; a hard-seat bench on each side of the table facing it, green padded seats and tall green padded backs (the right bench's back stands near the right edge, its seat empty, facing left); cream walls above, a dark green lower wall, a worn floor at the bottom; warm light pouring in through the window onto the table and the seats."
+  },
+  "road_country": {
+   "kind": "plate",
+   "letterbox": false,
+   "prompt": "Countryside in the south of China seen from a train window, exactly side-on, on a late-summer afternoon: a deep blue sky with towering white cumulus in the upper half; far low blue mountains along the horizon at the middle height of the picture; a village of white houses with dark tiled roofs among trees, and a great old camphor tree; then green and golden rice paddies stretching toward us; a long raised grassy ridge path running straight and level across the whole width in the lower third; at the very bottom a band of tall rice close by. Warm golden light from the right. Every band runs level across the whole width, so that the picture can be cut into horizontal strips that slide past at different speeds."
+  },
+  "road_field_low": {
+   "kind": "plate",
+   "layout": 316,
+   "refs": [
+    {
+     "id": "anchor_field",
+     "as": "the same rice fields on the same morning: keep the place, its palette, its light and its brushwork"
+    }
+   ],
+   "prompt": "The same rice fields seen from very low down among the rice, a little later in the morning (keep the layout's composition): the horizon low, about two thirds of the way down the picture, with far soft blue mountains and a thin line of white village houses and trees on the right; a huge soft morning sky with only thin long clouds near the horizon and a plain, clear, pale blue sky in the whole upper half; the lower third young green rice in standing water, combed by the wind, the near rice taller. Early sunlight from the left. The right third is free for a standing person."
+  },
+  "road_field_close": {
+   "kind": "plate",
+   "layout": 306.5,
+   "refs": [
+    {
+     "id": "anchor_field",
+     "as": "the same rice fields on the same morning: keep the place, its palette, its light and its brushwork"
+    }
+   ],
+   "prompt": "The same rice fields, closer: standing low on the narrow earth ridge path in the middle of the paddies and looking along it toward the low rising sun, which glows just above the far mountains a little right of the middle; the path runs from the bottom centre straight away into the distance; young rice in water on both sides, mist over the far fields, the great camphor tree and bamboo far off on the right; backlight, the rice and the grass rimmed with gold. The path in the middle third is free for a child standing on it."
+  },
+  "road_pole": {
+   "kind": "layer",
+   "n": 2,
+   "refs": [
+    {
+     "id": "anchor_road",
+     "as": "the road these poles stand along: keep its palette, light and brushwork"
+    }
+   ],
+   "prompt": "Two concrete utility poles of the Chinese countryside, each standing straight up from the bottom of its space to the top: slender tapering grey concrete with weather stains, a short crossarm with three white insulators near the top; 1 plain; 2 with a small faded paper notice pasted on it, covered only in abstract grey marks. Soft morning light from the left."
+  },
+  "road_birds": {
+   "kind": "prop",
+   "n": 4,
+   "prompt": "Four drawings of the same small dark swallow flying to the right in side view, as large as the space allows: one flap cycle: 1 wings raised high; 2 wings level; 3 wings swept down; 4 wings level, gliding."
+  },
+  "road_car_bits": {
+   "kind": "prop",
+   "n": 2,
+   "rows": 2,
+   "prompt": "Two long pieces of the same old Chinese green passenger train, seen exactly from the side, for animation: 1 a straight stretch of the side of a passenger carriage running across the WHOLE width of the image from the left edge to the right edge, cut off straight at both ends so that copies can be joined end to end: the dark green body, a cream-yellow band under the windows and another along the top, a grey roof edge, a row of six evenly spaced windows with rounded corners and aluminium frames, the second window from the left lowered open (the opening dark inside), faint heads of passengers behind the glass of the others, under the body the dark underframe with the bogies and their black wheels; 2 the rear end of the last carriage at the same scale: the last two windows, then the end of the car with its end door, handrails and two red tail lamps; its left end cut off straight like piece 1, its right end the true end of the train."
+  },
+  "road_boy_hatrun": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy running to the right in pure side view through the wind, holding his straw hat on his head with his right hand (the near hand flat on the crown, the elbow up), laughing: the eight successive phases of one complete run cycle for hand-drawn animation. The legs and the free left arm (in the darker shadow tone, the far side) run: 1 the right foot strikes the ground in front, the left arm back; 2 the body sinks over the bent right leg; 3 the right leg pushes off behind, the left knee driving forward; 4 flight, both feet off the ground; 5 the left foot strikes the ground in front, the left arm forward; 6 the body sinks over the bent left leg; 7 the left leg pushes off behind, the right knee driving forward; 8 flight. The hat's brim and the T-shirt flutter back in the wind; the right hand stays on the hat in every drawing."
+  },
+  "road_boy_turn": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "prompt": "Four drawings of the boy, bareheaded (no hat: his tousled hair with its upright tuft), turning round and starting to run to the left: 1 standing facing right in three-quarter view, smiling a huge smile at someone, his hands behind his back; 2 turning on the spot, now in front view, his head already turned to his right (the left of the picture), laughing; 3 in side view facing left, crouching low to start, the right arm swung forward, weight on the front foot; 4 the first running stride to the left, side view, pushing off, laughing."
+  },
+  "road_man_stop": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 6,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "anchor_road",
+     "as": "the road he runs on in the early morning: light him as this place is lit (low sun from the left)"
+    }
+   ],
+   "prompt": "Six drawings of the man (light-blue shirt, dark trousers, glasses, lanyard) coming to a stop after a long run, facing left in pure side view, the boy's straw hat (wide brim, red ribbon band) in his right hand: 1 a slow, heavy jogging stride, exhausted; 2 a braking walking step, the body upright, the arms dropping; 3 standing still, feet apart, chest heaving, head tipped forward; 4 bent over with both hands on his knees, the hat held against his right knee, gasping, the back rising; 5 the same bent pose with the back lower, breathing out; 6 straightening up, standing, the hat hanging from his right hand, looking far ahead to the left, breathing hard with his mouth open."
+  },
+  "road_boy_runaway": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 4,
+   "prompt": "Four full-body drawings of the boy, bareheaded (no hat), seen exactly from behind, running straight away from us: one complete run cycle for hand-drawn animation: 1 the right foot down under him, the left leg kicked up behind with the sole showing, the right arm swung back and out, the left arm forward; 2 flight, both feet off the ground, the body higher; 3 the left foot down under him, the right leg kicked up behind with the sole showing, the left arm swung back, the right arm forward; 4 flight. His hair and T-shirt flutter; a light, happy run."
+  },
+  "road_boy_turnaway": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 3,
+   "prompt": "Three drawings of the boy, bareheaded (no hat), turning off a road as he runs: 1 running to the left in pure side view, laughing; 2 running in three-quarter view from behind, heading away from us and to the left, looking back over his shoulder; 3 running straight away from us, seen from behind, one foot up behind."
+  },
+  "road_man_back": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "anchor_field",
+     "as": "the field he stands looking into at sunrise: light him as this place is lit (the sun ahead of him: his back in shade, a warm rim of light round him)"
+    }
+   ],
+   "prompt": "Four drawings of the man (light-blue shirt, dark trousers, lanyard) seen from behind and a little to the left, standing on a field path, the boy's straw hat (wide brim, red ribbon band) hanging from his right hand: 1 bent forward with both hands on his knees, out of breath, the hat against his right knee; 2 straightening up halfway, the shoulders rising with a breath; 3 standing upright, looking far ahead, the hat hanging at his side; 4 the same stance, the shoulders dropped as he breathes out, the head tilted slightly."
+  },
+  "road_man_walk": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the man (light-blue shirt, dark trousers, glasses, lanyard) walking to the right in pure side view, wearing the boy's straw hat (wide brim, red ribbon band), which is too small for him and sits perched on top of his hair, his upright tuft poking out; calm, a small smile: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot on its toes behind, the left arm forward and the right arm back; 2 down: weight sinks onto the bent right leg; 3 passing: the right leg straight under the body, the bent left leg passes it; 4 up: he rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot on its toes behind, the right arm forward and the left arm back; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg straight, the bent right leg passes it; 8 up: he rises on the left toes, the right knee swings forward. An arm always swings forward together with the opposite leg."
+  },
+  "road_refl": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 2,
+   "anchor": "bbox",
+   "prompt": "Two head-and-shoulders drawings of the young man (glasses, olive hoodie) as seen through a dark window from outside: he faces us in three-quarter view turned to the right, looking past us out into the dark, lit warmly from above: 1 wistful, lips closed, eyes still; 2 his head lowered a little, eyes cast down, sad but calm. Cut off cleanly below the shoulders."
+  },
+  "road_boy_refl": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 2,
+   "anchor": "bbox",
+   "prompt": "Two head-and-shoulders drawings of the boy wearing his straw hat (wide brim, red ribbon band), facing us in three-quarter view turned to the right, lit by a warm summer light: 1 looking straight at us with a calm, open face and a very small smile; 2 the same, the smile a little warmer, the eyes gentle. Cut off cleanly below the shoulders."
+  },
+  "road_carriage_dark": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "road_carriage",
+     "as": "the same carriage from the same spot: keep every shape where it is (window, curtain, table, thermos, oranges, benches, walls, floor) and its brushwork; change only the light as described"
+    }
+   ],
+   "prompt": "The same carriage from the same spot, now running through a tunnel: the window glass is a deep, pure black with only faint soft reflections of the carriage's lamps in it (no landscape outside, no person reflected), the carriage lit only by its own warm ceiling lamps from above: a cosy, dim amber light on the table, the thermos, the oranges and the seats, soft deep shadows, the curtain in shade."
+  },
+  "road_student_seat": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 6,
+   "anchor": "bbox",
+   "tall": 0.72,
+   "refs": [
+    {
+     "id": "road_carriage",
+     "as": "the train carriage he sits in, on the right-hand bench facing left: light him as this place is lit (warm late-afternoon light from the window ahead of him on his right side)"
+    }
+   ],
+   "prompt": "Six drawings of the young man (glasses, olive hoodie, jeans, white sneakers; no backpack) sitting on a train bench, seen exactly from the side facing left; the bench itself is not drawn. He sits upright, thighs level, knees bent, feet flat on the floor. His head is turned to his right, toward a window in the wall beyond him, so that we see his cheek, his ear and the back of his head (a lost profile). 1 tired, looking out, both hands resting on his thighs; 2 his eyes widen and he leans a little forward: he has seen something outside; 3 he leans further, his right hand rising from his thigh; 4 his right arm reaches forward and up to the height of his face, the palm flat as if pressed against the window glass (the glass is not drawn); 5 the same, his head turned further to the left following something going away, his shoulders sinking; 6 the hand slipping a little lower on the glass, his head bowed."
+  },
+  "road_grandma_wave": {
+   "kind": "strip",
+   "who": [
+    "grandma"
+   ],
+   "n": 5,
+   "rows": 1,
+   "anchor": "feet",
+   "tall": 1.18,
+   "refs": [
+    {
+     "id": "road_station",
+     "as": "the platform she stands on: light her as this place is lit (the low golden sun ahead of her and to the right, beyond the train: a warm rim of light round her, her near side in soft warm shade)"
+    }
+   ],
+   "prompt": "Five full-body drawings of the grandmother standing on the platform, seen in three-quarter view from behind her left shoulder, turned up and to the right toward a departing train, her face in profile so that her smile and her wet eyes show: 1 her right arm raised high, waving, the hand open, smiling through tears; 2 the raised hand swung the other way; 3 the arm still up, her head turned further to the right following the train, a tear on her cheek, still smiling; 4 her hand coming down; 5 her hand pressed to her chest, her head tilted, a small wistful smile."
+  },
+  "road_student_tunnel": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 5,
+   "anchor": "bbox",
+   "tall": 0.72,
+   "refs": [
+    {
+     "id": "road_carriage_dark",
+     "as": "the train carriage he sits in, in a tunnel: light him as this place is lit (warm dim lamps from above)"
+    },
+    {
+     "id": "road_student_seat",
+     "as": "the same young man sitting the same way in the same seat earlier: keep his pose, scale and design"
+    }
+   ],
+   "prompt": "Five drawings of the same young man sitting on the train bench the same way (side view facing left, the bench not drawn), at night in a tunnel, lit warm and dim from above by the carriage lamps; his head turned to his right toward the black window (a lost profile): 1 wistful, still, hands on his thighs; 2 startled: he stiffens and draws back a little, the shoulders up; 3 sad, his head dropping a little; 4 his right hand raised flat as if against the window glass at the height of his face; 5 his head bowed, the hand still raised flat."
+  },
+  "road_car_wave": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 4,
+   "rows": 1,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "road_car_bits",
+     "as": "the green train he leans out of: he is at its second window from the left, the one that is open; his head is about a third as tall as that window"
+    },
+    {
+     "id": "road_station",
+     "as": "the station in late-summer gold: light him as this place is lit (the low sun behind the train, a warm rim on his hair and shoulders)"
+    }
+   ],
+   "prompt": "Four drawings of the young man (glasses, olive hoodie) leaning out of an open train window to wave goodbye to someone on the platform below and behind him, seen from outside the train, his body in three-quarter view turned toward us and to the left, looking back and down to the left. Only what shows above the window sill is drawn: his head, his shoulders, his chest and his waving right arm; the bottom of every drawing is cut off perfectly straight and level across the middle of his chest (the sill hides the rest), his left forearm lying along that bottom edge. 1 his right arm raised high, the hand open, a big smile; 2 the arm swung the other way, laughing; 3 the arm raised again, smiling with wet eyes; 4 the arm still raised but still, the smile gone, his eyes following her."
+  },
+  "road_man_hat": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 7,
+   "rows": 1,
+   "anchor": "feet",
+   "tall": 1.06,
+   "refs": [
+    {
+     "id": "road_field_low",
+     "as": "the rice field he stands in at sunrise: light him as this place is lit (the early sun low on the left, a warm rim of light on his left side, his right side in cool soft shade)"
+    }
+   ],
+   "prompt": "Seven full-body drawings of the man (light-blue shirt with rolled sleeves, dark trousers, glasses, lanyard) standing in a rice field, in three-quarter view turned toward the left, putting on the boy's straw hat (wide brim, red ribbon band): 1 he looks down at the hat held in both hands in front of his stomach, its crown toward him, his face quiet; 2 he turns the hat in his hands to look at its red band, a slow breath; 3 he lifts the hat with both hands up over his head, his chin raised a little; 4 the hat set on his head, both hands still on the brim pressing it on; it is too small for him and perches on top of his hair, his upright tuft poking out beside it; 5 his hands lowered to his sides, the hat on, his eyes softening into a small smile; 6 the same stance, his head turned a little further to the left, looking far out over the field, smiling; 7 turning round toward the right (three-quarter view to the right), the first step of walking away to the right."
+  },
+  "road_boy_wave": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 7,
+   "anchor": "feet",
+   "tall": 1.25,
+   "refs": [
+    {
+     "id": "road_field_close",
+     "as": "the field path he stands on at sunrise: light him as this place is lit (the sun behind him: a strong warm rim of light all round him, his front in soft warm shade)"
+    }
+   ],
+   "prompt": "Seven full-body drawings of the boy, bareheaded (no hat: his tousled hair with its upright tuft), standing on a field path with the rising sun behind him: 1 seen from behind, standing still, looking ahead toward the sun, catching his breath; 2 turning back toward us over his right shoulder, three-quarter view, his face lighting up; 3 facing us, a huge open smile, arms down; 4 waving with his whole right arm high above his head, leaning into it, laughing; 5 the same arm swung over to the other side above his head, laughing; 6 both arms up high, up on his toes, laughing; 7 turned away from us again, seen in three-quarter view from behind, starting to run off toward the sun."
+  },
+  "road_boy_stairs": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 6,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "road_overpass_run",
+     "as": "the footbridge stair he runs down at night after rain: keep its scale in mind (each step about as high as his shin is long)"
+    }
+   ],
+   "prompt": "Six full-body drawings of the boy, bareheaded (no hat), running DOWN a straight flight of stairs toward the right in pure side view (the stairs are not drawn), laughing, leaning back a little for balance, his arms out: one complete cycle of bounding down two steps: 1 the right foot lands on a step, the knee bending to take the drop, the left leg trailing behind and above; 2 the body drops low over the bent right leg; 3 the left leg swings forward and down past it, the left foot reaching down; 4 the left foot lands one step lower, the knee bending, the right leg trailing above; 5 the body drops low over the bent left leg; 6 the right leg swings forward and down, the right foot reaching down. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone."
+  },
+  "road_man_stairs": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 6,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "road_overpass_run",
+     "as": "the footbridge stair he runs down at night after rain"
+    },
+    {
+     "id": "road_man_run",
+     "as": "the same man running with the hat a moment earlier: keep his design, the hat and the scale"
+    }
+   ],
+   "prompt": "Six full-body drawings of the man (light-blue shirt, dark trousers, glasses, lanyard) hurrying DOWN a straight flight of stairs toward the right in pure side view (the stairs are not drawn), the boy's straw hat gripped in his right hand, his left hand reaching for a handrail that is not drawn, heavy and careful, breathing hard: one complete cycle of going down two steps: 1 the right foot lands on a step, the knee bending, the left leg trailing behind and above; 2 the body drops heavily over the bent right leg; 3 the left leg swings forward and down past it; 4 the left foot lands one step lower, the knee bending, the right leg trailing above; 5 the body drops heavily over the bent left leg; 6 the right leg swings forward and down. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone."
+  },
+  "road_far": {
+   "kind": "plate",
+   "letterbox": false,
+   "refs": [
+    {
+     "id": "anchor_road",
+     "as": "the same countryside from the same road at the same hour: keep its palette, light, brushwork, its mountains and its paddies exactly, but leave out its poles and wires"
+    }
+   ],
+   "prompt": "The same rice country seen exactly side-on from the same village road on the same early morning, as the far background of a long sideways tracking shot: a pink and gold morning sky with a few soft clouds, the low violet mountains along the horizon, a far line of trees in thin mist, then green paddies of young rice in standing water reaching toward us, the paddies divided by low grass ridges that run level across the whole width, parallel to the road, and exactly one narrow earth path between grass edges that runs straight away from us in the very middle of the picture, from the bottom edge to the far trees, narrowing in perspective. No single tree standing alone, no poles, no wires, no posts anywhere: the sky and the fields are open. Nothing at the left or right edges that would stop a copy of the picture from continuing it (no tree, no house, no sun: the sun is out of the picture, high to the left, and the light is even across the width). The bottom edge of the picture is the grassy near edge of the fields, level across the whole width."
+  },
+  "road_school_side": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "anchor_school",
+     "as": "the same school at the same hour: keep its building, colours, windows, wall, railings, pavement, light and brushwork exactly"
+    }
+   ],
+   "prompt": "The same school seen exactly side-on from the street on a clear afternoon, as the background of a long sideways tracking shot: the long three-storey white teaching building with its red stripes and rows of blue-framed windows fills the whole width of the picture and runs on past both the left and the right edges (no end of the building, no corner, no gap of sky beside it: the facade simply continues, evenly lit from the left), a strip of blue sky with a few small clouds above its roof in the top fifth; in front of it, the school wall: low concrete pillars with dark iron railings between them, a few green shrubs behind the railings; at the foot of the wall a thin line of grass, then the grey pavement of the street, level across the whole width, in the bottom quarter. No people, no signs with words, no gate, nothing that marks one place on the facade more than another."
+  },
+  "road_dawn_a": {
+   "kind": "key",
+   "composite": 3,
+   "refs": [
+    {
+     "id": "anchor_field",
+     "as": "the rice fields directly below this sky: the camera will tilt down from this sky into that picture, so this sky must have the same colours, light and brushwork as that picture's sky"
+    }
+   ],
+   "prompt": "The sky a few minutes before sunrise above the rice fields of the film's opening, looking up: a soft violet-blue sky deepening to a dusky blue at the very top, long thin clouds lit pink and gold from below lying across the lower half, a higher veil of rose cloud in the middle; keep the composite's clouds and colours, but paint them finished and soft. Only sky fills the whole picture: no ground, no trees, no hills, no horizon, no sun disc, no birds, no stars."
+  },
+  "road_dawn_b": {
+   "kind": "key",
+   "composite": 9.7,
+   "refs": [
+    {
+     "id": "anchor_field",
+     "as": "the same place from the same camera: keep its composition exactly (the ridge path, the trees, the hills, the horizon), its palette and its brushwork"
+    }
+   ],
+   "prompt": "The rice fields of the village at dawn, a moment before sunrise, in exactly the composition of the composite: the earth ridge path runs from the bottom middle of the picture straight away to the horizon between paddies of young green rice standing in shining water; a big round tree on the right, willows on the left; far violet hills; thin mist lying over the far fields; the sky pale gold at the horizon where the sun is about to rise, pink-lit clouds above. Nobody in the picture: no people, no animals, no birds in the air."
+  },
+  "road_sta_a": {
+   "kind": "key",
+   "composite": 128.4,
+   "who": [
+    "grandma",
+    "student"
+   ],
+   "prompt": "A small county-town railway station on a late-summer afternoon in low golden light. In the foreground on the left, large, the grandmother (grey hair in a bun, blue jacket with small white flowers, dark trousers) stands on the platform seen from behind over her right shoulder, turned three-quarters away from us toward the train, cut off at the hips by the bottom of the picture, her head about a quarter of the picture's height below the top: her RIGHT arm is raised high, waving, and her LEFT arm hangs down at her side; she has exactly two arms. Beyond the platform's edge a long green passenger train with a cream stripe stands on its rails, its side parallel to the picture, every wheel on the rails, its roof a little below the top of the picture; it is just starting to move to the right. In the third window from the left the young man (the university student: messy hair with its upright tuft, glasses, olive hoodie) is INSIDE the carriage: his head and shoulders fill the open window, framed by the window's frame on all sides, the carriage wall below the window hiding his chest; he waves to her with ONE hand raised just outside the window, smiling; his other hand rests on the sill inside. The composite pastes him in front of the window frame: correct that, he is inside, behind the frame. Dim seated passengers in two of the other windows. A lamp post stands on the platform at the right edge. The grandmother is much nearer to us than the train: her head is about three times as large as the young man's."
+  },
+  "road_win_a": {
+   "kind": "key",
+   "composite": 132.3,
+   "who": [
+    "student",
+    "boy"
+   ],
+   "prompt": "Inside an old green-and-cream passenger carriage, side view, late-summer afternoon light coming in: the window with its frame and cross bar fills the upper left two thirds, a small table under it with a thermos and two oranges, a curtain tied back at its left, green padded seats facing each other at both ends of the table. The young man (the university student: messy hair with its upright tuft, glasses, olive hoodie, blue jeans) sits on the right-hand seat: his bottom on the cushion, his back against the high backrest, his feet on the floor, his hands on his knees; he is turned toward the window and looks out through the glass to the left. Outside, the late-summer country under a big sky with white clouds: green rice paddies, a line of trees and the grey roofs of a village in the distance; far out in the rice, on a raised earth ridge between two paddies, the boy (eight years old, straw hat, yellow T-shirt, navy shorts) runs to the LEFT with one hand holding his hat on his head, small (about a tenth of the picture's height), a soft warm glow of his own around him. Correct the composite: remove the grey vertical streak in the window (there is no pole), and put the boy on the ridge in the view, small and far."
+  },
+  "road_tun_a": {
+   "kind": "key",
+   "composite": 137.4,
+   "who": [
+    "student",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "road_win_a",
+     "as": "the same carriage and the same young man a few seconds earlier, in daylight: keep the carriage, the seat, the table and him exactly"
+    }
+   ],
+   "prompt": "The same carriage inside a dark tunnel: the window is black glass; the carriage is lit only by a dim warm ceiling lamp. The young man sits on the right-hand seat as before, his bottom on the cushion, his back to the backrest, turned toward the window, looking into the black glass. In the glass, level with his face, a faint translucent reflection of a face looks back at him, but it is not his own: it is the boy (eight years old, straw hat, yellow T-shirt), seen from the chest up, with a soft warm glow of his own, smiling a little. Correct the composite: remove the blurred blob of light at the top left of the glass (the glass is black, with only the faint reflections of the carriage and of the boy's face)."
+  },
+  "road_op_a": {
+   "kind": "key",
+   "composite": 278.3,
+   "who": [
+    "boy",
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "road_overpass_run",
+     "as": "the same footbridge: keep its design, its stair, its lamps, its light and palette"
+    }
+   ],
+   "prompt": "A city footbridge at night just after rain, seen from the side and a little below, framed a little closer than the composite: the bridge deck with its glass parapet and tall street lamps runs across the right part of the picture; at the left a long straight stair with a handrail comes down toward the lower left to the wet pavement; dark towers with grids of lit windows behind under a deep blue sky; the wet deck shines; cool blue light, warm pools under the lamps. On the deck, behind the glass parapet: the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card) stands at the right, holding the boy's woven straw hat (wide brim, red band) by its brim in his right hand in front of his chest, looking at the boy; the boy (eight years old, BAREHEADED: his tousled dark-brown hair with its upright tuft, faded yellow T-shirt, navy shorts, brown sandals), two paces to his left, has just turned away from him and launches into a run to the LEFT toward the top of the stair, laughing, his left leg striding forward, his arms pumping, a soft warm glow of his own around him that makes him stand out in the blue night. Both have their feet on the deck. They are about twice as large as in the composite: the man is about a third of the picture's height, the boy about three quarters of the man's height."
+  },
+  "road_sta_b": {
+   "kind": "key",
+   "edit": "road_sta_a",
+   "who": [
+    "grandma"
+   ],
+   "prompt": "About four seconds later: the train has gone, driven out of the picture to the right along its rails. The track lies empty and level across the picture, and beyond it the far side of the line shows in the same golden light: a low embankment with grass, a few small trees and a wire fence, fields and the low sun's haze, under the same sky. The grandmother stands exactly where she stood, the same size and place, seen from behind over her right shoulder as before: her right arm has come down and her right hand rests on her chest; her left arm hangs at her side; her head is turned a little to the right, looking after the train. The lamp post stays where it is."
+  },
+  "road_op_b": {
+   "kind": "key",
+   "who": [
+    "boy",
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "road_op_a",
+     "as": "the same place and the same two people three seconds earlier, seen wider: keep the place, the night light, their faces, clothes, the hat and the style exactly"
+    }
+   ],
+   "prompt": "The same footbridge at night after rain, closer: at the foot of its stair, on the wet pavement of the street under the bridge. The stair comes down from the upper right behind them to the pavement; street lamps make warm pools on the wet ground; the blue towers with lit windows behind; streaks of car light reflected in the wet road beyond. the boy (eight years old, BAREHEADED: his tousled dark-brown hair with its upright tuft, faded yellow T-shirt, navy shorts, brown sandals) and the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card), having just come down the stair, run along the pavement. Seen exactly from the side, the camera at the runners' hip height, tracking along with them. Both run to the LEFT in pure side view, in mid-stride: the boy in front, his body at about two fifths of the picture's width from the left, laughing with joy, arms pumping, a soft warm glow of his own around him; about a fifth of the picture's width behind him (to his right) the man runs heavily, leaning forward, mouth open, breathing hard, holding the straw hat by its brim in his swinging right hand. The man is about 45% of the picture's height tall, the boy about a third of the picture's height; the feet of both are on the same ground line, at about four fifths of the picture's height from the top, each with one foot on the ground or just lifting from it. No rain in the air."
+  },
+  "road_win_b": {
+   "kind": "key",
+   "edit": "road_win_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "About five seconds later. The young man has leaned to the window and laid his left hand flat on the glass at its right end, his face close to the glass, looking out, quiet, his mouth closed; he still sits on the seat, his feet on the floor, his right hand on his knee. Outside, the view has changed: the boy is gone, and a steep grassy cutting slope close beside the train fills the lower two thirds of the window (sunlit grass and a few low bushes), the sky only in the top of the window. The carriage is unchanged."
+  },
+  "road_gk_a": {
+   "kind": "key",
+   "composite": 281.9,
+   "who": [
+    "boy",
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "road_ginkgo_side",
+     "as": "the same ginkgo avenue: keep its trees, its gold, its light and its brushwork"
+    },
+    {
+     "id": "road_op_b",
+     "as": "the same two people running in the same framing a moment earlier in another place: keep their faces, clothes, the hat, their sizes and places in the picture, and the style exactly; only the place and its light are new"
+    }
+   ],
+   "prompt": "A campus avenue of tall old ginkgo trees in late autumn at dusk, seen exactly from the side across its paved path: the path runs level across the whole picture in its lower part, carpeted with fallen golden leaves; thick dark ginkgo trunks stand behind it at irregular intervals, their golden crowns filling the top of the picture; pale old campus buildings with a few lit windows show between them; the low rosy-gold sun from the right throws long shadows of the trunks across the path. On the path, the boy (eight years old, BAREHEADED: his tousled dark-brown hair with its upright tuft, faded yellow T-shirt, navy shorts, brown sandals) and the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card), lit by the golden dusk light. Seen exactly from the side, the camera at the runners' hip height, tracking along with them. Both run to the LEFT in pure side view, in mid-stride: the boy in front, his body at about two fifths of the picture's width from the left, laughing with joy, arms pumping, a soft warm glow of his own around him; about a fifth of the picture's width behind him (to his right) the man runs heavily, leaning forward, mouth open, breathing hard, holding the straw hat by its brim in his swinging right hand. The man is about 45% of the picture's height tall, the boy about a third of the picture's height; the feet of both are on the same ground line, at about four fifths of the picture's height from the top, each with one foot on the ground or just lifting from it. No leaves in the air."
+  },
+  "road_sc_a": {
+   "kind": "key",
+   "composite": 284.2,
+   "who": [
+    "boy",
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "road_school_side",
+     "as": "the same school: keep its building, its wall, its light and its brushwork"
+    },
+    {
+     "id": "road_op_b",
+     "as": "the same two people running in the same framing a moment earlier in another place: keep their faces, clothes, the hat, their sizes and places in the picture, and the style exactly; only the place and its light are new"
+    }
+   ],
+   "prompt": "A county-town school seen from the side across the street on a bright, clear afternoon: the pavement runs level across the whole picture in its lower part; beyond it a low wall with railings, and behind that the long school building with rows of windows, some open, under a pale blue sky; soft afternoon light from the left. On the pavement, the boy (eight years old, BAREHEADED: his tousled dark-brown hair with its upright tuft, faded yellow T-shirt, navy shorts, brown sandals) and the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card), lit by the afternoon light. Seen exactly from the side, the camera at the runners' hip height, tracking along with them. Both run to the LEFT in pure side view, in mid-stride: the boy in front, his body at about two fifths of the picture's width from the left, laughing with joy, arms pumping, a soft warm glow of his own around him; about a fifth of the picture's width behind him (to his right) the man runs heavily, leaning forward, mouth open, breathing hard, holding the straw hat by its brim in his swinging right hand. The man is about 45% of the picture's height tall, the boy about a third of the picture's height; the feet of both are on the same ground line, at about four fifths of the picture's height from the top, each with one foot on the ground or just lifting from it. Remove every paper in the air: nothing flies in the sky or around the building."
+  },
+  "road_vr_a": {
+   "kind": "key",
+   "composite": 286.5,
+   "who": [
+    "boy",
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "anchor_road",
+     "as": "the same village road: keep its look, its light and its brushwork"
+    },
+    {
+     "id": "road_op_b",
+     "as": "the same two people running in the same framing a moment earlier in another place: keep their faces, clothes, the hat, their sizes and places in the picture, and the style exactly; only the place and its light are new"
+    }
+   ],
+   "prompt": "The village road in the early morning, seen exactly from the side: a pale earth road runs level across the whole picture in its lower part, with a grass verge at its far edge; beyond it wide paddies of young green rice standing in shining water stretch away to far violet hills, and every so often a narrow raised earth ridge path leaves the road and runs straight away into the paddies; a grey concrete utility pole stands at the road's far edge at the right; soft pink-gold morning light, the sun low at the left; thin mist over the far fields. On the road, the boy (eight years old, BAREHEADED: his tousled dark-brown hair with its upright tuft, faded yellow T-shirt, navy shorts, brown sandals) and the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card), lit by the morning light. Seen exactly from the side, the camera at the runners' hip height, tracking along with them. Both run to the LEFT in pure side view, in mid-stride: the boy in front, his body at about two fifths of the picture's width from the left, laughing with joy, arms pumping, a soft warm glow of his own around him; about a fifth of the picture's width behind him (to his right) the man runs heavily, leaning forward, mouth open, breathing hard, holding the straw hat by its brim in his swinging right hand. The man is about 45% of the picture's height tall, the boy about a third of the picture's height; the feet of both are on the same ground line, at about four fifths of the picture's height from the top, each with one foot on the ground or just lifting from it."
+  },
+  "road_tun_m": {
+   "kind": "key",
+   "edit": "road_tun_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "Three seconds later. The face in the black glass is now his own reflection: the young man's face with its glasses and tufted hair, dim and translucent, level with his face; the boy's reflection is gone. He has leaned toward the window and laid his left hand flat on the glass, at the right part of the window, his face turned to the glass, quiet, his mouth closed; he still sits on the seat, his right hand on his knee."
+  },
+  "road_gk_b": {
+   "kind": "key",
+   "who": [
+    "boy",
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "road_gk_a",
+     "as": "the same ginkgo avenue and the same two people a few seconds earlier: keep their faces, clothes, the hat, their sizes and their places in the picture, the light and the style exactly"
+    }
+   ],
+   "prompt": "A few seconds later in the same tracking shot: the camera has travelled to the left along with the two runners, so the avenue of ginkgo trees and campus buildings behind them has slid past to the right and other parts of it are in view now (the same kind of place, the same light, the same ground line). The two are at the same places in the picture and the same sizes as in the attached earlier frame, still running to the LEFT in pure side view, in another phase of their stride: the boy with his left foot striking the ground in front of him and his right arm forward; the man with his right foot pushing off behind him and his left arm forward, the hat swinging in his right hand. No leaves in the air."
+  },
+  "road_sc_b": {
+   "kind": "key",
+   "who": [
+    "boy",
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "road_sc_a",
+     "as": "the same school street and the same two people a few seconds earlier: keep their faces, clothes, the hat, their sizes and their places in the picture, the light and the style exactly"
+    }
+   ],
+   "prompt": "A few seconds later in the same tracking shot: the camera has travelled to the left along with the two runners, so the school's wall and building behind them has slid past to the right and other parts of it are in view now (the same kind of place, the same light, the same ground line). The two are at the same places in the picture and the same sizes as in the attached earlier frame, still running to the LEFT in pure side view, in another phase of their stride: the boy with his left foot striking the ground in front of him and his right arm forward; the man with his right foot pushing off behind him and his left arm forward, the hat swinging in his right hand. Nothing in the air."
+  },
+  "road_match": {
+   "kind": "key",
+   "who": [
+    "boy",
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "road_vr_a",
+     "as": "the same village road and the same two people a few seconds earlier: keep their faces, clothes, the hat, their sizes and their places in the picture, the light and the style exactly"
+    }
+   ],
+   "prompt": "A few seconds later in the same tracking shot: the camera has travelled to the left along with the two runners, so the rice field with its ridge paths and poles behind them has slid past to the right and other parts of it are in view now (the same kind of place, the same light, the same ground line). The two are at the same places in the picture and the same sizes as in the attached earlier frame, still running to the LEFT in pure side view, in another phase of their stride: the boy with his left foot striking the ground in front of him and his right arm forward; the man with his right foot pushing off behind him and his left arm forward, the hat swinging in his right hand. A narrow raised earth ridge path leaves the road just ahead of the boy, a little to his left (at about a fifth of the picture's width from the left edge), and runs straight away into the paddies toward the far hills. No utility pole in this frame."
+  },
+  "road_tun_b": {
+   "kind": "key",
+   "edit": "road_tun_m",
+   "who": [
+    "student"
+   ],
+   "prompt": "About seven seconds later, the end of the tunnel: bright white-gold daylight floods in through the window; the glass is a pale glowing white, the light pours over the table, the seat and him and washes the carriage paler. He still sits with his left hand flat on the glass, but his head is bowed and his eyes are lowered. The reflection is gone in the light."
+  },
+  "road_q_a": {
+   "kind": "key",
+   "composite": 297.6,
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "road_dawn_b",
+     "as": "the same field: keep its place, trees, hills, palette and brushwork; it is now just after sunrise"
+    },
+    {
+     "id": "road_match",
+     "as": "the same man and boy a few seconds earlier: keep their faces, clothes and the hat exactly"
+    }
+   ],
+   "prompt": "The rice field just after sunrise, seen low from behind the man: the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card) stands in the left part of the picture on the grass at the foot of the ridge path, seen from behind, cut off at the thighs by the bottom edge, his head about a quarter of the picture's height below the top; he stands upright, breathing hard, his shoulders raised, the boy's woven straw hat (wide brim, red band) hanging from his right hand at his side; he looks down the ridge path, which runs from the bottom middle of the picture straight away into the paddies toward the low sun. Far down that path, small (about a twentieth of the picture's height), the boy runs away from us, bareheaded, yellow T-shirt, with a soft warm glow of his own. young green rice standing in shining water, thin mist over the far fields, the big round tree on the right and the willows on the left, the far violet hills; the sun just above the far hills."
+  },
+  "road_r_a": {
+   "kind": "key",
+   "composite": 303.4,
+   "who": [
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "road_dawn_b",
+     "as": "the same place from the same camera: keep its composition, trees, hills, path, palette and brushwork exactly; only the sun has risen a little"
+    }
+   ],
+   "prompt": "The field of the film's opening just after sunrise, exactly the composition of the attached painting: the earth ridge path runs from the bottom middle of the picture straight away toward the horizon; young green rice standing in shining water, thin mist over the far fields, the big round tree on the right and the willows on the left, the far violet hills; the sun has just risen above the far hills, warm gold light on the water. On the ridge path, about a third of the way from the bottom to the horizon, the boy (eight years old, BAREHEADED: his tousled dark-brown hair with its upright tuft, faded yellow T-shirt, navy shorts, brown sandals) runs away from us toward the sun, seen from behind, small (about a twelfth of the picture's height), a soft warm glow of his own around him. Nobody else in the picture, nothing in the air."
+  },
+  "road_s_a": {
+   "kind": "key",
+   "composite": 305.5,
+   "who": [
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "road_r_a",
+     "as": "the same place and boy a moment earlier, seen from further away: keep the boy, the light and the style"
+    }
+   ],
+   "prompt": "Closer, against the rising sun: the narrow earth ridge path comes from the bottom of the picture straight away toward the far hills; the boy (eight years old, BAREHEADED: his tousled dark-brown hair with its upright tuft, faded yellow T-shirt, navy shorts, brown sandals) stands still on it in the middle of the picture, his feet on the path at about four fifths of the way down the picture, about a quarter of the picture's height tall, seen from behind with his back to us, his arms at his sides, looking toward the sun; the low sun stands just above the far hills a little to the right of him, rim light gold on his hair and shoulders, a soft warm glow around him; young green rice in shining water on both sides, thin mist. Nothing in the air."
+  },
+  "road_u_a": {
+   "kind": "key",
+   "composite": 314.6,
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "road_q_a",
+     "as": "the same man in the same morning a little earlier: keep his face, clothes, the hat and the light"
+    }
+   ],
+   "prompt": "Low in the rice field in the morning: the sky fills the upper two thirds of the picture, clear and plain (soft blue, a few thin clouds only near the horizon). the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card) stands in the left third of the picture, in young rice that hides him below the knees; his head's top is at about 38% of the picture's height from the top and he is seen from the knees up; three-quarter view, turned toward the right; he holds the boy's woven straw hat (wide brim, red band) in both hands in front of his chest and looks down at it, quiet. The low sun is behind him at the left, a warm rim light on his hair and shoulders. Far away on the right the grey roofs of the village small on the horizon. Nothing in the air."
+  },
+  "road_r_b": {
+   "kind": "key",
+   "edit": "road_r_a",
+   "who": [
+    "boy"
+   ],
+   "prompt": "A second and a half later: the boy has run a little further along the path (a little smaller, a little higher in the picture) and has stopped: he stands still on the path, his back to us, his feet together on the path, his arms at his sides, looking toward the sun."
+  },
+  "road_p_m": {
+   "kind": "key",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "road_match",
+     "as": "the same village road and the same two people three seconds earlier, while the camera was still tracking: keep the place, the light, the style, their faces, clothes and the hat exactly"
+    }
+   ],
+   "prompt": "The same village road in the early morning, seen exactly from the side, the camera now at rest: the pale earth road runs level across the lower part of the picture; beyond it the paddies of young green rice in shining water stretch away to the far violet hills under a pink-lit morning sky; a narrow raised earth ridge path leaves the far edge of the road at about the middle of the picture and runs straight away into the paddies toward the hills. the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card) has stopped on the road just to the right of the path's foot, at about three fifths of the picture's width, the same size as in the attached frame (about half the picture's height): he is bent forward with both hands on his knees, out of breath, his shoulders heaving, the straw hat held against his right knee; his head is lifted and turned to look along the path. Far out along the ridge path, about a third of the way to the hills, the boy (bareheaded, yellow T-shirt, navy shorts) runs away from us into the paddies, seen from behind, small (about a twelfth of the picture's height), a soft warm glow of his own around him. Nothing in the air."
+  },
+  "road_u_m": {
+   "kind": "key",
+   "edit": "road_u_a",
+   "who": [
+    "man"
+   ],
+   "prompt": "Five seconds later. He has put the straw hat on: it sits on his head a little too small for him, perched high on his hair. His hands have come down and hang at his sides. He looks ahead to the right over the field with a small, quiet smile. He stands at exactly the same spot, the same size, his legs in the rice as before."
+  },
+  "road_q_b": {
+   "kind": "key",
+   "edit": "road_q_a",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "prompt": "Six seconds later: the boy has run on along the path toward the sun and is now about twice as far away, at about a third of the way from the bottom of the picture to the horizon, smaller, still running away from us, bareheaded, with a soft warm glow of his own. The man has not moved from his spot: the same stance, the same place, his feet where they were, the hat hanging from his right hand; he has straightened a little more and his shoulders have dropped."
+  },
+  "road_s_b": {
+   "kind": "key",
+   "edit": "road_s_a",
+   "who": [
+    "boy"
+   ],
+   "prompt": "Four seconds later: the boy stands on exactly the same spot of the path, the same size, again with his back to us, bareheaded; he leans a little forward toward the sun, his weight on his front foot, his arms bent, just about to run."
+  },
+  "road_p_b": {
+   "kind": "key",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "road_p_m",
+     "as": "the same shot five seconds earlier: keep the place, the light, the style, the man's face, clothes and the hat exactly"
+    }
+   ],
+   "prompt": "The same village road a few seconds later; the camera has eased back a little, so that the man, now standing upright, fits in the picture with room above his head: the top of his head at about 20% of the picture's height from the top and his feet at about 80%. The pale earth road runs level across the lower part of the picture; beyond it the paddies of young green rice in shining water stretch away to the far violet hills under the pink-lit morning sky; the narrow ridge path leaves the far edge of the road a little left of the middle of the picture and runs straight away into the paddies. the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card) stands upright on the road just to the right of the path's foot, on the same spot as before, his feet planted, breathing, the straw hat hanging from his right hand at his side; his body is turned three-quarters toward the path and he looks along it into the distance after the boy. The boy is far out on the ridge path, near the far end of the paddies, very small (about a thirtieth of the picture's height), still running away, a tiny warm glow around him. Nothing in the air."
+  },
+  "road_u_b": {
+   "kind": "key",
+   "edit": "road_u_m",
+   "who": [
+    "man"
+   ],
+   "prompt": "Five seconds later: he has turned to the right and is walking away to the right through the rice, seen from the side, in mid-step, the hat on his head; he is now at about three fifths of the picture's width, the same size as before, the rice hiding his legs below the knees. Nothing else changes."
+  },
+  "road_t_b": {
+   "kind": "key",
+   "edit": "road_r_b",
+   "prompt": "A few seconds later: the boy is gone. The ridge path lies empty where he stood, all the way to the horizon; the low sun's gold light lies brighter along the path and on the water. Nothing else changes; nobody in the picture, nothing in the air."
+  },
+  "road_v_a": {
+   "kind": "key",
+   "edit": "road_t_b",
+   "who": [
+    "man"
+   ],
+   "prompt": "Later the same morning. On the near earth ridge that crosses the paddies from side to side about a quarter of the way from the bottom of the picture to the horizon (the cross ridge just above the bottom paddies, left of the path), the man (light-blue shirt, dark trousers, the boy's straw hat on his head) walks to the right along it, seen from the side, in mid-step, small: about a tenth of the picture's height, at about a third of the picture's width from the left. Far off at the right, a thin column of chimney smoke rises from the village roofs behind the big tree. Nothing else changes."
+  },
+  "road_v_m": {
+   "kind": "key",
+   "edit": "road_v_a",
+   "who": [
+    "man"
+   ],
+   "prompt": "Four seconds later: the man has walked on to the right along the same cross ridge and is now crossing the foot of the middle path, at about half the picture's width, the same size, seen from the side in mid-step, the hat on his head. The chimney smoke has risen a little further. Nothing else changes."
+  },
+  "road_v_b": {
+   "kind": "key",
+   "refs": [
+    {
+     "id": "road_v_a",
+     "as": "the field directly below this sky: the camera tilts up from that picture into this one, so the bottom edge of this picture must continue the top of that picture's sky in colour, light, clouds and brushwork"
+    },
+    {
+     "id": "road_dawn_a",
+     "as": "the sky that opened the film, seen the same way: paint this sky in the same manner, but in the warmer, brighter light of the risen sun"
+    }
+   ],
+   "prompt": "The sky above the rice field of the first attached picture, a little after sunrise: the camera has tilted up from the field until only sky fills the picture. The bottom of this picture continues the top of that picture's sky (soft blue with pink and gold lit clouds); going up, the sky clears to a soft, deeper morning blue at the very top, with a few long thin clouds lit pink and gold. Only sky: no ground, no trees, no hills, no horizon, no sun disc, no birds."
+  }
+ }
+}

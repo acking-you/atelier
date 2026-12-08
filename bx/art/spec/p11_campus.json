@@ -1,0 +1,451 @@
+{
+ "assets": {
+  "gate_bg": {
+   "kind": "key",
+   "edit": "cam_d_b",
+   "who": [],
+   "prompt": "The same picture without the people who walk on the drive and on the pavement: the young man with his suitcase is gone, and so are the walkers further up the drive, and their shadows. The two volunteers at the red tents stay as they are. The pavement and the drive continue where the walkers were. Everything else exactly as it is."
+  },
+  "dorm_bg": {
+   "kind": "key",
+   "edit": "cam_g_a",
+   "who": [],
+   "prompt": "The same picture without the three friends and without the low table, the stools, the pot and everything on the table: the dormitory's floor continues there, empty, in the same warm light. The bunk beds, the desks, the window, the string of lights and everything else exactly as they are. Nobody is in the picture."
+  },
+  "phone_down": {
+   "kind": "key",
+   "edit": "cam_g2_a",
+   "who": [],
+   "prompt": "The same picture a moment later: the telephone lies FACE DOWN on the table at exactly the same place (we see only its plain dark back), and the hand and the sleeve at the lower right are gone from the picture: the table continues there. Everything else exactly as it is."
+  },
+  "rain_bg": {
+   "kind": "key",
+   "edit": "cam_j_a",
+   "who": [],
+   "prompt": "The same picture without the girl under the umbrella and without her reflection: the wet avenue continues where she walked. The young man stands exactly where he stands, exactly as he is. Everything else exactly as it is."
+  },
+  "grad_bg": {
+   "kind": "key",
+   "edit": "cty_huddle_a",
+   "who": [],
+   "prompt": "The same picture without the three friends in their gowns: the sunlit lawn with the dappled shade of the leaves continues where they stood. The hall, the trees and the small far people on the lawn stay exactly as they are."
+  },
+  "part_bg": {
+   "kind": "key",
+   "edit": "cty_part_b",
+   "who": [],
+   "prompt": "The same picture without the young man and his suitcase, without the bus at the left edge and without the man at the bus stop: the empty street outside the gate at sunset. The pavement, the road, the shelter, the gate pillars, the railings and the trees continue where they were. Nobody and no vehicle is in the picture."
+  },
+  "steps_bg": {
+   "kind": "key",
+   "edit": "cty_steps_a",
+   "who": [],
+   "prompt": "The same picture without the young man, without his suitcase and without their shadow: the empty steps go down to the lit concourse. Everything else exactly as it is. Nobody is in the picture."
+  },
+  "uni_in16": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_d_b",
+     "as": "how he walks in through the university's gate: keep his looks, his backpack and his suitcase, and this light (bright morning sun from the upper right)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the young man (olive hoodie, a dark-grey backpack on both shoulders, blue jeans, white sneakers) walking straight away from us, seen exactly from behind, pulling a small dark-green wheeled suitcase along at his right side by its long handle: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the last leading back into the first. Drawings 1 to 8 are the step on the left foot, 9 to 16 the same step on the right foot; the sole of the lifted shoe shows behind. The suitcase rolls beside him, its wheels on the ground line, at the same place in every drawing. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "ride16_t": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_e2_b",
+     "as": "the three of them riding under the ginkgos: keep each one's looks, clothes and bicycle exactly, and this light (warm low autumn sun from the right)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the young man (messy hair with its upright tuft, glasses, olive hoodie, blue jeans, white sneakers; no backpack) riding a light-blue bicycle to the RIGHT, seen exactly from the side, the whole bicycle with both wheels in every drawing: the sixteen successive drawings of ONE full turn of the pedals for smooth hand-drawn animation, each only a small step on from the one before, the last leading back into the first. He sits in the saddle, his hands on the handlebar, his legs pedalling: drawings 1 to 8 the near foot goes over the top and down, 9 to 16 it comes up behind while the far foot goes down. His upper body rocks very little; he looks ahead and laughs. The wheels' lowest points lie on one level line; the bicycle stays in the same place in every drawing. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "ride16_a": {
+   "kind": "strip",
+   "who": [
+    "mates"
+   ],
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_e2_b",
+     "as": "the three of them riding under the ginkgos: keep each one's looks, clothes and bicycle exactly, and this light (warm low autumn sun from the right)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the tall roommate (long dark wavy hair, rust-red hoodie, dark trousers, a black guitar case on his back) riding a black bicycle to the RIGHT, seen exactly from the side, the whole bicycle with both wheels in every drawing: the sixteen successive drawings of ONE full turn of the pedals for smooth hand-drawn animation, each only a small step on from the one before, the last leading back into the first. He sits in the saddle, his hands on the handlebar, his legs pedalling: drawings 1 to 8 the near foot goes over the top and down, 9 to 16 it comes up behind while the far foot goes down. His upper body rocks very little; he looks ahead and laughs. The wheels' lowest points lie on one level line; the bicycle stays in the same place in every drawing. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "ride16_b": {
+   "kind": "strip",
+   "who": [
+    "mates"
+   ],
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_e2_b",
+     "as": "the three of them riding under the ginkgos: keep each one's looks, clothes and bicycle exactly, and this light (warm low autumn sun from the right)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the small roommate (round glasses, short dark hair, a navy-and-white striped sweater, tan trousers) riding a red bicycle with a wicker basket in front to the RIGHT, seen exactly from the side, the whole bicycle with both wheels in every drawing: the sixteen successive drawings of ONE full turn of the pedals for smooth hand-drawn animation, each only a small step on from the one before, the last leading back into the first. He sits in the saddle, his hands on the handlebar, his legs pedalling: drawings 1 to 8 the near foot goes over the top and down, 9 to 16 it comes up behind while the far foot goes down. His upper body rocks very little; he looks ahead and laughs. The wheels' lowest points lie on one level line; the bicycle stays in the same place in every drawing. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "dorm_laugh16": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 16,
+   "rows": 4,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "cam_g_a",
+     "as": "the three of them at their hotpot in the dormitory: keep each one's looks, clothes and place, the low table with the pot and the bowls, and this light (a warm lamp from the upper left, night)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the three friends sitting on low stools round a low wooden table with a steaming red hotpot, bowls and cans on it, seen from the front exactly as in the reference, the whole group with the table and the stools complete in every drawing: on the left the tall roommate (long dark wavy hair, rust-red hoodie) playing an acoustic guitar, in the middle behind the table the young man (glasses, olive hoodie), on the right the small roommate (round glasses, striped sweater) with a bowl and chopsticks. the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the last leading back into the first: the tall one strums (his right hand goes down over the strings and up again, twice) and sings with his head back; the young man laughs, rocking forward and back once, his hands on his knees; the small one lifts a morsel from his bowl with his chopsticks and lowers it again, laughing. Each stays in his own place; the table, the pot and the stools are exactly the same in every drawing. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "rain_girl16": {
+   "kind": "strip",
+   "who": [
+    "girl"
+   ],
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_j_a",
+     "as": "the rainy avenue she walks away along, and how she looks there, small, under her umbrella: light her as there (grey rain light, cool and soft)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the girl (dark bob, cream cardigan, light-blue dress, white socks, brown shoes) walking straight away from us in the rain, seen exactly from behind, holding an open dark-blue umbrella upright over her head with her right hand (we see the back of her head and her shoulders under the umbrella's rim): the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the last leading back into the first. Small, quick steps; she does not look back; the umbrella is the same in every drawing. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "grad_pose16": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 16,
+   "rows": 4,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "cty_huddle_a",
+     "as": "the three of them on graduation day: keep each one's face, hair and gown exactly, and this light (bright early-summer sun from the upper left, dappled by leaves)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the three friends in their graduation gowns (long dark brown-black gowns with a red V-shaped stole, each with a black mortarboard cap with a red tassel): on the left the tall roommate (long dark wavy hair), in the middle the young man (messy hair with its upright tuft, glasses), on the right the small roommate (round glasses, short dark hair), standing side by side for a photograph, seen from the front, from the knees up, their arms round one another's shoulders, the caps on their heads: the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the last leading back into the first. They laugh at the camera and sway together a little to one side and back; the tall one throws his head back with a laugh once; the small one bobs up on his toes once. Their feet (below the drawing) do not move: the group stays in the same place in every drawing; the bottom of every drawing is cut off perfectly straight and level at their knees. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "grad_throw16": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 16,
+   "rows": 4,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "cty_huddle_a",
+     "as": "the three of them on graduation day: keep each one's face, hair and gown exactly, and this light (bright early-summer sun from the upper left, dappled by leaves)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the three friends in their graduation gowns (long dark brown-black gowns with a red V-shaped stole, each with a black mortarboard cap with a red tassel): on the left the tall roommate (long dark wavy hair), in the middle the young man (messy hair with its upright tuft, glasses), on the right the small roommate (round glasses, short dark hair), standing side by side, seen from the front, from the knees up: ONE action in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 to 3: their arms come down from one another's shoulders and each takes his cap off by its edge with his right hand. 4 to 7: they bend their knees and swing the caps down low, grinning at one another. 8 to 10: they spring up and fling the caps straight up with all their strength; in drawing 10 the caps have just left their hands. 11 to 16: no caps are drawn any more (they are added later); their right arms stay stretched up, their heads go back, they watch the caps and laugh, and settle a little. The group stays in the same place in every drawing; the bottom of every drawing is cut off perfectly straight and level at their knees. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "grad_hug16": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 16,
+   "rows": 4,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "cty_huddle_a",
+     "as": "the three of them on graduation day: keep each one's face, hair and gown exactly, and this light (bright early-summer sun from the upper left, dappled by leaves)"
+    },
+    {
+     "id": "cty_huddle_b",
+     "as": "how they stand at the end of this action, close together (but nobody's hand lies on anybody's head)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the three friends in their graduation gowns (long dark brown-black gowns with a red V-shaped stole, bareheaded): on the left the tall roommate (long dark wavy hair), in the middle the young man (messy hair with its upright tuft, glasses), on the right the small roommate (round glasses, short dark hair), seen from the front, from the knees up: ONE slow action in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 to 4: they stand side by side with their right arms still up from a throw; the arms come down and they turn to one another. 5 to 10: the tall one puts his arms round the shoulders of the other two and draws them in; the three come close, their arms round one another's backs and shoulders. 11 to 16: they stand close together, their heads leaning together, eyes closed, smiling; almost still, only a breath. The group stays in the same place in every drawing; the bottom of every drawing is cut off perfectly straight and level at their knees. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "cap_tumble16": {
+   "kind": "prop",
+   "n": 16,
+   "rows": 2,
+   "prompt": "Sixteen drawings of ONE black mortarboard graduation cap with a red tassel tumbling through the air, for hand-drawn animation: the sixteen successive drawings of one slow tumble, each only a small step on from the one before, the sixteenth leading back into the first: seen from below with its square board flat and wide, tilting, turning edge-on to a thin sliver, showing its top, and back; the tassel swings after it. All sixteen about the same size."
+  },
+  "part_back": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 1,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cty_part_b",
+     "as": "how he stands at the kerb and waves after them: keep this very view of him (from behind, a little from his left), his backpack, and this light (low golden evening sun from the left ahead of him: a warm rim on his left side)"
+    }
+   ],
+   "prompt": "One full-body drawing of the young man (olive hoodie, a dark-grey backpack on both shoulders, blue-grey jeans, white sneakers) standing still, seen from behind and a little from his left, waving goodbye: his RIGHT arm is raised, the upper arm level with his shoulder and held away from his body to the right, the elbow bent, the forearm upright, the open hand well above and to the right of his head, with clear space between the hand and his head; his left hand rests on the long handle of a small brown wheeled suitcase standing at his left side. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms."
+  },
+  "steps_down16": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cty_steps_a",
+     "as": "the steps he goes down, and how he looks there from behind with his backpack and his suitcase: light him as there (warm evening light from behind us, the cool light of the concourse ahead)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the young man (olive hoodie, a dark-grey backpack on both shoulders, blue-grey jeans, white sneakers) walking DOWN a flight of steps away from us, seen exactly from behind, carrying a small brown suitcase in his right hand by its top handle, lifted clear of the steps (the steps are not drawn): the sixteen successive drawings of ONE complete cycle of two steps down for smooth hand-drawn animation, each only a small step on from the one before, the last leading back into the first. Drawings 1 to 8: the left foot reaches down and takes his weight, the body sinking; 9 to 16 the same with the right foot. His head is a little bowed. Natural proportions, exactly as on the model sheets; bodies with weight; no hand or arm ever crosses or touches a head or a face; everybody has exactly two arms. All at exactly the same size."
+  },
+  "fair_bg": {
+   "kind": "key",
+   "edit": "cam_k_b",
+   "who": [],
+   "prompt": "The same picture without the young man in the light-blue shirt who stands in the middle: where he stood, the grey floor of the hall and the crowd behind continue. Everybody else and everything else exactly as it is."
+  },
+  "part_taxi": {
+   "kind": "prop",
+   "who": [
+    "mates"
+   ],
+   "n": 2,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cty_part_a",
+     "as": "the yellow taxi at the kerb with the tall roommate in it: keep this very taxi (yellow, a green band along its side, a white sign on its roof) and this light (low golden evening sun)"
+    }
+   ],
+   "prompt": "Two drawings of the same yellow taxi (a green band along its side, a small white sign on its roof), seen exactly from the side, driving to the LEFT, complete with all four wheels on one level line, one above the other at exactly the same size. In its rear side window, which is wound down, the tall roommate (long dark wavy hair, rust-red hoodie) leans out, looking back to the right, and waves with one raised arm: in drawing 1 the open hand is swung to the left, in drawing 2 to the right; everything else is exactly the same in both. A driver's dim shape at the wheel."
+  },
+  "part_bus": {
+   "kind": "prop",
+   "n": 1,
+   "refs": [
+    {
+     "id": "cty_part_a",
+     "as": "the white coach at the stop: keep this very coach (white, a blue and a red band along its side, dark windows) and this light (low golden evening sun)"
+    }
+   ],
+   "prompt": "One drawing of a white long-distance coach (a blue band and a red band along its side, a row of dark windows with the dim shapes of passengers), seen exactly from the side, driving to the LEFT, complete, its wheels on one level line. In one of its windows the small roommate (round glasses, striped sweater) presses his open hand against the glass."
+  },
+  "call_dark": {
+   "kind": "key",
+   "edit": "cam_g2_a",
+   "who": [],
+   "prompt": "The same picture a moment later: the call has ended and the telephone's screen has gone dark: it is plain black glass with a faint soft reflection of the warm lamp, with no picture and no buttons on it. The telephone lies exactly where it lies; the hand and the sleeve at the lower right stay exactly as they are; everything else exactly as it is."
+  },
+  "sketch_open": {
+   "kind": "key",
+   "edit": "cam_i_a",
+   "who": [],
+   "prompt": "The same picture without the two hands and the two sleeves: nobody is in the picture. The open sketchbook lies exactly where it lies, flat on the desk, both its pages fully visible to their edges: where the hands covered the pages, the paper and the crayon drawings continue (the yellow dog on the left page; the kite and the sun over the green and yellow hills on the right page); where the sleeves were, the wooden desk continues. Everything else exactly as it is."
+  },
+  "wash_bg": {
+   "kind": "key",
+   "edit": "cam_m_a",
+   "who": [],
+   "prompt": "The same picture without the small boy in the straw hat who stands in the lit doorway seen in the mirror: the mirror shows that doorway empty, lit warm, with the corridor's floor and wall continuing. The young man bent over the sink, his reflection and everything else exactly as they are."
+  },
+  "water_bg": {
+   "kind": "key",
+   "edit": "cam_h_b",
+   "who": [],
+   "prompt": "The same picture without the reflection of the small boy in the straw hat in the water at the right: the dark water with its small ripples and the golden reflections of the lamps continues there. The two on the bench, their reflection in the water and everything else exactly as they are."
+  },
+  "walk_away16": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "anchor_ginkgo",
+     "as": "the golden avenue he walks away along, into the low sun: light him as there (the low warm sun ahead of him: a bright golden rim round his hair and shoulders, his back in soft warm shade)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the young man (messy hair with its upright tuft, olive hoodie, a dark-grey backpack on both shoulders, blue jeans, white sneakers; nothing in his hands) walking straight away from us, seen exactly from behind, at an easy unhurried pace: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the left foot, 9 to 16 the same step on the right foot; the sole of the lifted shoe shows behind; his arms swing a little at his sides. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All sixteen at exactly the same size."
+  },
+  "lake_bg": {
+   "kind": "key",
+   "edit": "cam_h_a",
+   "who": [],
+   "prompt": "The same picture without the two people on the bench and without their reflection in the water: the wooden bench stands empty exactly where it stands, the same size and shape; the dark water with the golden reflections of the lamps continues where their reflection was. The lamp post, the trees, the houses and everything else exactly as they are. Nobody is in the picture."
+  },
+  "bench_lean16": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "girl"
+   ],
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cam_h_a",
+     "as": "the two of them on the bench by the lake at night: keep this very view of them (from the front), their looks, their clothes, the white earphone wire between them, the phone in his hand, their size relative to each other and this light (the warm lamp to their left, night)"
+    },
+    {
+     "id": "cam_h_b",
+     "as": "how they sit at the end of this action: her head on his shoulder"
+    }
+   ],
+   "prompt": "Sixteen drawings of the two of them sitting side by side on a bench, seen from the front, the whole of both figures from head to shoes in every drawing; the bench is NOT drawn (they sit on nothing; it is added later): on the left the young man (glasses, olive hoodie, jeans, white sneakers) holding a phone in his lap, on the right the girl (dark bob, cream cardigan, light-blue dress, white socks, brown shoes), her hands folded in her lap, one white earphone in his ear and one in hers, the wire between them. ONE slow action in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before: 1 to 4 they sit upright, eyes closed, smiling, listening; 5 to 11 she slowly leans her head over until it rests on his shoulder; 12 to 16 her head rests on his shoulder and he tilts his head a little toward hers, both smiling, eyes closed, almost still. Their feet, their legs and their seats stay in exactly the same place in every drawing. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All at exactly the same size."
+  },
+  "fair_empty": {
+   "kind": "key",
+   "edit": "cam_k_b",
+   "who": [],
+   "prompt": "The same picture with EVERYBODY gone except the young man in the light-blue shirt who stands in the middle holding his papers: all the other people, near and far, and their bags are gone, and the hall's grey floor, the booths with their coloured boards and the far wall continue where they stood. He stays exactly as he is, exactly where he is, the same size. The hall is otherwise empty."
+  },
+  "sketch_blank": {
+   "kind": "key",
+   "edit": "sketch_open",
+   "who": [],
+   "prompt": "The same picture with both pages of the open sketchbook blank: the crayon drawings (the dog, the kite, the sun, the hills) are gone and the two pages are plain old cream paper, a little worn. Everything else exactly as it is: the book, the desk, the mug with the pencil, the cable and the books."
+  },
+  "fair_w1": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_k_b",
+     "as": "the crowded job fair these people rush through: draw them with the same proportions, the same style and the same cool, even light from the ceiling lamps; they are other people, not the young man in the light-blue shirt"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a young man in a dark navy suit and tie, short black hair, a black briefcase in his near hand, walking briskly to the RIGHT in pure side view, in a hurry, looking straight ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the other leg passes and swings forward), 9 to 16 the same step on the left foot. The arm and leg nearer the viewer in the normal colours, the far arm and leg in the darker shadow tone. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "fair_w2": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_k_b",
+     "as": "the crowded job fair these people rush through: draw them with the same proportions, the same style and the same cool, even light from the ceiling lamps; they are other people, not the young man in the light-blue shirt"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a young woman in a grey skirt suit, black hair in a ponytail, a blue folder held against her chest, walking briskly to the RIGHT in pure side view, in a hurry, looking straight ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the other leg passes and swings forward), 9 to 16 the same step on the left foot. The arm and leg nearer the viewer in the normal colours, the far arm and leg in the darker shadow tone. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "fair_w3": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_k_b",
+     "as": "the crowded job fair these people rush through: draw them with the same proportions, the same style and the same cool, even light from the ceiling lamps; they are other people, not the young man in the light-blue shirt"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a young man in a charcoal suit with black-rimmed glasses and neat side-parted hair, a phone held at his ear with his far hand, walking briskly to the RIGHT in pure side view, in a hurry, looking straight ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the other leg passes and swings forward), 9 to 16 the same step on the left foot. The arm and leg nearer the viewer in the normal colours, the far arm and leg in the darker shadow tone. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "fair_w4": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_k_b",
+     "as": "the crowded job fair these people rush through: draw them with the same proportions, the same style and the same cool, even light from the ceiling lamps; they are other people, not the young man in the light-blue shirt"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a young woman in a navy trouser suit with a short bob, a black shoulder bag on her near shoulder, quick small steps, walking briskly to the RIGHT in pure side view, in a hurry, looking straight ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the other leg passes and swings forward), 9 to 16 the same step on the left foot. The arm and leg nearer the viewer in the normal colours, the far arm and leg in the darker shadow tone. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "fair_w5": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_k_b",
+     "as": "the crowded job fair these people rush through: draw them with the same proportions, the same style and the same cool, even light from the ceiling lamps; they are other people, not the young man in the light-blue shirt"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a tall young man in a light-grey suit with curly brown hair, a thick stack of printed papers in his near hand, walking briskly to the RIGHT in pure side view, in a hurry, looking straight ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the other leg passes and swings forward), 9 to 16 the same step on the left foot. The arm and leg nearer the viewer in the normal colours, the far arm and leg in the darker shadow tone. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "fair_w6": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_k_b",
+     "as": "the crowded job fair these people rush through: draw them with the same proportions, the same style and the same cool, even light from the ceiling lamps; they are other people, not the young man in the light-blue shirt"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a young man in a black suit with a buzz cut, a dark backpack on both shoulders, leaning forward, hurried, walking briskly to the RIGHT in pure side view, in a hurry, looking straight ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the other leg passes and swings forward), 9 to 16 the same step on the left foot. The arm and leg nearer the viewer in the normal colours, the far arm and leg in the darker shadow tone. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "fair_w7": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_k_b",
+     "as": "the crowded job fair these people rush through: draw them with the same proportions, the same style and the same cool, even light from the ceiling lamps; they are other people, not the young man in the light-blue shirt"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a young woman in a beige blazer, a dark skirt and low heels, long straight hair, a canvas tote bag on her near shoulder, walking briskly to the RIGHT in pure side view, in a hurry, looking straight ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the other leg passes and swings forward), 9 to 16 the same step on the left foot. The arm and leg nearer the viewer in the normal colours, the far arm and leg in the darker shadow tone. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "fair_w8": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "cam_k_b",
+     "as": "the crowded job fair these people rush through: draw them with the same proportions, the same style and the same cool, even light from the ceiling lamps; they are other people, not the young man in the light-blue shirt"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a sturdy young man in a dark-brown suit, his tie loosened, short hair, a few sheets of paper in his near hand, wiping his brow with the back of his far hand, walking briskly to the RIGHT in pure side view, in a hurry, looking straight ahead: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the right foot (the heel touches down in front, the weight comes over it, the other leg passes and swings forward), 9 to 16 the same step on the left foot. The arm and leg nearer the viewer in the normal colours, the far arm and leg in the darker shadow tone. Natural proportions, about seven heads tall, exactly the build of the people in the reference picture, NOT big-headed cartoon figures; no hand or arm ever crosses or touches a head; exactly two arms. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "fair_void": {
+   "kind": "key",
+   "edit": "fair_empty",
+   "who": [],
+   "prompt": "The same picture without the young man: the empty hall's grey floor continues where he stood, nobody is in the picture. Everything else exactly as it is: the booths, the boards, the lamps, the floor and its light."
+  },
+  "caps_bg": {
+   "kind": "key",
+   "edit": "cty_caps_b",
+   "who": [],
+   "prompt": "The same picture without the three young people in their gowns: the blue sky with its white clouds, the green leaves of the trees at both sides and the red-brick building at the lower left continue where they were. Nobody is in the picture. Everything else exactly as it is."
+  }
+ }
+}

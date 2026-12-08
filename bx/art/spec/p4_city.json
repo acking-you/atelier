@@ -1,0 +1,1006 @@
+{
+ "assets": {
+  "cty_gowns": {
+   "kind": "sheet",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "prompt": "The three university friends of the attached sheets on their graduation day, all in the same black graduation gowns: the young man with the thin black rectangular glasses and the upright tuft of hair, the tall one with shoulder-length wavy dark hair, and the small one with round wire glasses (keep each face and hair exactly). Each wears a loose black graduation gown with wide bell sleeves reaching below the knee, a hood edged in deep crimson lying over the shoulders and back, a black square mortarboard cap with a black tassel, and his own trousers and shoes below the gown (faded blue jeans and white trainers; black jeans and dark canvas shoes; khaki trousers and pale trainers); a little of his own collar shows at the neck (the olive hoodie, the rust-orange hoodie, the navy-and-white striped sweater). Top row: the three standing side by side at their true relative heights, feet on one line (the tall one tallest, the small one shortest, the hero in the middle), front view; then the same three side by side in back view. Bottom row: the three heads large, laughing, caps on; and one mortarboard cap on its own, seen from above at an angle, with its tassel."
+  },
+  "cty_grad_lawn": {
+   "kind": "plate",
+   "people": true,
+   "prompt": "A university campus on graduation day in bright June, mid-morning, seen from standing height: a wide lawn of fresh green grass fills the lower part of the picture, flat and level, with a broad pale stone path crossing it in the middle distance; behind it a stately old library building of pale stone and warm red brick with tall arched windows and a few wide steps at its door; a big leafy plane tree at the left and another at the right throw dappled shadows on the grass; a clear deep blue sky with a few white summer clouds, the sun high at the upper left. Far across the lawn, small soft groups of graduates in black gowns posing for photographs and a few parents (tiny, simply painted, half lost in the light). The near middle of the lawn is empty open grass from the left edge to the right edge: three young men will stand there in the foreground."
+  },
+  "cty_grad_sky": {
+   "kind": "plate",
+   "prompt": "Looking straight up into a bright June sky over a university campus: a deep clear blue sky with two or three big soft white clouds lit by the sun, the sun a white glare near the upper right with soft rays; along the bottom edge, seen from below in steep perspective, the tops of leafy green trees at the left and right and the pale stone roofline of an old building in the middle. Most of the picture is open sky."
+  },
+  "cty_part_road": {
+   "kind": "plate",
+   "prompt": "The street in front of a big city university's main gate in the late afternoon of a June day, the low sun turning everything gold, seen exactly from the side across the street at standing height: the near pavement of pale stone slabs along the bottom; a straight, empty two-lane road crossing the whole picture level from the left edge to the right edge in the lower third (its near kerb at about three quarters of the height, its far kerb at about three fifths); on the far pavement a row of tall plane trees, a simple bus-stop shelter at the left, and right of centre the university's gate: two square stone gateposts and a low gatehouse with a tiled roof; beyond, the campus trees, and far off at the left the hazy towers of the city against a peach and gold sky with the low sun at the left. Long soft shadows fall toward the right. The road and the pavements are level and empty."
+  },
+  "cty_sub_entrance": {
+   "kind": "plate",
+   "layout": 213.6,
+   "prompt": "A subway entrance at the edge of a university campus at sunset, seen exactly from the side (keep the layout's composition): a wide paved plaza runs level across the lower third; right of centre the entrance: a stairway going down to the right into the ground, under a light canopy of glass on slim steel posts; on the near side the stairwell is closed by a low stone parapet wall about waist high whose top runs level all the way along, so the stairs are hidden behind it except the first two steps at its left end; a slim pillar at the top of the stairs carries a round sign with a simple abstract symbol; behind, backlit campus trees in full June leaf, and far off the towers of the city against a big orange and rose sunset sky with the low sun at the left; long shadows stretch toward the right over the plaza."
+  },
+  "cty_platform": {
+   "kind": "plate",
+   "prompt": "An underground metro station seen exactly from the side, from the platform, looking straight across the track: the far wall of the tunnel-like hall clad in pale green-white tiles with a long horizontal dark-green stripe, three big lit advertising panels in steel frames showing only soft abstract colour fields and shapes, a row of fluorescent light strips along the top; the track bed runs level across the whole picture below the wall, in shadow, the rails a faint glint; along the bottom fifth of the picture the near platform edge: grey stone paving with a bright yellow tactile safety strip running level across the whole width. Cool green-white fluorescent light, a faint haze, polished floor reflections. The track and the platform are empty."
+  },
+  "cty_plat_wall": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "cty_platform",
+     "as": "the same metro station: keep its tiles, colours, light and style exactly"
+    }
+   ],
+   "prompt": "The same metro station, now the platform itself seen exactly from the side from the track, as a passenger sees it through a train's open door: the polished grey stone platform floor in the lower third with the bright yellow tactile safety strip along its near edge at the bottom, running level across the whole width; behind it the station's back wall of pale green-white tiles with the long dark-green stripe, a lit advertising panel with abstract colour shapes, a tiled pillar, a bench, the mouth of a passage leading off; fluorescent light strips along the ceiling edge. Cool green-white light. The platform is empty."
+  },
+  "cty_man_walk": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the man walking to the right in pure side view, slowly and quietly, a little tired, his shoulders soft, his face calm and moved, looking ahead: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot is on its toes behind, the left arm swings forward and the right arm back; 2 down: weight sinks onto the bent right leg, the left foot peels off behind; 3 passing: the right leg stands straight under the body, the bent left leg passes it, the arms hang by the sides; 4 up: he rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot is on its toes behind, the right arm swings forward and the left arm back; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg stands straight under the body, the bent right leg passes it; 8 up: he rises on the left toes, the right knee swings forward. An arm always swings forward together with the opposite leg, never with the leg of its own side. He wears his light-blue shirt with the lanyard and badge, no bag."
+  },
+  "cty_man_run": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the man running hard to the right in pure side view, urgent, mouth open, his lanyard and badge flying, his shirt tail coming loose: the eight successive phases of one complete run cycle for hand-drawn animation. So that the two sides can be told apart, the near arm and leg (the right ones) are in the normal colours and the far arm and leg in the darker shadow tone. Phases: 1 the right foot strikes the ground in front (left arm forward, right arm back); 2 the body sinks over the bent right leg; 3 the right leg pushes off behind, the left knee driving forward; 4 flight, both feet off the ground; 5 the left foot strikes the ground in front (right arm forward, left arm back); 6 the body sinks over the bent left leg; 7 the left leg pushes off behind, the right knee driving forward; 8 flight. The arms always swing opposite to the legs, elbows bent; the body leans forward."
+  },
+  "cty_boy_hatwalk": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the boy walking to the right in pure side view, walking steadily into a strong wind, head a little down, his near hand (the right) holding the brim of his straw hat down on his head the whole time so only his far arm swings, his T-shirt and hair blown back: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot is on its toes behind, the left arm swings forward; 2 down: weight sinks onto the bent right leg, the left foot peels off behind; 3 passing: the right leg stands straight under the body, the bent left leg passes it, the arms hang by the sides; 4 up: he rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot is on its toes behind, the left arm swings back; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg stands straight under the body, the bent right leg passes it; 8 up: he rises on the left toes, the right knee swings forward. The free (far, left) arm swings forward with the right leg and back with the left leg; the right hand stays on the hat brim in every drawing."
+  },
+  "cty_comm_walk_a": {
+   "kind": "strip",
+   "n": 8,
+   "prompt": "Eight full-body drawings of a tired office worker in his thirties hurrying to work: short black hair, a sleepy face looking down, a dark charcoal suit jacket over a white shirt, dark trousers, black shoes, a black shoulder bag on its strap walking to the right in pure side view, briskly: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot is on its toes behind, the left arm swings forward and the right arm back; 2 down: weight sinks onto the bent right leg, the left foot peels off behind; 3 passing: the right leg stands straight under the body, the bent left leg passes it, the arms hang by the sides; 4 up: he rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot is on its toes behind, the right arm swings forward and the left arm back; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg stands straight under the body, the bent right leg passes it; 8 up: he rises on the left toes, the right knee swings forward. An arm always swings forward together with the opposite leg, never with the leg of its own side. He is an ordinary passer-by, plain and simply drawn."
+  },
+  "cty_comm_walk_b": {
+   "kind": "strip",
+   "n": 8,
+   "prompt": "Eight full-body drawings of a tired young office woman hurrying to work: black hair in a low ponytail, a pale face with earphones in, a beige trench coat over a grey dress, black flat shoes, a brown tote bag on her shoulder walking to the right in pure side view, briskly: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot is on its toes behind, the left arm swings forward and the right arm back; 2 down: weight sinks onto the bent right leg, the left foot peels off behind; 3 passing: the right leg stands straight under the body, the bent left leg passes it, the arms hang by the sides; 4 up: she rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot is on its toes behind, the right arm swings forward and the left arm back; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg stands straight under the body, the bent right leg passes it; 8 up: she rises on the left toes, the right knee swings forward. An arm always swings forward together with the opposite leg, never with the leg of its own side. She is an ordinary passer-by, plain and simply drawn."
+  },
+  "cty_cap": {
+   "kind": "prop",
+   "n": 4,
+   "refs": [
+    {
+     "id": "cty_gowns",
+     "as": "the mortarboard cap at the lower right of this sheet: draw exactly this cap"
+    }
+   ],
+   "prompt": "Four drawings of the same black graduation mortarboard cap tumbling through the air, as large as the space allows, its black tassel swinging: 1 seen flat from below, the square board tilted; 2 turned edge-on, the skull cap below it, tassel flying; 3 seen from above at a steep angle, the button and tassel on top; 4 tilted the other way, the tassel flung out to the side."
+  },
+  "cty_taxi": {
+   "kind": "strip",
+   "who": [
+    "mates"
+   ],
+   "n": 4,
+   "tall": 0.85,
+   "anchor": "cell",
+   "prompt": "Four drawings of the same small city taxi (pale yellow body, a dark green stripe along the side, a white roof sign with no lettering), pure side view facing right, its rear window rolled down; in the back seat the tall roommate with the wavy shoulder-length hair, in his rust-orange hoodie: 1 he sits looking ahead, the wheels' hubcaps with their spokes upright; 2 the same, the hubcaps turned a little (the next drawing of a wheel-turning loop); 3 he leans out of the open rear window, turned back toward the left, waving his long arm with a big grin, hubcaps upright; 4 the same wave with the hand at the other side of the arc, hubcaps turned. The car is the same size and in the same place in every drawing."
+  },
+  "cty_coach": {
+   "kind": "prop",
+   "n": 2,
+   "prompt": "Two drawings of the same long-distance coach in pure side view facing left: a white coach with a broad blue and a thin red stripe along its side, tinted windows with the soft dark shapes of seated passengers' heads in them, luggage hatches below, big black wheels with silver hubs: 1 the hubs with their bolts in one position; 2 the hubs turned a little (the next drawing of a wheel-turning loop). The coach is the same size and in the same place in both drawings."
+  },
+  "cty_train": {
+   "kind": "prop",
+   "n": 3,
+   "rows": 3,
+   "refs": [
+    {
+     "id": "cty_platform",
+     "as": "the station the train runs through: light it as this station is lit"
+    }
+   ],
+   "prompt": "Three drawings of the same metro train in pure side view, one above the other, all at the same scale and the same height, each filling the full width of its row: 1 the leading car with its front end at the right: a rounded sloping nose with a wide dark windscreen and two headlights, a silver-white body with a dark-green stripe along it below the windows, two pairs of closed double sliding doors, windows with the soft shapes of standing passengers inside in the car's white light; 2 a middle car: the same silver-white body and green stripe, two pairs of closed double sliding doors, a row of windows between them with soft shapes of passengers inside, the coupling bellows at both ends; 3 the same middle car with both pairs of doors slid open: the open doorways show the bright inside of the car, grab poles and the backs of a few standing passengers."
+  },
+  "cty_comm_a": {
+   "kind": "strip",
+   "n": 4,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_platform",
+     "as": "the metro station they are in: light them as this station is lit (cool green-white fluorescent light)"
+    }
+   ],
+   "prompt": "Four drawings of the same three tired commuters standing shoulder to shoulder, overlapping a little so that each group is one connected shape on a metro platform, seen from behind (their backs and the backs of their heads), waiting for a train, the group at the same scale and in the same place in every drawing: a man in a dark navy suit with a black backpack, a woman in a grey wool coat with a ponytail, an older man in a brown jacket with thinning grey hair: 1 all three standing still, heads a little bowed; 2 the woman shifts her weight onto her other leg, the man in navy rolls his neck; 3 the older man turns his head to look left down the platform, his profile showing; 4 the man in navy yawns with his head tipped back, the woman looks down at the phone in her hand.",
+   "rows": 2
+  },
+  "cty_comm_b": {
+   "kind": "strip",
+   "n": 4,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_platform",
+     "as": "the metro station they are in: light them as this station is lit (cool green-white fluorescent light)"
+    }
+   ],
+   "prompt": "Four drawings of the same three tired commuters standing shoulder to shoulder on a metro platform, overlapping a little so that each group is one connected shape, seen from behind (their backs and the backs of their heads), waiting for a train, the group at the same scale and in the same place in every drawing: a young man in a grey hoodie with white earphones, a woman in a black skirt suit holding a briefcase, a heavy man in a tan raincoat: 1 all three standing still, slumped; 2 the young man's head droops forward, dozing on his feet, the woman checks the watch on her wrist; 3 the young man jerks awake, the heavy man shifts his weight and scratches his neck; 4 the woman turns her head to look left down the platform, her profile showing, the young man sways.",
+   "rows": 2
+  },
+  "cty_comm_c": {
+   "kind": "strip",
+   "n": 4,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_platform",
+     "as": "the metro station they are in: light them as this station is lit (cool green-white fluorescent light)"
+    },
+    {
+     "id": "cty_comm_a",
+     "as": "other commuters on the same platform: draw these at the same scale and in the same manner"
+    }
+   ],
+   "prompt": "Four drawings of the same two tired commuters standing close together on a metro platform, overlapping a little so that the pair is one connected shape, seen from behind (their backs and the backs of their heads), waiting for a train, at the same scale and in the same place in every drawing: a young man in a dark green parka with headphones round his neck and a sports bag over his shoulder, and a middle-aged woman in a long camel coat holding a paper coffee cup and a shoulder bag: 1 both standing still, the young man's head drooping, half asleep; 2 the young man's head nods forward and he sways onto his other foot, the woman sips her coffee; 3 he jerks his head up awake, the woman shifts her bag higher on her shoulder; 4 both lean a little to the left, looking down the platform toward the coming train."
+  },
+  "cty_man_phone": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cty_platform",
+     "as": "the metro station they are in: light them as this station is lit (cool green-white fluorescent light)"
+    }
+   ],
+   "prompt": "Four drawings of the man waiting on a metro platform at rush hour, seen in three-quarter view from behind (his back and the side of his face, turned a little to the left), a dark laptop bag on its strap over his shoulder, holding his phone low in his right hand: 1 head bowed over the phone, its pale light on his tired face; 2 his thumb scrolls, a slow blink; 3 he lifts his head and looks to the left, light catching his glasses; 4 the phone lowered, his shoulders dropping in a sigh."
+  },
+  "cty_car_in": {
+   "kind": "layer",
+   "n": 1,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "cty_train",
+     "as": "the same metro train from outside: its colours and doors"
+    },
+    {
+     "id": "cty_platform",
+     "as": "the metro station they are in: light them as this station is lit (cool green-white fluorescent light)"
+    }
+   ],
+   "prompt": "The inside of the same metro car, seen from inside facing one double door straight on, filling the whole picture from edge to edge: the car's bright white interior, vertical grab poles and hanging hand straps near the left and right edges, the ends of the seats, the ceiling with its light panels along the top, the grey floor along the bottom; in the middle the doorway, its doors slid open into the walls: the doorway opening (about a third of the picture's width, from the floor up to just below the ceiling) and the two tall narrow windows on either side of it are completely empty and filled with the flat background colour, nothing at all seen through them. No people."
+  },
+  "cty_door_leaf": {
+   "kind": "prop",
+   "n": 2,
+   "refs": [
+    {
+     "id": "cty_car_in",
+     "as": "the same metro car from inside: these are the leaves of its doorway"
+    }
+   ],
+   "prompt": "Two drawings of the same sliding door leaf of a metro car seen from inside, straight on, as tall as the space allows: a tall narrow silver-white panel with a black rubber edge along its closing side, a big window in its upper two thirds whose glass is not drawn: the window opening is filled with the flat background colour; 1 the left leaf (its rubber edge on its right side); 2 the right leaf (its rubber edge on its left side). Both the same size."
+  },
+  "cty_man_glass": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_platform",
+     "as": "the metro station they are in: light them as this station is lit (cool green-white fluorescent light)"
+    }
+   ],
+   "prompt": "Four drawings of the man inside a bright metro car, seen from behind over his right shoulder, large: the back of his head, his right ear and cheek, his right shoulder and upper back in the light-blue shirt, the strap of his laptop bag: 1 standing still, looking straight ahead; 2 his right hand rising in front of him; 3 his right hand pressed flat at head height against an unseen pane of glass in front of him, fingers spread; 4 the hand still flat, his forehead lowered toward it, his shoulders sagging. Same scale and place in every drawing."
+  },
+  "cty_man_face": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "prompt": "Four drawings of the man's head and shoulders seen straight from the front, at night, as if seen through a window pane: 1 looking straight ahead, tired and empty, eyes half-lidded; 2 his eyes widen, he has seen something far below; 3 his right hand raised flat in front of him as if pressed against glass, palm toward us, a sad face; 4 a faint, sad smile, eyes soft. Same scale and place in every drawing."
+  },
+  "cty_boy_turn": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 5,
+   "anchor": "feet",
+   "prompt": "Five drawings of the boy standing alone in a strong draught of wind, wearing his hat: 1 front view, standing still, arms at his sides, looking straight at us, calm and a little sad, the wind pressing his T-shirt against him and lifting the hat brim; 2 the same, the T-shirt and hair blown a little further (the second drawing of a breathing loop); 3 three-quarter view turning to his left (our right), his right hand going up to the hat; 4 nearly profile facing right, holding the hat brim down with his near (right) hand, head bowed into the wind; 5 profile facing right, the first step of a walk, his right hand on the hat."
+  },
+  "cty_office": {
+   "kind": "plate",
+   "layout": 249,
+   "prompt": "An open-plan office floor at midnight in one-point perspective, seen from standing height in the main aisle (keep the layout's composition): rows of desks with low grey partitions run away toward a far wall of tall black windows full of the lit windows of other towers; on the desks monitors (some glowing pale blue, most dark), keyboards, mugs, binders, papers, notes pinned to the partitions, a plant or a desk lamp here and there; black office chairs; the ceiling's grid with its light panels, the far half of them switched off; in the right foreground a desk seen side on with a glowing monitor, a keyboard, a mug and an open takeaway box gone cold. Every chair is empty. Cold blue-white light, deep shadow between the rows."
+  },
+  "cty_street_below": {
+   "kind": "plate",
+   "prompt": "Seen from high up, from an office window on a high floor, looking steeply down at an empty city street at midnight just after rain: the wet black asphalt with the white bars of a pedestrian crossing, the edge of the pavement, and in the middle of the picture a single street lamp throwing a warm round pool of golden light on the wet pavement; puddles reflect the lamp; everything else is deep blue and dark, the edges dimmer. Empty."
+  },
+  "cty_worker_side": {
+   "kind": "strip",
+   "n": 8,
+   "anchor": "feet",
+   "prompt": "Eight drawings of four different office workers seated at work late at night, each sitting on a black office chair (drawn) in pure side view facing right, hands forward at desk height on an unseen keyboard, faces lit cold from the front by an unseen screen; each worker twice, the two drawings of a typing loop (fingers down, fingers lifted, the head nodding a little): 1–2 a man in his forties in a white shirt with short greying hair and glasses; 3–4 a young woman in a mustard cardigan with her hair in a bun; 5–6 a young man in a dark grey hoodie; 7–8 a woman in a navy blazer with a short bob. All tired, all at the same scale.",
+   "tall": 0.74
+  },
+  "cty_workers_desk": {
+   "kind": "strip",
+   "n": 8,
+   "anchor": "feet",
+   "prompt": "Eight drawings of four different office workers seated on black office chairs (drawn) at work late at night at an unseen desk, each twice, the two drawings of a typing loop (elbows and hands moving, head nodding a little): 1–2 a man in a pale blue shirt seen straight from behind, typing; 3–4 a woman with long dark hair in a white blouse seen straight from behind, typing; 5–6 a young man in a grey sweater seen from the front, typing, his tired face lit cold from below; 7–8 a woman with glasses and her hair in a bun, in a dark cardigan, seen from the front, typing. All at the same scale.",
+   "tall": 0.74
+  },
+  "cty_man_desk": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 8,
+   "anchor": "feet",
+   "prompt": "Eight drawings of the man at his desk at night, seated on a black office chair (drawn), in pure side view facing right, his hands at an unseen keyboard at desk height, his face lit cold from the front by an unseen screen: 1 typing, fingers down, tired; 2 typing, fingers lifted; 3 he stops, hands still, staring at the screen; 4 he sits back in the chair, his hands dropping to his lap; 5 he turns his head toward us, looking out of a window, wistful; 6 he leans toward us, eyes wide, looking down at something far below; 7 he rises from the chair, his body turning toward us, one hand pushing on the unseen desk; 8 standing, turned away to the left, about to run, the chair rolled back behind him."
+  },
+  "cty_boy_lookup": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cty_street_below",
+     "as": "the street he stands on, seen from high above: draw him from the same steep angle"
+    }
+   ],
+   "prompt": "Four drawings of the boy, wearing his hat, standing alone on a street at night, seen from high above at a steep angle (we look down on him: the hat brim and his upturned face toward us, his body foreshortened below), lit warm as if by his own summer sun: 1 looking up at us, calm; 2 a small smile; 3 raising one hand a little toward us; 4 the hand lowered, still smiling. Same scale and place in every drawing."
+  },
+  "cty_grad_photo": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 6,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_gowns",
+     "as": "the three friends in their graduation gowns: keep their faces, hair, gowns, crimson hoods, caps and trousers exactly"
+    },
+    {
+     "id": "cty_grad_lawn",
+     "as": "the sunny lawn they stand on: light them as this place is lit (high June sun from the upper left)"
+    }
+   ],
+   "prompt": "Six drawings of the three friends in their graduation gowns and caps, full figures standing on grass, posing for a photograph, seen from the front, at the same scale and in the same place in every drawing (the tall one at the left, the hero with the rectangular glasses in the middle, the small one with round glasses at the right): 1 they gather, the tall one pulling the other two in toward him, all laughing; 2 arms round each other's shoulders, smiling at the camera; 3 the same pose, all three blinking in a camera flash, eyes squeezed shut; 4 they burst out laughing, leaning into each other; 5 still laughing, heads together, the tall one ruffling the hero's hair under his cap; 6 all three looking up at the sky with open-mouthed delight, arms still round each other."
+  },
+  "cty_grad_gather": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 5,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_gowns",
+     "as": "the three friends in their graduation gowns: keep their faces, hair, gowns, crimson hoods and trousers exactly"
+    },
+    {
+     "id": "cty_grad_photo",
+     "as": "the same three a moment later, posing: keep their scale exactly; your last drawing is the pose of its second drawing"
+    },
+    {
+     "id": "cty_grad_lawn",
+     "as": "the sunny lawn they stand on: light them as this place is lit (high June sun from the upper left)"
+    }
+   ],
+   "prompt": "Five drawings of the three friends in their graduation gowns and caps gathering for a photograph on the grass, full figures seen from the front, at the same scale in every drawing (the tall one with wavy hair, the hero with the rectangular glasses and the upright tuft, the small one with round glasses): 1 the hero and the small one stand a step apart, turning toward the left and smiling, while the tall one strides in from the left with one arm flung out, calling to them; 2 the tall one hooks his arm round the hero's shoulders and hauls him in, the hero stumbling sideways and laughing, his cap tipped; 3 the small one hurries in on the right and throws his arm round the hero's back, all three bumping together, laughing, one of them on one foot; 4 they settle, the tall one straightening the hero's cap with his free hand, the small one pushing his glasses up his nose; 5 settled into the photo pose: side by side, arms round each other's shoulders, smiling at the camera (exactly the second drawing of the attached posing strip)."
+  },
+  "cty_grad_huddle": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 6,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_gowns",
+     "as": "the three friends in their graduation gowns: keep their faces, hair, gowns, crimson hoods and trousers exactly"
+    },
+    {
+     "id": "cty_grad_throw",
+     "as": "the same three a moment before, having thrown their caps into the air: they are now bareheaded"
+    },
+    {
+     "id": "cty_grad_lawn",
+     "as": "the sunny lawn they stand on: light them as this place is lit (high June sun from the upper left)"
+    }
+   ],
+   "prompt": "Six drawings of the three friends in their graduation gowns, BAREHEADED (their caps are up in the air: no caps on their heads or in their hands), standing close together on the grass, seen from the front from the knees up, at the same scale and in the same place in every drawing (the tall one at the left, the hero with the rectangular glasses and the upright tuft in the middle, the small one with round glasses at the right), arms round each other: 1 all three looking up at the sky laughing, mouths open, hands shading eyes; 2 heads together, laughing so hard their eyes are shut, shoulders shaking; 3 the tall one ruffles the hero's hair, the hero laughing and ducking, the small one laughing at them; 4 the small one leans his head on the hero's shoulder, the hero laughing, the tall one grinning; 5 quieter now: arms round each other, warm smiles, looking at each other; 6 the same, a breath later: the hero looking down with a soft smile, the others still smiling at him."
+  },
+  "cty_grad_throw": {
+   "kind": "strip",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_gowns",
+     "as": "the three friends in their graduation gowns: keep their faces, hair, gowns, crimson hoods, caps and trousers exactly"
+    },
+    {
+     "id": "cty_grad_sky",
+     "as": "the sky they are seen against: light them as this place is lit, bright June sun from the upper right"
+    }
+   ],
+   "prompt": "Four drawings of the three friends in their graduation gowns seen from low down against the sky (the camera low in front of them, looking up), from the knees up, at the same scale and in the same place in every drawing (the tall one at the left, the hero in the middle, the small one at the right): 1 crouched a little, each holding his cap in his right hand by the board, grinning; 2 flinging their caps up into the air, arms swinging up, the wide gown sleeves flying; 3 arms stretched high, the caps just gone from their hands (no caps in the picture), mouths wide open laughing; 4 arms still raised, heads back, watching the caps fly, joyful."
+  },
+  "cty_mate_walk": {
+   "kind": "strip",
+   "who": [
+    "mates"
+   ],
+   "n": 8,
+   "prompt": "Eight full-body drawings of the small roommate with the round wire glasses (in his striped sweater and khaki trousers, a canvas bag across his body) walking to the right in pure side view, pulling a wheeled suitcase behind him by its long handle in his far (left) hand, so only his near arm swings; content but a little sad: the eight successive drawings of one complete walk cycle for hand-drawn animation. So that the two sides of the body can be told apart, the arm and leg nearer the viewer (the right ones) are in the normal colours and the far arm and leg (the left ones) are in the darker shadow tone. Drawings: 1 contact: the right heel strikes the ground in front, the left foot is on its toes behind, the right arm swings back; 2 down: weight sinks onto the bent right leg, the left foot peels off behind; 3 passing: the right leg stands straight under the body, the bent left leg passes it, the arms hang by the sides; 4 up: he rises on the right toes, the left knee swings forward; 5 contact: the left heel strikes the ground in front, the right foot is on its toes behind, the right arm swings forward; 6 down: weight sinks onto the bent left leg; 7 passing: the left leg stands straight under the body, the bent right leg passes it; 8 up: he rises on the left toes, the right knee swings forward. The near (right) arm swings forward with the left leg and back with the right leg; the suitcase rolls along behind him at the same height in every drawing."
+  },
+  "cty_stu_back": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "cty_part_road",
+     "as": "the street he stands in: light him as this place is lit (low golden sun from the left)"
+    }
+   ],
+   "prompt": "Four drawings of the young man seen from behind, standing on a pavement in the late golden afternoon, his backpack on, his left hand on the handle of a wheeled suitcase standing beside him: 1 standing still, watching; 2 raising his right hand; 3 waving with his right hand high; 4 waving, the hand at the other side of the arc. Same scale and place in every drawing."
+  },
+  "cty_stu_wave": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 5,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_part_road",
+     "as": "the street he stands in: light him as this place is lit (low golden sun from the left)"
+    }
+   ],
+   "prompt": "Five drawings of the young man close: head, shoulders and raised right arm, in profile facing left, in warm low golden light from the left: 1 waving high with a big open smile; 2 waving, the hand at the other side of the arc; 3 the hand lowering, the smile fading; 4 the hand down out of the picture, a wistful face; 5 his eyes lowered, quiet. Same scale and place in every drawing."
+  },
+  "cty_stu_down": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 7,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "cty_sub_entrance",
+     "as": "the subway entrance at sunset: light him as this place is lit (low orange sun from the left)"
+    }
+   ],
+   "prompt": "Seven drawings of the young man going down the stairs of a subway entrance, pure side view facing right, in every drawing the same short flight of plain grey stone steps going down to the right, drawn at the same place and scale (the top landing at the left, five steps going down to the right); he wears his backpack and pulls a wheeled suitcase by its handle in his left hand: 1 standing on the top landing, turning his head back over his shoulder to look behind him (to the left), wistful; 2 facing ahead, a breath, his shoulders rising; 3 his right foot steps down onto the first step, the suitcase tipping over the edge behind him; 4 his left foot down onto the second step, the suitcase bumping down; 5 his right foot onto the third step; 6 his left foot onto the fourth step; 7 his right foot onto the fifth step, his head now low."
+  },
+  "cty_op_deck": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "anchor_overpass",
+     "as": "the same overpass after rain: keep its railing, lamps, colours and light exactly"
+    }
+   ],
+   "prompt": "The same overpass after rain, now seen from on its deck at a child's eye height, looking straight across the deck at the far parapet exactly from the side: the wet deck along the bottom fifth of the picture shining with reflections, level from edge to edge; the glass-and-rail parapet runs level across the whole picture behind it, its top rail at about the middle of the height; a tall lamp post near the left casts a warm pool of light on the wet deck; beyond and below the parapet the city at night out of focus: towers with lit windows as soft round lights, the river of car lights far below as blurred streaks of white and red. Cool blue night light, warm lamp light."
+  },
+  "cty_boy_wait": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "prompt": "Four drawings of the boy standing alone at night, wearing his hat, three-quarter view turned to the right; the boy is lit by a warm golden light of his own, as if a summer afternoon sun still shone on him, whatever the night around him: 1 standing still, hands at his sides, waiting, looking ahead to the right; 2 the same, a breath of wind moving his T-shirt and the hat brim (the second drawing of a loop); 3 he sees someone coming, his eyes opening wide; 4 a soft smile. Same scale and place in every drawing."
+  },
+  "cty_boy_smile": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "prompt": "Four drawings of the boy's head and shoulders close, wearing his hat, three-quarter view facing right, at night; the boy is lit by a warm golden light of his own, as if a summer afternoon sun still shone on him, whatever the night around him: 1 watching someone come toward him, calm, eyes shining; 2 his eyes soften; 3 a gentle smile; 4 a big warm smile, eyes crinkling. Same scale and place in every drawing."
+  },
+  "cty_meet": {
+   "kind": "strip",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "n": 8,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_op_deck",
+     "as": "the wet overpass deck at night where they are: light the man as this place is lit (cool blue night, a warm lamp at the left)"
+    }
+   ],
+   "prompt": "Eight drawings of the man and the boy together on a wet bridge deck at night (the deck not drawn), pure side view, the boy at the left facing right, the man at the right facing left, the two at their true sizes (the boy's head reaches the man's waist), at the same scale and in the same place in every drawing; the boy is lit by a warm golden light of his own, as if a summer afternoon sun still shone on him, whatever the night around him: 1 the man stands one short step from the boy, looking down at him, moved, the boy looking up at him wearing his straw hat; 2 the man sinks down onto one knee; 3 kneeling, his face level with the boy's, face to face, both quiet; 4 the boy lifts his straw hat off his head with both hands; 5 the boy holds the hat out to the man in both hands, smiling; 6 the man's hands come up and take the hat, both their hands on its brim; 7 the boy's small hands let go, the man holds the hat; 8 the man draws the hat to his chest with both hands, the bareheaded boy smiling at him.",
+   "rows": 2
+  },
+  "cty_man_arrive": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 6,
+   "anchor": "feet",
+   "prompt": "Six drawings of the man at the top of a flight of stairs after running hard, pure side view facing right, his shirt loose and his lanyard swinging: 1 the last big running stride up onto the level, body leaning forward; 2 stopping, the front foot braking; 3 bent over, hands on his knees, breathing hard, mouth open; 4 the same, his back rising with a breath (the second drawing of a breathing loop); 5 straightening up, still panting, lifting his head; 6 standing, looking ahead, startled and moved, his chest still heaving. Same scale in every drawing."
+  },
+  "cty_pan_phone": {
+   "kind": "picture",
+   "who": [
+    "man"
+   ],
+   "prompt": "A close view: the young man's hand holding a new smartphone upright in the middle of the picture, a video call on its screen: the screen shows the inside of a whitewashed village house (a wooden window with green leaves outside, an old calendar with no writing, a thermos on a table) with nobody in it, filling the screen; in the top corner of the screen a small inset of the young man himself, smiling; behind the phone, his small rented room at dusk soft and out of focus, a warm lamp. The phone's screen faces us squarely and is large, about a third of the picture's height or more."
+  },
+  "cty_gma_call": {
+   "kind": "strip",
+   "who": [
+    "grandma"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "prompt": "Four drawings of the grandmother's head and shoulders seen from the front very close, as if she held her phone right up to her face on a video call, delighted: 1 laughing with her eyes shut; 2 talking, mouth open, eyebrows up; 3 leaning in too close, peering, her face filling more of the picture; 4 waving with one hand beside her face, smiling. Same scale and place in every drawing."
+  },
+  "cty_room": {
+   "kind": "plate",
+   "prompt": "A small rented room in a big Chinese city at dusk, seen in perspective from just inside the door: a narrow bed along the right wall with a grey blanket, its foot end near the window; a small desk along the left wall with an open laptop, an instant-noodle cup with chopsticks and a desk lamp glowing warm; a clothes rack in the corner with light-blue work shirts and an office lanyard hanging; in the back wall a window with a deep, wide sill, a small potted plant at one end of the sill and the rest of it bare; through the window the city's towers against a pink and violet dusk with their first lights coming on; cool dusk light from the window, warm lamp light at the desk."
+  },
+  "cty_man_cat": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "tall": 0.75,
+   "refs": [
+    {
+     "id": "cty_room",
+     "as": "the room they are in: light them as this room is lit (cool dusk from the window, warm lamp)"
+    }
+   ],
+   "prompt": "Four drawings of the man and a small grey tabby cat together (one group, same scale and place in every drawing): he sits on the foot of a bed (the bed not drawn) in three-quarter view from the side, turned toward a window at the right; the cat sits on a window sill at his shoulder height (the sill not drawn) facing him: 1 he reaches his hand toward the cat, his tired face softening; 2 the cat leans its head into his palm, eyes closed; 3 the cat rubs its cheek along his hand, he smiles; 4 he scratches behind its ear, both content."
+  },
+  "cty_roof": {
+   "kind": "plate",
+   "prompt": "The flat roof of an office tower in a big city at dusk: a concrete parapet about chest high with a steel rail on top runs straight across the picture at a little below the middle, a rooftop vent and a water tank at the right edge; beyond and below the parapet the city at dusk: towers with their first lit windows, a pink and amber sky with long soft clouds, the low sun gone behind the towers at the left."
+  },
+  "cty_roof_cans": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "cty_roof",
+     "as": "the rooftop they stand on: light them as this place is lit (pink-amber dusk from the left)"
+    }
+   ],
+   "prompt": "Four drawings of the man and a colleague (a cheerful round-faced man of about thirty with short black hair, a loosened tie and a white shirt) standing side by side at a rooftop rail (the rail not drawn), seen from behind in three-quarter view, from the waist up, each holding a canned drink, looking out over the city: 1 both leaning on their forearms, quiet; 2 the colleague turns to him, raising his can; 3 they knock their cans together, both laughing; 4 both drinking, heads tipped back. Same scale and place in every drawing.",
+   "rows": 2
+  },
+  "cty_after": {
+   "kind": "strip",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "n": 7,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "cty_meet",
+     "as": "the same two a moment before: keep their sizes, faces, clothes and light exactly"
+    },
+    {
+     "id": "cty_op_deck",
+     "as": "the wet overpass deck at night where they are: light the man as this place is lit (cool blue night, a warm lamp at the left)"
+    }
+   ],
+   "prompt": "Seven drawings continuing the attached strip, the same two in pure side view, the boy at the left facing right and bareheaded, the man at the right facing left holding the straw hat; same scale in every drawing, and the man stays on the same spot in every drawing while the BOY MOVES BACK, AWAY FROM HIM TO THE LEFT; the boy is lit by a warm golden light of his own, as if a summer afternoon sun still shone on him, whatever the night around him: 1 the man kneeling on one knee, the hat held at his chest in both hands, the boy standing right in front of him smiling (as in the last attached drawing); 2 the boy lifts his front foot and steps backward, the man still kneeling; 3 the boy has taken one full step back: the gap between them is now as wide as the boy's own shoulders, the man starting to rise; 4 the boy steps back again, his weight on his back foot, the man rising, one knee still bent; 5 the boy stands two full paces from the man (the gap between them is now about half the boy's height), smiling up at him, the man standing straight, the hat held to his chest; 6 the same two, the same places, a strong wind from the right blowing their hair, the boy's T-shirt, the man's shirt and his lanyard to the left; 7 the same with the wind gusting stronger (the second drawing of a loop: hair, T-shirt, shirt and lanyard blown further), both still smiling.",
+   "rows": 2,
+   "cells": "grid"
+  },
+  "cty_board": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 5,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "cty_train",
+     "as": "the train car whose open door this is: its colours and doors exactly (drawing 3)"
+    },
+    {
+     "id": "cty_platform",
+     "as": "the metro station they are in: light them as this station is lit (cool green-white fluorescent light)"
+    }
+   ],
+   "prompt": "Five drawings of the same open double door of a metro car seen straight on from the platform, at the same place and scale in every drawing: the door opening and a little of the silver-white car side with its dark-green stripe on both sides of it, the bright inside of the car seen through the doorway, packed with standing passengers; a crush of commuters is boarding: 1 four commuters seen from behind press toward the doorway, the man (a dark laptop bag on his shoulder) behind them; 2 the crowd surges in, the man pushed forward into the doorway by the people behind him; 3 he is inside the doorway, squeezed between backs, turning around; 4 he stands just inside the doorway facing out toward us, pressed in by passengers behind him, holding the strap of his bag; 5 the same, his eyes widen, he is looking at something out on the platform."
+  },
+  "cty_photo_a": {
+   "kind": "key",
+   "composite": 198.7,
+   "who": [
+    "student",
+    "mates"
+   ],
+   "refs": [
+    {
+     "id": "cty_gowns",
+     "as": "the model sheet of the three friends in their graduation gowns: keep each face, hair, gown, hood colour and cap exactly (the tall one with long wavy hair, the hero with thin rectangular glasses and the upright tuft, the small one with round glasses)"
+    }
+   ],
+   "prompt": "Graduation day on the lawn in front of the old red-brick library, bright June midday, big leafy trees at both sides, deep green grass. The three friends in black gowns with crimson-edged hoods and square caps stand on the grass in the middle of the picture, full figure, their feet on the grass with soft shadows under them; the hero is about 55 percent of the picture's height. They are gathering for a photograph and nobody is posed yet: the tall one with long wavy hair, at the left, has just stepped in and hooks his right arm round the hero's neck, hauling him over, laughing with his mouth open; the hero in the middle (thin rectangular glasses, the upright tuft of hair) stumbles half a step toward him, laughing, his left hand clapped on top of his cap to keep it on; the small one with round glasses, at the right, hurries in from the right, leaning into the group, one arm reaching round the hero's back, his cap tilted. Their bodies overlap and lean, their weight on different feet: lively, not a stiff row. Nobody else near them; a few tiny far figures by the library are fine."
+  },
+  "cty_part_a": {
+   "kind": "key",
+   "composite": 209.8,
+   "who": [
+    "student",
+    "mates"
+   ],
+   "prompt": "The street outside the university gate in late golden afternoon light, long shadows, plane trees, the stone gate posts and a bus shelter on the far side. In the right foreground the hero (the young man of the student sheet, in his olive hoodie and jeans, a backpack on his back, no gown now), seen from behind from the knees up, about 60 percent of the picture's height, stands on the near pavement with his right hand on the handle of a rolling suitcase beside him, looking out at the street. On the near lane, left of him and right of the centre, a small yellow taxi drives away to the right along the road, seen side on, all four wheels on the near lane's tarmac; the tall friend with long wavy hair (rust-red hoodie) leans out of its rear window and looks back at the hero. On the far lane, left of the centre, a white coach with a blue stripe pulls away to the left along the road, side on, parallel to the kerb, its wheels on the far lane. On the far pavement at the left, small, the friend with round glasses (navy striped sweater, khaki trousers) walks away to the left pulling his suitcase. Every vehicle sits on the road at the right size for its distance: the taxi's roof at the hero's shoulder, the coach about twice the taxi's height. No readable signs."
+  },
+  "cty_wave_a": {
+   "kind": "key",
+   "composite": 212.1,
+   "who": [
+    "student"
+   ],
+   "prompt": "Close, in profile, against the sunlit street behind him blurred into soft gold: the hero (thin rectangular glasses, the upright tuft of hair, olive hoodie, a backpack strap on his shoulder), from the chest up, facing right, his left hand raised beside his head waving after his friends who have gone off to the right; a warm smile on his face that is beginning to fade. He fills the left-centre of the picture, his head about a third of the way down. Only one raised hand; his other arm is down out of the picture."
+  },
+  "cty_sunset_a": {
+   "kind": "key",
+   "composite": 213.2,
+   "who": [
+    "student"
+   ],
+   "prompt": "Sunset in the city: the low sun glows orange in a hazy sky between tall towers at the left; a wide paved plaza with a few trees; right of the centre the entrance of a subway station: a low stone parapet round a stairwell going down, a glass canopy over it and a tall dark pillar sign with an abstract round emblem (no letters). The hero (student sheet: olive hoodie, jeans, backpack), small, about a fifth of the picture's height, stands alone on the paving at the top of the steps beside the parapet, his rolling suitcase upright beside him, a long shadow stretching from his feet; his body is turned toward the stairs but his head is turned back over his shoulder to the left, looking back the way he came. The plaza is otherwise empty."
+  },
+  "cty_plat_a": {
+   "kind": "key",
+   "composite": 216.5,
+   "who": [
+    "man"
+   ],
+   "prompt": "Rush hour on an underground platform in green-white fluorescent light. We stand on the platform looking straight across the empty track at the far tiled wall with three framed panels of soft abstract colour (no words). The track is empty; at the far left the dark mouth of the tunnel begins to glow with the light of an approaching train. Along the platform edge, behind the yellow line, tired commuters wait in loose groups with their backs to us (eight people, varied: office clothes, a backpack, a woman with a paper coffee cup, an older man in a beige coat, a sleepy young man leaning on his friend), all standing on the platform floor, about 40 percent of the picture's height. At the right, a little nearer than the others and about 50 percent of the picture's height, the man of the sheet (light-blue shirt, dark trousers, lanyard, glasses, the upright tuft) stands side on facing left, looking down at the phone in his hand."
+  },
+  "cty_board_a": {
+   "kind": "key",
+   "composite": 220.9,
+   "who": [
+    "man"
+   ],
+   "prompt": "On the platform, straight on at one open double door of a subway car (light grey with a green band; inside, the lit car is crowded with standing passengers holding the straps), green-white station light. The waiting crowd presses into the door, seen from behind: four or five commuters crowd the doorway and the floor right in front of it, shoulders and backpacks; among them in the middle, the man of the sheet (light-blue shirt, lanyard, glasses, the upright tuft), seen from behind on the threshold, being pushed in by the people behind him. The door opening is about 80 percent of the picture's height; everyone is the right size for it (the man's head just under the top of the door frame) and stands on the floor."
+  },
+  "cty_door_a": {
+   "kind": "key",
+   "composite": 223.2,
+   "who": [
+    "man",
+    "boy"
+   ],
+   "prompt": "Inside a subway car, looking out through its open double door onto the platform. At the right foreground, large and cut by the frame, the back of the man of the sheet: the back of his head with its upright tuft, his right shoulder in the light-blue shirt, the strap of his lanyard round his neck; he faces the doorway. The doorway stands in the middle of the picture; through it the platform in green-white light: the eight-year-old boy of the boy sheet (straw hat, yellow T-shirt, navy shorts, sandals) stands still on the platform floor in the middle of the doorway, about a third of the picture's height, facing us, looking at the man, surrounded by a soft warm golden glow of his own, as if a summer afternoon shone on him alone; round him three or four commuters hurry past to the left. Inside the car round the doorway: grab poles, a green bench seat at the left, hanging straps."
+  },
+  "cty_office_a": {
+   "kind": "key",
+   "composite": 247.6,
+   "who": [
+    "man"
+   ],
+   "prompt": "An open-plan office floor at midnight in one-point perspective: long rows of desks with low partitions run away to a far wall of dark windows full of the city's lit towers; the ceiling's grid of light panels, half of them switched off. A few night-shift workers sit in the rows on office chairs, side on or from behind, typing, lit by their screens; many seats are empty, their chairs pushed back and their screens dark; keyboards, mice, papers, mugs, binders, notes pinned on the partitions, a plant, a desk lamp. In the left-centre foreground the man of the sheet sits side on at his desk facing right, on an office chair (the seat under him, his feet on the floor), both hands on his keyboard, his face lit blue by his monitor; seated he is about half the picture's height."
+  },
+  "cty_glass_a": {
+   "kind": "key",
+   "composite": 252,
+   "who": [
+    "man",
+    "boy"
+   ],
+   "prompt": "Night, looking through a tall dark office window down at a street far below. In the glass, faint and transparent like a reflection, the man of the sheet (glasses, the upright tuft, light-blue shirt) from the chest up in the right half of the picture, looking down. Through the glass, many floors below, a wet empty street with a pavement and one street lamp casting a warm pool of light; in the pool, tiny, the boy of the boy sheet (straw hat, yellow T-shirt) stands looking straight up at the window, surrounded by a soft warm golden glow of his own, as if a summer afternoon shone on him alone. A dark window mullion at the right edge. Blue night; the wet asphalt reflects the lamp."
+  },
+  "cty_stands_a": {
+   "kind": "key",
+   "composite": 256.5,
+   "who": [
+    "man"
+   ],
+   "prompt": "Night, the outside of an office tower seen straight on from very close: three tall windows side by side divided by dark mullions, a dark spandrel at the bottom; through the glass the lit open-plan office: ceiling light panels, rows of desks, monitors and partitions. In the middle window the man of the sheet (light-blue shirt, lanyard) has half risen from his office chair and leans toward the glass with both hands on his desk, staring down past us at the street below; in the left and in the right window a colleague sits at a desk typing, lit by the screen. The man is about 40 percent of the picture's height."
+  },
+  "cty_arrive_a": {
+   "kind": "key",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "cty_meet_a",
+     "as": "the same footbridge walkway on the same night: keep its wet floor, its glass railing with the steel handrail, its lamp, the soft city lights behind, the rainy blue palette and the painting style; keep the designs of the man and of the boy"
+    }
+   ],
+   "prompt": "Night after rain on a city footbridge, seen at eye level from on the walkway itself, side on: the wide wet floor of the walkway fills the lower third of the picture; behind it the glass railing with its steel handrail runs right across the picture, and beyond it the soft lights of city towers in the rainy blue night; one tall street lamp stands at the left third with a warm pool of light under it. At the right edge of the picture a stair arrives at the walkway from below (only its handrail post and its top step show at the edge). the man (twenty-five: messy dark-brown hair with its upright tuft, glasses, light-blue shirt with rolled sleeves, dark-grey trousers, black shoes, a lanyard with a white card) is just coming up the top step at the right edge onto the walkway, hurrying, in mid-stride, leaning forward a little, in side view facing left, whole from head to feet, about 55 percent of the picture's height. The walkway is wide and solid; nothing of the street below is visible. Nobody else."
+  },
+  "cty_smile_a": {
+   "kind": "key",
+   "composite": 265.4,
+   "who": [
+    "boy"
+   ],
+   "prompt": "Close on the boy of the boy sheet on an overpass at night after rain: from the chest up, his straw hat on, facing three-quarters to the right, looking at someone coming toward him from the right, a quiet, open face; surrounded by a soft warm golden glow of his own, as if a summer afternoon shone on him alone, which lights his face and hat; behind him, soft and out of focus, the city's lights and lamp glows. He fills the left-centre of the picture, his face about 40 percent of the way down."
+  },
+  "cty_photo_b": {
+   "kind": "key",
+   "edit": "cty_photo_a",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "prompt": "A few seconds later, just after the photograph was taken: the three stand on the same spot of grass, their feet planted, now with their arms round each other's shoulders, bursting out laughing: the tall one at the left throws his head back laughing; the hero in the middle doubles over a little, laughing with his eyes squeezed shut, his cap pushed askew; the small one at the right leans his head against the hero's shoulder, laughing, his glasses crooked. Same sizes as before; both feet of each of them on the grass."
+  },
+  "cty_part_b": {
+   "kind": "key",
+   "edit": "cty_part_a",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "prompt": "Two seconds later: the taxi has driven out of the picture at the right (the near lane is empty). The coach has driven on to the left along the far lane and only its back end is still in the picture at the left edge. The friend with round glasses is a few steps further to the left along the far pavement, half hidden by the bus shelter. The hero stands on exactly the same spot, his feet unmoved, his left hand still on the suitcase handle, and his right hand raised high above his shoulder, waving."
+  },
+  "cty_caps_a": {
+   "kind": "key",
+   "composite": 203.2,
+   "who": [
+    "student",
+    "mates"
+   ],
+   "refs": [
+    {
+     "id": "cty_gowns",
+     "as": "the model sheet of the three friends in their graduation gowns: keep each face, hair, gown, hood colour and cap exactly (the tall one with long wavy hair, the hero with thin rectangular glasses and the upright tuft, the small one with round glasses)"
+    },
+    {
+     "id": "cty_photo_a",
+     "as": "the shot just before, on the same lawn: the same three friends in the same gowns, the same bright June light; keep their faces, hair and gowns"
+    }
+   ],
+   "prompt": "From low down on the lawn looking up against a deep blue June sky with big white cumulus clouds, leafy tree crowns at the left and right edges, the top of the red-brick library low at the left. The three friends, seen from below from the chest up, close together, the tall one at the left, the hero in the middle, the small one at the right, in their black gowns with crimson hoods: they have just flung their caps up: their arms are stretched high above their heads, hands open and empty, their faces turned up to the sky, laughing with open mouths, their hair tousled, no caps on their heads. They fill the lower half of the picture; their raised hands reach up to about 40 percent of the picture's height from the top, so that a wide band of open sky stays above them. No caps anywhere in the picture: the sky is empty."
+  },
+  "cty_huddle_a": {
+   "kind": "key",
+   "composite": 206.5,
+   "who": [
+    "student",
+    "mates"
+   ],
+   "refs": [
+    {
+     "id": "cty_gowns",
+     "as": "the model sheet of the three friends in their graduation gowns: keep each face, hair, gown, hood colour and cap exactly (the tall one with long wavy hair, the hero with thin rectangular glasses and the upright tuft, the small one with round glasses)"
+    },
+    {
+     "id": "cty_photo_a",
+     "as": "the shot just before, on the same lawn: the same three friends in the same gowns, the same bright June light; keep their faces, hair and gowns"
+    }
+   ],
+   "prompt": "Closer, on the same lawn in bright June light (the library and the trees behind them soft and out of focus): the three friends from the waist up, bareheaded, in their black gowns with crimson hoods, pressed together with their arms round each other's shoulders, heads close together: the tall one at the left, the hero in the middle, the small one at the right. They are laughing up at the sky, the hero's hair messed, its tuft standing up. They fill the middle of the picture, their heads about a third of the way down; the bottom of the picture cuts them at the waist. Exactly two arms each: the outer arms of the tall one and the small one hang or rest on their own chests."
+  },
+  "cty_steps_a": {
+   "kind": "key",
+   "who": [
+    "student"
+   ],
+   "refs": [
+    {
+     "id": "cty_sunset_a",
+     "as": "the shot just before, the same evening: the same young man in the same clothes with the same suitcase, the same sunset light and the same subway entrance"
+    }
+   ],
+   "prompt": "Looking down a wide stone stairway into a subway entrance at sunset, the camera at the top of the stairs a little above and behind the young man: the steps run straight down away from us into the station, every tread and riser clearly drawn one by one, their front edges catching the orange light of the low sun behind us; stone side walls with metal handrails on both sides; at the bottom, the cool white-green light of the station hall (no signs). The young man (olive hoodie, jeans, backpack), seen from behind, stands on the top landing at the edge of the first step, left of the centre, about half the picture's height, his right hand holding the extended handle of his rolling suitcase, which stands upright beside him on the landing; his long shadow falls down the steps in front of him. Nobody else on the stairs."
+  },
+  "cty_plat_b": {
+   "kind": "key",
+   "edit": "cty_plat_a",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "cty_board_a",
+     "as": "the next shot, at a door of this same train: keep the train's design and colours exactly (light grey with a green band, windows with hanging straps)"
+    }
+   ],
+   "prompt": "Four seconds later: a light-grey subway train with a green band has pulled in and now stands along the whole platform, its side seen straight on, filling the track from the left edge to the right edge and hiding the lower part of the far wall (the three colour panels above it stay visible); two of its double doors are open, the lit inside crowded with standing passengers holding straps. The commuters stand where they were, now turned a little toward the open doors, one or two stepping forward; the man in the light-blue shirt has lowered his phone and looks up at the train; the sleepy young man is awake. Nobody has moved more than a step."
+  },
+  "cty_board_b": {
+   "kind": "key",
+   "edit": "cty_board_a",
+   "who": [
+    "man"
+   ],
+   "prompt": "Two seconds later: everyone has squeezed into the car and the doorway is packed. The man of the sheet now stands just inside the doorway on the car's floor, turned round to face us, pressed between the woman with the tote bag and the man with the backpack (both now inside, side on), his shoulder bag against his chest, his eyes wide, looking past us to the left along the platform as if he has seen someone. The platform floor in front of the door is empty."
+  },
+  "cty_door_m": {
+   "kind": "key",
+   "edit": "cty_door_a",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "prompt": "Three seconds later: the doors have just closed: two door leaves, each with a tall window, have slid out of the walls and meet in the middle of the doorway. Through their windows the platform is still seen: the boy in the straw hat is now further to the right, smaller, walking away along the platform to the right, seen from behind, one hand holding his hat on, still in his own warm golden glow; two commuters hurry the other way. The man in the right foreground is exactly as before."
+  },
+  "cty_office_b": {
+   "kind": "key",
+   "edit": "cty_office_a",
+   "who": [
+    "man"
+   ],
+   "prompt": "Four seconds later: everything is the same, except that the man has stopped typing: his hands rest still on the keyboard, he sits back a little, and his head is raised: he looks past his monitor toward the dark windows at the far end of the floor, a tired, empty look."
+  },
+  "cty_pan_call_a": {
+   "kind": "key",
+   "who": [
+    "man",
+    "grandma"
+   ],
+   "refs": [
+    {
+     "id": "cty_pan_phone",
+     "as": "an earlier painting of this picture: keep the hand, the phone and the room behind it"
+    }
+   ],
+   "prompt": "A close view of the man's hand (light-blue shirt cuff) holding his new smartphone upright in the middle of the picture, his thumb on its edge, in his small room in the evening with a warm lamp behind, out of focus. On the phone's screen, a video call: the grandmother of the sheet, her face far too close to her own phone's camera so that it fills the screen, laughing with her eyes crinkled, one hand waving beside her face; a small inset picture of the man in the screen's top corner. The phone and the hand fill the middle of the picture from about 15 to 85 percent of its height. No letters or icons on the screen."
+  },
+  "cty_pan_room_a": {
+   "kind": "key",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "cty_room",
+     "as": "his rented room: keep the room, its furniture, the window and the dusk light"
+    }
+   ],
+   "prompt": "His small rented room at dusk, seen in perspective, a little closer than the attached painting: the narrow bed along the wall, a small desk with a laptop, a noodle cup and a warm desk lamp switched on, his work shirts and an ID badge on a clothes rack; the window at the back, the city's towers outside turning blue, their windows starting to light. The man of the sheet sits on the end of the bed near the window in three-quarter view, sleeves rolled, tired but smiling, his bottom on the mattress and his feet on the floor; a grey tabby cat sits on the window sill beside him and leans its head into his raised right hand. Seated he is about 40 percent of the picture's height. Everything that matters lies between 20 and 80 percent of the picture's height."
+  },
+  "cty_pan_roof_a": {
+   "kind": "key",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "cty_roof",
+     "as": "the office rooftop: keep the place and the evening light"
+    }
+   ],
+   "prompt": "An office rooftop at dusk: a concrete parapet with a metal rail along it, a water tank and a vent, and beyond the rail the city's skyline under an orange and violet evening sky. The man of the sheet and a colleague (a stocky young man with short black hair, white shirt, loosened tie) lean side by side on the rail with their forearms, seen from behind and a little to the side, each holding a drink can, their heads turned toward each other, smiling tiredly. They are seen from the waist up and fill the middle band of the picture: their heads at about 35 percent of the picture's height, the rail at about 60 percent; everything that matters lies between 22 and 78 percent of the picture's height."
+  },
+  "cty_huddle_b": {
+   "kind": "key",
+   "edit": "cty_huddle_a",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "prompt": "Three seconds later: the same three in the same places, quieter now: the tall one, his left arm still round the hero's shoulders, ruffles the hero's hair with his other hand, grinning; the hero smiles softly with his eyes half closed, his head tilted toward the small one; the small one rests his head on the hero's shoulder, smiling with his eyes closed. Each has exactly two arms."
+  },
+  "cty_steps_b": {
+   "kind": "key",
+   "edit": "cty_steps_a",
+   "who": [
+    "student"
+   ],
+   "prompt": "Two seconds later: he has walked down the stairs and is now six steps lower, seen from behind, a little smaller, in the middle of the stairs: his left foot on one step and his right foot coming down onto the next step below, mid-stride; his rolling suitcase follows him down one step behind and above him, tilted back onto its wheels, its handle in his right hand. His long shadow now falls ahead of him further down the steps. The stairway, the walls, the handrails and the light are exactly as before; the landing at the bottom of the picture is empty."
+  },
+  "cty_glass_b": {
+   "kind": "key",
+   "composite": 256.3,
+   "who": [
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cty_glass_a",
+     "as": "the same shot a few seconds earlier, before the camera pushed down through the window: the same street, lamp, boy and night light"
+    }
+   ],
+   "prompt": "The same wet street at night seen from high above, much closer now (the window and the reflection are gone): the boy of the boy sheet stands on the wet paving in the warm pool of the single street lamp, seen steeply from above, his face turned straight up at us, his straw hat tipped back, a small smile, surrounded by a soft warm golden glow of his own, as if a summer afternoon shone on him alone; the curved lamp post rises beside him at the left, its lamp glowing; the wet paving and the kerb glisten with reflections. He is about 22 percent of the picture's height, in the middle of the picture."
+  },
+  "cty_stands_b": {
+   "kind": "key",
+   "edit": "cty_stands_a",
+   "who": [
+    "man"
+   ],
+   "prompt": "Two seconds later: the man has gone from the middle window (he has run off out of view): his office chair stands pushed back from the desk, turned aside, empty; his desk is as it was. The colleagues in the left and right windows still sit typing exactly as before, in the same poses."
+  },
+  "cty_arrive_b": {
+   "kind": "key",
+   "edit": "cty_arrive_a",
+   "who": [
+    "man"
+   ],
+   "prompt": "Three seconds later: the man has come onto the walkway and stands in the middle of the picture, in the middle of the walkway away from the railing: upright, his hands on his hips, catching his breath after hurrying, in side view facing left, his chin level, looking along the walkway to the left; a soft warm golden light from beyond the left edge of the picture touches his face, his shirt and the wet floor in front of him. Same size as before. The top of the stair at the right edge is empty."
+  },
+  "cty_over_a": {
+   "kind": "key",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cty_meet_a",
+     "as": "the same footbridge walkway on the same night: keep its wet floor, its glass railing with the steel handrail, its lamp, the soft city lights behind, the rainy blue palette and the painting style; keep the designs of the man and of the boy"
+    }
+   ],
+   "prompt": "The same footbridge walkway on the same rainy night, seen from behind the man, looking along the walkway to its far end. In the foreground at the right the man stands seen from behind, from the thighs up (his messy dark-brown hair with its upright tuft, the back of his light-blue shirt with rolled sleeves, the cord of his lanyard at his neck), about 70 percent of the picture's height. The wide wet floor of the walkway runs away from us in perspective between its two glass railings, with tall street lamps along it and their warm reflections on the floor. At the far end of the walkway, small (about 12 percent of the picture's height), the boy (eight years old: straw hat with a red band, yellow T-shirt, dark shorts, sandals) stands still facing us in a soft warm golden glow of his own, as if a summer afternoon shone on him alone; its light spills on the wet floor round him. Beyond, city towers with lit windows in the rainy blue night. The walkway is wide and solid; nothing of the street below is visible."
+  },
+  "cty_smile_b": {
+   "kind": "key",
+   "edit": "cty_smile_a",
+   "who": [
+    "boy"
+   ],
+   "prompt": "Two seconds later: the same boy in the same place smiles: his eyes crinkle almost closed, his cheeks lift, his head tilts a little toward the right. The warm golden glow on his face is a little stronger. Nothing else changes."
+  },
+  "cty_meet_a": {
+   "kind": "key",
+   "composite": 267.6,
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cty_smile_a",
+     "as": "the boy in a close shot on this same overpass a moment later: the same boy, hat and light"
+    },
+    {
+     "id": "cty_arrive_a",
+     "as": "the shot just before on the same overpass: the same man, his clothes, the same wet night light"
+    }
+   ],
+   "prompt": "On the overpass deck at night after rain, side on, at a child's eye height: the far railing (glass panels with a steel top rail) runs across the picture behind them, a lamp post at the left, the city's lights and the red and white car lights blurred beyond, the wet deck shining. The boy (straw hat, yellow T-shirt, navy shorts, sandals) stands left of the centre, facing right, hands at his sides, surrounded by a soft warm golden glow of his own, as if a summer afternoon shone on him alone. The man walks in from the right toward him, about two strides away, mid-stride, facing left, his eyes on the boy. Both stand with their feet on the deck; the man is about 55 percent of the picture's height and the boy about 70 percent of the man's height."
+  },
+  "cty_door_b": {
+   "kind": "key",
+   "edit": "cty_door_m",
+   "who": [
+    "man"
+   ],
+   "prompt": "Three seconds later, inside the dark tunnel: the windows of the two closed door leaves and the window in the car wall at the left are black now (the platform and the people are gone), and in the black glass of the door's right window the man's own reflection shows faintly: his face with glasses, head bowed. His right hand is raised and lies flat on the glass of the right door leaf's window, fingers spread; his shoulder has moved a little toward the door. The car's lit interior, the seat, the pole and the straps are unchanged."
+  },
+  "cty_caps_b": {
+   "kind": "key",
+   "edit": "cty_caps_a",
+   "who": [
+    "student",
+    "mates"
+   ],
+   "prompt": "A second later: the same three in the same places, still looking up at the sky and laughing; their arms have come down: the tall one has his right arm round the hero's shoulders and points up at the sky with his left hand; the hero holds both fists up at shoulder height in a cheer; the small one shades his eyes with one hand, his other hand on the hero's back. No caps in the picture. Each has exactly two arms."
+  },
+  "cty_over_b": {
+   "kind": "key",
+   "edit": "cty_over_a",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "prompt": "A few seconds later: the man has walked several steps along the walkway toward the boy. He is now seen from behind whole, from head to feet, in mid-step, in the middle of the walkway, smaller (about 42 percent of the picture's height), a third of the way to the boy. The boy stands exactly where he stood, in his warm glow. Everything else exactly as it is."
+  },
+  "cty_meet_b": {
+   "kind": "key",
+   "edit": "cty_meet_a",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "prompt": "Four seconds later: the man has come up to the boy and kneels on his right knee on the deck one step in front of him, facing left, so that their faces are level; the boy, in exactly the same place with his feet unmoved, has taken off his straw hat and holds it out toward the man in both hands, smiling, his hair a little messed by the hat. The man's hands rest on his raised knee. Each has exactly two arms."
+  },
+  "cty_hat_a": {
+   "kind": "key",
+   "composite": 272,
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cty_meet_b",
+     "as": "the shot just before, on the same deck: the same two, the same clothes and the same night light"
+    }
+   ],
+   "prompt": "Closer on the two on the overpass deck at night after rain, side on, from their waists up, the far railing and the blurred city lights behind them: the boy at the left, bareheaded, facing right, and the man at the right, kneeling, facing left, their faces at the same height and close; between them the boy's straw hat with its red band, which the boy holds out in both small hands while the man has taken it by the brim with both hands. The boy's warm golden glow lights both their faces. Each has exactly two arms; four hands on the hat in all."
+  },
+  "cty_wind_a": {
+   "kind": "key",
+   "composite": 274.25,
+   "who": [
+    "man",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "cty_meet_b",
+     "as": "the shot just before, on the same deck: the same two, the same clothes and the same night light"
+    },
+    {
+     "id": "cty_hat_a",
+     "as": "the close shot just before: the same two, the hat, the same light"
+    }
+   ],
+   "prompt": "A medium shot on the overpass deck at night after rain, side on, the far railing and the blurred city lights and car lights behind, the wet deck shining: the man kneels on his right knee right of the centre, facing left, holding the straw hat against his chest with both hands, looking at the boy; the boy, bareheaded, stands just in front of him at the left, facing him, smiling, his hands at his sides, surrounded by a soft warm golden glow of his own, as if a summer afternoon shone on him alone. The man kneeling is about 45 percent of the picture's height; the boy's head is level with the kneeling man's. Leave open deck at the left of the boy, room for him to step back two paces."
+  },
+  "cty_hat_b": {
+   "kind": "key",
+   "edit": "cty_hat_a",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "prompt": "Two seconds later: the boy has let go of the hat: his hands are lowered to his sides (out of the picture's bottom edge), and he smiles at the man; the man holds the straw hat against his chest with both hands, looking at the boy with a soft, moved face. Both in the same places and sizes as before."
+  },
+  "cty_wind_b": {
+   "kind": "key",
+   "edit": "cty_wind_a",
+   "who": [
+    "man",
+    "boy"
+   ],
+   "prompt": "Four seconds later: the boy has stepped back two paces to the left and stands facing the man, smiling, his feet on the deck, his hair and his T-shirt blown toward the left by a rising wind; the man has risen and stands upright, feet on the deck where he knelt, facing the boy, the straw hat held at his chest with both hands, his hair and shirt blown to the left. The boy's warm golden glow is a little brighter. Everything else is unchanged."
+  }
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "assets": {
+  "book_cover": {
+   "kind": "plate",
+   "letterbox": false,
+   "people": false,
+   "prompt": "The front cover of an old cloth-bound picture album, seen exactly from above, straight on, filling the whole frame edge to edge (nothing of the table shows): faded blue-green book cloth with a fine woven texture, a little worn and lighter at the edges, the spine's fold running down the far left edge. In the middle, a little above centre, a plain cream paper label with a thin dark border, completely blank. Soft warm morning light from the upper left."
+  },
+  "book_hand": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 4,
+   "prompt": "Four drawings of the man's right hand and forearm seen from directly above as it turns the page of a large book: only the hand and the forearm in the rolled light-blue shirt sleeve, coming in from the lower right corner of each drawing, fingers pointing to the upper left. 1 the hand reaching, open and relaxed, fingers slightly spread; 2 the hand pinching: the thumb and the forefinger pressed together as if holding the corner of a sheet of paper, the other fingers curled under; 3 the same pinch with the wrist turned over as the hand carries the sheet across to the left, the back of the hand toward the viewer; 4 the hand open again, flat, fingers together, as it smooths the page down. No page, no book and no paper in the drawings: the hand alone, all four at the same scale."
+  },
+  "boy_run16": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "boy_run",
+     "as": "the same boy's run drawn before in eight drawings: keep exactly this design, these proportions and this kind of run, and draw it now in sixteen drawings"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the boy running to the right in pure side view, his straw hat on, joyful, arms pumping: the sixteen successive drawings of ONE complete run cycle (two strides) for smooth hand-drawn animation, each drawing only a small step on from the one before, so that played in order they move fluidly and the sixteenth leads back into the first. Drawings 1 to 8 are the stride on the right leg (contact, down, push off, and four drawings of the flight with the left leg swinging through), drawings 9 to 16 the same stride on the left leg. The arm and leg nearer the viewer are in the normal colours, the far arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "dog_run16": {
+   "kind": "strip",
+   "who": [
+    "dog"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "dog_run",
+     "as": "the same dog's run drawn before in eight drawings: keep exactly this design and this kind of run, and draw it now in sixteen drawings"
+    }
+   ],
+   "prompt": "Sixteen drawings of the dog running to the right in pure side view at a happy gallop, ears back, tail streaming: the sixteen successive drawings of ONE complete gallop cycle for smooth hand-drawn animation, each drawing only a small step on from the one before, so that played in order they move fluidly and the sixteenth leads back into the first: gathering (all four paws under the body), the hind legs pushing off, full stretch in the air, the front paws reaching and landing, the body folding again. The far legs are in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "boy_away16": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "vil_c_walk",
+     "as": "the same boy's walk away from us drawn before in eight drawings: keep exactly this design, these proportions and this kind of walk, and draw it now in sixteen drawings"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the boy, wearing his straw hat, walking straight away from us, seen exactly from behind (his back, the back of his head, the back of his hat), relaxed and unhurried: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each drawing only a small step on from the one before, so that played in order they move fluidly and the sixteenth leads back into the first. Drawings 1 to 8 are the step on the left foot (the heel touches down ahead, the weight settles, the right leg passes and swings forward, its sole showing behind as it lifts), drawings 9 to 16 the same step on the right foot. The arms swing gently opposite to the legs; the body rises and sinks a little with each step and sways very slightly over the standing leg. His left arm and leg are in the normal colours, his right arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "dog_away16": {
+   "kind": "strip",
+   "who": [
+    "dog"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "vil_dog_away",
+     "as": "the same dog's trot away from us drawn before in eight drawings: keep exactly this design and this kind of trot, and draw it now in sixteen drawings"
+    }
+   ],
+   "prompt": "Sixteen drawings of the dog trotting straight away from us, seen exactly from behind (its rump, its curled tail held high, the backs of its ears), happy: the sixteen successive drawings of ONE complete trot cycle for smooth hand-drawn animation, in which the diagonal legs move together, each drawing only a small step on from the one before, so that played in order they move fluidly and the sixteenth leads back into the first. Drawings 1 to 8: the left front paw and the right hind paw reach forward, touch down, carry the body and push back while the other pair swings forward; drawings 9 to 16 the same with the right front paw and the left hind paw. The tail bobs gently from side to side; the body bounces only a little. All sixteen at exactly the same size."
+  },
+  "dragonfly8": {
+   "kind": "strip",
+   "people": false,
+   "n": 8,
+   "prompt": "Eight drawings of one red dragonfly flying to the right in pure side view, for hand-drawn animation: a slender scarlet body with a long thin tail held level, a round head with big dark eyes at the right end, and two pairs of long, narrow, glassy wings with fine veins, pale and half transparent (drawn in a pale blue-white with a thin outline). The eight drawings are ONE complete wing beat: 1 the wings raised high above the body; 2 and 3 coming down; 4 level, spread to the sides; 5 swept down below the body; 6 and 7 coming up again; 8 almost fully raised, leading back into the first. The body stays exactly the same in all eight; only the wings move. All eight at exactly the same size, the dragonfly filling most of its drawing's width."
+  },
+  "desk_top": {
+   "kind": "plate",
+   "prompt": "A wooden writing desk seen exactly from above (a flat top-down view; the desk top fills the whole frame edge to edge, nothing but the desk top is seen), in quiet early-morning light from a window out of frame at the upper left: warm sunlight lies across the old honey-brown wood in a broad soft band, with the soft dappled shadows of leaves and the faint shadow of one window bar. The whole middle of the desk is EMPTY bare wood: a clear area taking the middle three quarters of the width and the middle half of the height, where nothing at all lies. Things lie only along the edges: at the far left edge a child's old straw hat with a red band, half of it cut off by the picture's edge; in the upper right corner a white cup of tea on a saucer; in the lower left corner three or four old photographs lying loosely (their images soft and unreadable) and a pencil. Calm and a little nostalgic."
+  },
+  "book_page": {
+   "kind": "plate",
+   "letterbox": false,
+   "refs": [
+    {
+     "id": "book_cover",
+     "as": "the cover of the same album: the same book, light and style"
+    }
+   ],
+   "prompt": "The first page of an old picture album, seen exactly from above, straight on, filling the whole frame edge to edge (nothing of the table shows): thick cream album paper, slightly yellowed and a little darker toward the edges, with a faint soft texture; the binding's fold runs down the far left edge with a soft shadow beside it; along the right edge and along the bottom edge the thin stacked edges of the pages beneath just show. The page is completely blank and empty. Soft warm morning light from the upper left."
+  },
+  "book_inside": {
+   "kind": "plate",
+   "letterbox": false,
+   "refs": [
+    {
+     "id": "book_cover",
+     "as": "the outside of the same cover: the same cloth, colour, light and style"
+    }
+   ],
+   "prompt": "The inside of the front cover of an old cloth-bound picture album lying open, seen exactly from above, straight on, filling the whole frame edge to edge (nothing of the table shows): a cream endpaper, slightly yellowed and lightly foxed, pasted inside the cover; all round it a narrow border of the cover's faded blue-green book cloth turned over the board's edges; the binding's fold runs down the far RIGHT edge with a soft shadow beside it. Completely blank and empty. Soft warm morning light from the upper left."
+  },
+  "book_arm16": {
+   "kind": "strip",
+   "who": [
+    "man"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "book_hand",
+     "as": "the same hand and forearm drawn before in four drawings: keep exactly this design, these colours and proportions, and draw the whole action now in sixteen drawings"
+    }
+   ],
+   "prompt": "Sixteen drawings of the man's right forearm and hand seen from directly above: only the forearm in its rolled light-blue shirt sleeve and the hand; the forearm comes straight up from the bottom of each drawing and the fingers point to the top, leaning a little to the left. They are the sixteen successive drawings of ONE action for smooth hand-drawn animation, each only a small step on from the one before: a hand lying at rest on a table reaches forward, takes the edge of a book's cover between thumb and forefinger, carries it over to the left, lets it go and comes back to rest. 1 the hand lying flat and relaxed, palm down, fingers together; 2 the fingers lifting a little; 3 the hand raised, open and relaxed, reaching forward; 4 reaching, thumb and forefinger beginning to part; 5 thumb and forefinger apart, about to take hold; 6 thumb and forefinger closing; 7 pinching: thumb and forefinger pressed together as if holding the edge of a board, the other fingers curled under; 8 the same pinch, the wrist beginning to turn; 9 the pinch with the wrist turned further, the back of the hand toward the viewer; 10 the same, carrying; 11 the fingers beginning to open, letting go; 12 the hand open, palm down, fingers a little spread; 13 the hand relaxing as it draws back; 14 lowering, the fingers coming together; 15 almost flat; 16 lying flat and relaxed again, exactly as in the first drawing. No book, no paper and no table in the drawings: the forearm and hand alone, all sixteen at exactly the same size, the sleeve cut straight across at the bottom of each drawing."
+  },
+  "book2_cover": {
+   "kind": "plate",
+   "letterbox": false,
+   "people": false,
+   "refs": [
+    {
+     "id": "book_cover",
+     "as": "the plain cover this one replaces: keep exactly this view, this framing and these proportions (seen from straight above, filling the frame edge to edge, the spine's fold down the far left edge), and this warm morning light from the upper left"
+    },
+    {
+     "id": "fd_empty",
+     "as": "the place the album is about, as this film paints it: the little picture set into the cover is of this countryside at dawn"
+    }
+   ],
+   "prompt": "The front cover of a treasured old picture album of a country childhood, seen exactly from above, straight on, filling the whole frame edge to edge (nothing of the table shows), the spine's fold running down the far left edge. Bound in faded indigo-green linen, the weave just felt under the paint, worn paler along the edges; at the two right-hand corners small corner pieces of worn tan leather. A thin line of dulled gold runs round the cover a little in from its edge. In the upper middle of the cover, a small landscape picture is set into a shallow recess, like a miniature oil sketch under a narrow dull-gold fillet, about a third of the cover's width and a quarter of its height, its centre at 50% of the width and 30% of the height: flooded rice paddies at dawn with a narrow earth path running away to a low sun, and far down the path a tiny child in a straw hat, seen from behind. Below it, its centre at 50% of the width and 60% of the height, a plain cream paper label with a thin dark border, about 40% of the cover's width and 17% of its height, completely blank. From between the pages at the bottom edge, right of the middle, the end of a narrow red silk ribbon bookmark hangs out a little way. Nothing else: no writing anywhere. Painted, like every picture of this film, in impressionist oil: visible loaded brush strokes, broken colour, no outlines, no photographic texture; but a finely made, well-kept thing lovingly observed."
+  },
+  "book2_inside": {
+   "kind": "plate",
+   "letterbox": false,
+   "refs": [
+    {
+     "id": "book_inside",
+     "as": "the plain inside cover this one replaces: keep exactly this view, this framing and these proportions (the binding's fold down the far RIGHT edge, a narrow border of the cover's cloth turned over the board's edges all round), and this light"
+    },
+    {
+     "id": "book2_cover",
+     "as": "the outside of the same cover: the same indigo-green linen and the same hand"
+    }
+   ],
+   "prompt": "The inside of the front cover of the same old picture album lying open, seen exactly from above, straight on, filling the whole frame edge to edge: all round, a narrow border of the cover's faded indigo-green linen turned over the board's edges; inside it a hand-printed endpaper pasted down: warm cream paper printed all over, pale and quiet, with a small repeating pattern in soft sage green and faded ochre of ears of rice and tiny dragonflies, loosely block-printed, uneven as handwork is, lightly foxed with age. The binding's fold runs down the far RIGHT edge with a soft shadow beside it. Nothing lies on it; no writing. Painted, like every picture of this film, in impressionist oil: visible loaded brush strokes, broken colour, no outlines, no photographic texture; but a finely made, well-kept thing lovingly observed."
+  },
+  "book2_page": {
+   "kind": "plate",
+   "letterbox": false,
+   "refs": [
+    {
+     "id": "book_page",
+     "as": "the plain page this one replaces: keep exactly this view, this framing and these proportions (the binding's fold down the far left edge with a soft shadow beside it; along the right and bottom edges the thin stacked edges of the pages beneath), and this light"
+    },
+    {
+     "id": "book2_inside",
+     "as": "the inside cover that lies beside it: the same album and the same hand"
+    }
+   ],
+   "prompt": "The first page of the same old picture album, seen exactly from above, straight on, filling the whole frame edge to edge: a thick leaf of warm cream album paper with a soft deckled edge, slightly yellowed, a little darker and faintly foxed toward its edges; the binding's fold runs down the far left edge with a soft shadow beside it; along the right edge and along the bottom edge the thin stacked edges of the many pages beneath just show, and between them, right of the middle at the bottom, the narrow red silk ribbon bookmark runs down and out. The whole middle of the page is completely blank and empty (a picture will be mounted there): nothing drawn or written on it anywhere. Painted, like every picture of this film, in impressionist oil: visible loaded brush strokes, broken colour, no outlines, no photographic texture; but a finely made, well-kept thing lovingly observed."
+  },
+  "book3_cover": {
+   "kind": "plate",
+   "letterbox": false,
+   "people": false,
+   "refs": [
+    {
+     "id": "book2_cover",
+     "as": "the cover this one replaces: keep exactly this view, this framing and these proportions (seen from straight above, filling the frame edge to edge, the spine's fold down the far left edge), this faded indigo-green linen, this manner of painting and this warm morning light from the upper left; but take everything off it"
+    }
+   ],
+   "prompt": "The front cover of a treasured old picture album, seen exactly from above, straight on, filling the whole frame edge to edge (nothing of the table shows), the spine's fold running down the far left edge. Plain and quiet: faded indigo-green linen and nothing else on it: no picture, no label, no lines, no ornament, no corner pieces, no writing. Only the cloth itself: its weave just felt under the paint, a little paler and worn along the edges and at the corners, the soft light falling across it from the upper left so that the upper left is a little warmer and lighter and the lower right a little deeper. From between the pages at the bottom edge, right of the middle, the end of a narrow red silk ribbon bookmark hangs out a little way. Painted, like every picture of this film, in impressionist oil: visible loaded brush strokes, broken colour, no outlines, no photographic texture."
+  },
+  "book4_cover": {
+   "kind": "plate",
+   "letterbox": false,
+   "people": false,
+   "refs": [
+    {
+     "id": "book3_cover",
+     "as": "the plain cloth cover this one replaces: keep exactly this view, this framing and these proportions (seen from straight above, filling the frame edge to edge, the spine's fold down the far left edge, the red ribbon's end at the bottom edge), and this light"
+    },
+    {
+     "id": "fd_empty",
+     "as": "the country the album is about and the manner it is painted in in this film: this dawn, these paddies, this brush"
+    }
+   ],
+   "prompt": "The front cover of a treasured old picture album, seen exactly from above, straight on, filling the whole frame edge to edge (nothing of the table shows). Simple, with one idea only: the spine, a strip down the far left edge about 6% of the width, is faded indigo-green linen; the whole rest of the cover is ONE painting, an impressionist oil painted straight onto the cover's canvas, edge to edge, with no frame, no border, no label, no ornament and no writing. The painting is almost all sky: a wide, calm dawn sky in broad, soft, loaded strokes, pale gold low down and near the right, warm rose and peach across the middle, soft lilac toward the top, quiet and open, with no clouds drawn hard and nothing in the middle of it (words will be stamped there later). Only along the bottom, in the lowest fifth of the cover, the land: a low line of far violet hills, and under it a strip of flooded rice paddies catching the sky, with one narrow earth path running in from the bottom edge, and on it, very small, right of the middle, a child in a straw hat seen from behind. The paint is thick and alive, the brush strokes plainly seen, the canvas's weave showing at the worn edges and corners. From between the pages at the bottom edge the end of a narrow red silk ribbon bookmark hangs out a little way. Painted in this film's manner: impressionist oil, broken colour, no outlines, no photographic texture."
+  }
+ }
+}

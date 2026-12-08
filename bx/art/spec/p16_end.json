@@ -1,0 +1,106 @@
+{
+ "assets": {
+  "man_reach16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "fdh_fd_m7",
+     "as": "this same young man, drawn for the same shot: the FIRST drawing of the new sheet is exactly this figure (seen from behind and a little to his right, bare-headed, upright, both arms down, the straw hat hanging from his right hand on the right of the picture), and every drawing keeps his clothes, his colours, his proportions and his size"
+    }
+   ],
+   "prompt": "Sixteen drawings of the young man (twenty-five: untidy brown hair, thin glasses, light-blue shirt with the sleeves rolled up to the elbows, a thin dark lanyard cord at his collar, dark charcoal trousers, dark brown shoes), bare-headed, standing in one place in a field, seen from behind and a little to his right; a child's straw hat with a red band hangs from his RIGHT hand at his right side (on the right of the picture) in every drawing and does not move. A child he loves is running away from him, far off toward the LEFT of the picture. He turns his head to look after the child, reaches out toward the child with his empty LEFT arm (on the left of the picture), cannot bring himself to call, and lets the arm sink again, still looking: one continuous movement in sixteen even moments, eight in the upper row and eight in the lower, all at the same size, each standing on its row's ground line. Upper row: (1) exactly the reference figure: upright, seen from behind, both arms down, his head turned away from us; (2) his head begins to turn toward OUR LEFT; (3) his head half way round: the edge of his cheek and the rim of his glasses show on the left side of his head; (4) his head in clear profile facing the LEFT of the picture: we see his face from the side (forehead, glasses, eye, nose, mouth, chin), his eye fixed on something far away to the left, level; his shoulders have turned a little to follow; (5) the same head; his left hand just leaving his side; (6) his left arm rising toward the left, the elbow bent, the forearm leading, the hand at the height of his hip, opening; (7) the hand at the height of his waist, reaching out to the left; (8) the arm held out toward the left, the hand at the height of his chest, open, palm down, the fingers a little apart, the elbow still a little bent; his body leans a little to the left after his hand, his weight on his left foot; his lips parted as if about to call out. Lower row: (9) the furthest reach: as eight, a little further, leaning; (10) the same reach held; his fingers begin to curl; his lips close; (11) the hand closing slowly, the arm beginning to sink, his body coming upright again; (12) the arm half lowered, the elbow bent; (13) lower, the hand at the height of his hip; (14) the arm almost at his side; (15) both arms down, standing upright, his head still in profile to the left, looking far off; (16) the same, his head a little lowered, his eye still to the left: he goes on looking. Each drawing differs from the one before by one small, even step: no jump, no drawing twice. His legs and his feet do not move at all, his right arm and the hat do not move: only his head, his shoulders a little, and his left arm. From drawing four to drawing sixteen his head stays in profile facing the left of the picture, the same head each time. Natural proportions exactly as in the references (not a big-headed cartoon); the arm natural, never stiff; exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit by soft, even daylight from the upper left; plain colours, no rim light, no cast shadows."
+  },
+  "man_wave16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "fdh_fd_m7",
+     "as": "this same young man, drawn for the same shot (seen from behind, bare-headed, the straw hat hanging from his right hand on the right of the picture): his clothes, his colours, his proportions and his size are kept exactly in every drawing"
+    },
+    {
+     "id": "man_hat16",
+     "as": "the action that follows this one, at the same size: the LAST drawing of the new sheet is exactly the FIRST drawing of that sheet (seen straight from behind, both arms down, the hat held by its brim in his right hand beside his right thigh, his head a little bowed)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the young man (twenty-five: untidy brown hair, thin glasses, light-blue shirt with the sleeves rolled up to the elbows, a thin dark lanyard cord at his collar, dark charcoal trousers, dark brown shoes), bare-headed, standing in one place in a field, seen from behind; a child's straw hat with a red band hangs from his RIGHT hand at his right side (on the right of the picture) in every drawing and does not move. The child he was looking after has gone, far off to the LEFT of the picture, and only now, too late, he waves goodbye: a small, slow wave with his empty LEFT hand (on the left of the picture), and then he lets it sink and bows his head. One continuous movement in sixteen even moments, eight in the upper row and eight in the lower, all at the same size, each standing on its row's ground line. Upper row: (1) standing upright, seen from behind, both arms down, his head turned in clear profile to the LEFT of the picture (we see his face from the side: forehead, glasses, eye, nose, mouth, chin), looking far off to the left and a little up; (2) his left hand leaving his side; (3) his left arm rising at his left side, the elbow bending; (4) the hand at the height of his chest, out to the left of him; (5) the hand at the height of his shoulder, the elbow bent and pointing down, the palm open toward the left; (6) the hand up beside and a little above the height of his head, well out to the left, clear of his head, the palm open toward the left, the fingers together: the wave begins; (7) the forearm tipping outward to the left from the elbow, the upper arm almost still; (8) tipped furthest out to the left. Lower row: (9) the forearm coming back upright; (10) tipping a little inward, the hand still clear of his head; (11) upright again, the hand held up, still, open; a small sad smile on his face in profile; (12) the hand still up, the fingers beginning to close; (13) the arm coming down, the hand at the height of his shoulder, half closed; (14) the hand at the height of his waist; (15) the arm at his side; his head turning back away from us, half way, and beginning to bow; (16) seen straight from behind, both arms down, his head turned away from us and a little bowed: exactly the first drawing of the hat reference. Each drawing differs from the one before by one small, even step: no jump, no drawing twice. His legs and his feet do not move at all, his right arm and the hat do not move: only his left arm, and at the end his head. From drawing one to drawing fourteen his head stays in profile facing the left of the picture, the same head each time. No hand or arm ever crosses or touches the head. Natural proportions exactly as in the references (not a big-headed cartoon); the arm natural, never stiff; exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit by soft, even daylight from the upper left; plain colours, no rim light, no cast shadows."
+  },
+  "man_glance8": {
+   "kind": "strip",
+   "n": 8,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "walk3_man_00",
+     "as": "this same young man seen exactly in profile facing LEFT, with the child's straw hat on his head and no arms drawn: the FIRST drawing of the new sheet is this figure standing still with both feet together, and in every drawing his body from the collar down (shirt, lanyard, belt, trousers, shoes; no arms drawn at all, as here) is this same body, in exactly the same place and at the same size: only his head and his hat change"
+    }
+   ],
+   "prompt": "Eight drawings of the young man (twenty-five: untidy brown hair under a child's straw hat with a red band, thin glasses, light-blue shirt, a lanyard, dark charcoal trousers, dark brown shoes; NO ARMS drawn, exactly as in the reference: they are added later), standing still in exact profile facing the LEFT of the picture, feet together. He is walking away from the place of his childhood and, once, looks back at it over his shoulder; then he faces forward again and lifts his head. Only his head and his hat move; the body below the collar is the same in all eight drawings. In reading order, rows of four: (1) his head in exact profile facing left, level, calm, the mouth closed, looking ahead: the reference; (2) his head begins to turn back toward us: a three-quarter profile, both lenses of his glasses just showing; (3) his head turned toward us: his face seen almost from the front, his eyes already going to OUR RIGHT, behind him; (4) his head turned as far back over his shoulder as is natural: his face seen three-quarters, pointing toward the RIGHT of the picture (behind him), his eyes looking back to the right, his chin over his shoulder; the hat turns with his head; (5) the same look back, held, a little softer: his brows a little raised in the middle, a small sad smile, the eyes gentle: he is saying goodbye to it; (6) his head coming forward again: his face seen almost from the front, his eyes lowered; (7) a three-quarter profile facing left, nearly round; (8) his head in exact profile facing left again, the chin lifted a little, his eye on something far ahead, a small calm smile. The hat is the same hat in every drawing (the same size, the same straw, the same red band) and sits on his head the same way. His neck stays in the same place over his collar; the head turns on it, it does not move sideways. All eight at exactly the same size and height, each standing on its row's ground line. Natural proportions exactly as in the reference (not a big-headed cartoon). Lit by soft, even daylight from the upper left; plain colours, no rim light, no cast shadows."
+  },
+  "boy_farewell16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "boy_turn",
+     "as": "this same boy, drawn for the same shot: the first drawing of the new sheet is exactly the last drawing of this one (facing us, standing, arms at his sides, a warm small smile); keep his design, his colours, his proportions and his size exactly in every drawing"
+    },
+    {
+     "id": "boy_wave16",
+     "as": "an earlier sheet of the same wave: keep this layout, this size and this body; but the new wave is slower and wider, the hand never comes near his head, and his face is different: not laughing with a wide open mouth, but a warm, gentle goodbye"
+    }
+   ],
+   "prompt": "Sixteen drawings of the boy (eight years old, bare-headed: his untidy dark-brown hair; yellow T-shirt, dark navy shorts, brown sandals), seen from the front, standing in one place and waving goodbye with his whole arm to someone he will never see again (he does not know it; he is glad and kind): one continuous movement in sixteen even moments, eight in the upper row and eight in the lower, all at the same size, each standing on its row's ground line. His face in every drawing: his eyes open, bright and gentle, looking straight at us; a warm smile with the mouth only a little open (never a wide laughing mouth); his brows a little raised in the middle. Upper row: (1) facing us, standing, both arms at his sides, a warm small smile, looking at us; (2) his right arm (on OUR LEFT) just leaving his side; (3) the arm out low to his side; (4) the arm at the height of his waist, out to the side, the hand opening; (5) the arm at the height of his shoulder, straight out to the side, the hand open; (6) the arm above his shoulder, going up, he rises a little on his toes; (7) the arm up high and well out to the side, the hand open, all five fingers; (8) the top of the wave: the arm up high, out to the side, far clear of his head. Lower row, the wave itself, slow and wide, the whole arm swinging from the shoulder with the forearm following a little late: (9) the arm swinging outward and down a little, away from his head; (10) furthest out: the arm stretched out to the side a little above the height of his shoulder; (11) swinging up again; (12) up high again, the forearm upright, the hand a full hand's width and more out from his hair; (13) swinging outward again, a smaller swing; (14) out to the side, half way; (15) the arm up high and out to the side, the hand open wide, held; (16) the same as fifteen, held: the arm up high and out, his smile a little smaller and softer, his eyes on us. Each drawing differs from the one before by one small, even step of the arm: no jump, no drawing twice. His feet do not leave their place (from the sixth drawing he is up on his toes a little, and stays so), his body leans a little away from the raised arm, his other arm hangs at his side a little out for balance; his body, head and face change only slowly and a little from drawing to drawing, never suddenly. The waving hand is always wholly surrounded by empty background: no hand or arm ever crosses, touches or comes near the head or the hair. Exactly two arms and two legs; hands drawn simply but correctly, five fingers, in plain skin colour with no highlight on the finger tips. Natural proportions exactly as in the references, not a big-headed cartoon. Lit by soft, even daylight from the upper left; plain colours, no rim light, no cast shadows."
+  },
+  "fd_man": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "fd_empty",
+     "as": "the same place and the same moment: these paddies at dawn with the narrow earth path through them and the raised earth ridge it starts from: keep the manner exactly (this film's impressionist oil), the young rice in rows, the water's pinks and lilacs, the earth's ochres; only the view changes as described"
+    },
+    {
+     "id": "fd_close",
+     "as": "the opposite view from the same spot on the path: that picture looks along the path toward the low sun; the new one is painted from the same place and height, turned round, looking back the way the path came"
+    }
+   ],
+   "prompt": "The same paddies at dawn, seen from low down, at the eye height of a small child standing on the narrow raised earth path out in the fields, looking BACK along the path to where it begins. The low sun is directly behind the viewer: everything is lit from the front by its warm gold light, and the sky ahead is the cool side of the dawn sky: soft lilac and powder blue, with a few long clouds lit rose and gold from below. The path runs from the bottom centre of the picture straight away for a short distance and ends at a raised earth ridge that crosses the whole picture from left to right, its top edge at 80% of the height: a man will stand on the ridge at the mouth of the path, in the middle. On both sides of the path, close, the flooded paddies with young rice in rows, the water reflecting lilac and rose. Beyond the ridge, far smaller and paler: more paddies, then a low village in the morning haze (a few grey tiled roofs, a big old camphor tree, bamboo, a thread of smoke), and far violet hills along the horizon, which lies at 46% of the height. The upper half is open sky, calm, with room in it. No people, no animals, no birds, no writing. Scale: a man standing on the ridge in the middle with his feet at 82% of the height would be about 58% of the picture's height tall, his head against the open sky above the hills."
+  },
+  "man_watch16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "man"
+   ],
+   "refs": [
+    {
+     "id": "fdh_fd_m7",
+     "as": "this same young man seen from behind, drawn for the same scene: his clothes, his colours, his proportions; the child's straw hat with the red band that hangs from his right hand. The new sheet shows him from the FRONT"
+    }
+   ],
+   "prompt": "Sixteen drawings of the young man (twenty-five: untidy brown hair, thin glasses, light-blue shirt with the sleeves rolled up to the elbows, a thin dark lanyard cord at his collar with a small white card on his chest, dark charcoal trousers, dark brown shoes), bare-headed, seen from the FRONT, full figure, standing in one place in a field at dawn; a child's straw hat with a red band hangs from his RIGHT hand at his right side (on the LEFT of the picture, since he faces us) in every drawing and does not move. A flock of birds has just risen in front of him, where the child he was running after stood a moment ago; they wheel up over his head and are gone into the light behind us. He watches them go, and understands. One continuous piece of acting in sixteen even moments, eight in the upper row and eight in the lower, all at the same size, each standing on its row's ground line; his feet do not move. Upper row: (1) standing upright, both arms down, his face lifted, looking up above us: his eyes wide, his brows raised, his lips parted: astonished; (2) the same, his head lifting a little higher as he follows them up; (3) his head tipped back further, his eyes following; his hair and his collar stirred by the air of their wings; (4) looking almost straight up, his mouth a little open; (5) his head coming down again, turning a little to OUR LEFT as he follows them away toward the light; (6) his eyes fixed far away above us, his brows drawing together; (7) his breath caught: his lips close and press together, his shoulders rise a little; (8) his empty LEFT hand (on the RIGHT of the picture) coming up toward his chest. Lower row: (9) his left hand flat on his chest over his heart; his eyes shining with tears, his brows knit, his mouth pressed tight; (10) the same, his head bowing a little, his eyes closing; a tear on his cheek; (11) his head bowed, eyes closed, the hand gripping his shirt; his shoulders drop as he lets his breath go; (12) his eyes opening, still wet; his head beginning to lift; (13) his face lifted to the far light above us again, the tear on his cheek, his brows easing; (14) the beginning of a small unsteady smile; his hand loosening on his chest; (15) his hand coming down from his chest; the small smile, eyes wet, looking far away above us; (16) standing upright, both arms down, the hat in his right hand, a small sad smile, his eyes on the far light. Each drawing differs from the one before by one small, even step: no jump, no drawing twice. His face is drawn with care and is the same face in every drawing; the feeling is quiet and real, never exaggerated, never comic. His legs and feet and his right arm with the hat do not move at all. Natural proportions exactly as in the references (not a big-headed cartoon); exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit from the front by warm, soft, even light; plain colours, no rim light, no cast shadows."
+  }
+ }
+}

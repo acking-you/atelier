@@ -4,6 +4,7 @@ Colours are plain (r, g, b) float tuples in sRGB 0..1. Convert with `sk()` only
 at the moment of painting. All blends go through OKLab so that gradients keep
 their chroma and never pass through grey mud.
 """
+
 from __future__ import annotations
 
 import numpy as np
@@ -17,7 +18,7 @@ def hex_rgb(h: str) -> RGB:
 
 
 # ---- spec palette (creative_spec.mv.palette) ------------------------------
-INK = hex_rgb("0E1320")          # ink-night: walker, nearest foreground; the black floor
+INK = hex_rgb("0E1320")  # ink-night: walker, nearest foreground; the black floor
 INDIGO = hex_rgb("1B2440")
 DUSK = hex_rgb("34406B")
 HEATHER = hex_rgb("6B5B8E")
@@ -37,20 +38,40 @@ COLLAR = hex_rgb("23262B")
 BLACK_FLOOR = (0x0E, 0x13, 0x20)  # per-channel 8-bit floor applied by post
 
 NAMES = {
-    "ink": INK, "indigo": INDIGO, "dusk": DUSK, "heather": HEATHER, "rose": ROSE,
-    "persimmon": PERSIMMON, "amber": AMBER, "paper": PAPER, "sand_lit": SAND_LIT,
-    "sand_shadow": SAND_SHADOW, "slate": SLATE, "rain": RAIN, "mint": MINT,
-    "scarf": SCARF, "sienna": SIENNA, "collar": COLLAR,
+    "ink": INK,
+    "indigo": INDIGO,
+    "dusk": DUSK,
+    "heather": HEATHER,
+    "rose": ROSE,
+    "persimmon": PERSIMMON,
+    "amber": AMBER,
+    "paper": PAPER,
+    "sand_lit": SAND_LIT,
+    "sand_shadow": SAND_SHADOW,
+    "slate": SLATE,
+    "rain": RAIN,
+    "mint": MINT,
+    "scarf": SCARF,
+    "sienna": SIENNA,
+    "collar": COLLAR,
 }
 
 
 # ---- OKLab -----------------------------------------------------------------
-_M1 = np.array([[0.4122214708, 0.5363325363, 0.0514459929],
-                [0.2119034982, 0.6806995451, 0.1073969566],
-                [0.0883024619, 0.2817188376, 0.6299787005]])
-_M2 = np.array([[0.2104542553, 0.7936177850, -0.0040720468],
-                [1.9779984951, -2.4285922050, 0.4505937099],
-                [0.0259040371, 0.7827717662, -0.8086757660]])
+_M1 = np.array(
+    [
+        [0.4122214708, 0.5363325363, 0.0514459929],
+        [0.2119034982, 0.6806995451, 0.1073969566],
+        [0.0883024619, 0.2817188376, 0.6299787005],
+    ]
+)
+_M2 = np.array(
+    [
+        [0.2104542553, 0.7936177850, -0.0040720468],
+        [1.9779984951, -2.4285922050, 0.4505937099],
+        [0.0259040371, 0.7827717662, -0.8086757660],
+    ]
+)
 _M1I = np.linalg.inv(_M1)
 _M2I = np.linalg.inv(_M2)
 
@@ -131,3 +152,25 @@ def sk(c: RGB, a: float = 1.0) -> int:
 
 def luma(c: RGB) -> float:
     return float(to_oklab(c)[0])
+
+
+def match_colour(a: np.ndarray, b: np.ndarray, where=None) -> np.ndarray:
+    """Picture a (h, w, 3, 0..255) with its colours brought to those of b, the same view: each of
+    OKLab's three channels mapped so that its distribution is b's (where, a mask of both pictures,
+    says where to compare them; else everywhere). Distributions, not pixel against pixel: two
+    renderings of one rainy street do not line up, and a fit between them flattens the contrast.
+    For an edit of a picture whose colours have drifted (each edit a little bluer, or greyer)."""
+    x = to_oklab(a.reshape(-1, 3).astype(np.float64) / 255.0)
+    y = to_oklab(b.reshape(-1, 3).astype(np.float64) / 255.0)
+    if where is not None:
+        m = where.reshape(-1)
+        xs, ys = x[m], y[m]
+    else:
+        xs, ys = x, y
+    qs = np.linspace(0.0, 1.0, 513)
+    out = np.empty_like(x)
+    for c in range(3):
+        out[:, c] = np.interp(
+            x[:, c], np.quantile(xs[:, c], qs) + qs * 1e-9, np.quantile(ys[:, c], qs)
+        )
+    return (np.clip(from_oklab(out), 0.0, 1.0) * 255.0).reshape(a.shape).round().astype(a.dtype)

@@ -1,0 +1,170 @@
+{
+ "shots": {
+  "cam_d": {
+   "t0": 147.527,
+   "t1": 151.97,
+   "tail": 0.1,
+   "first": "cam_d_a",
+   "last": "cam_d_b",
+   "camera": "The camera tilts down slowly and steadily from the sky to the plaza, comes to rest at eye level at <149.75>s, and then holds still.",
+   "say": "A bright late-summer morning at the university's main gate. As the camera comes down, the plaza appears: the student with the round glasses, the olive hoodie and the dark grey backpack stands still in the open middle of the plaza, seen from behind, his right hand on the raised handle of his dark-teal suitcase beside him. At <149.2>s he tips his head back and looks up at the gate. At <150.87>s he starts walking toward it at an easy pace, pulling the suitcase on its wheels at his right side, and keeps walking steadily to the end, getting a little smaller. Further on, two families walk toward the gate with their luggage, seen from behind; at each red tent a volunteer in a white T-shirt waves. The gate, the towers, the tents and the clouds do not move."
+  },
+  "cam_e": {
+   "t0": 151.97,
+   "t1": 156.42,
+   "tail": 0.1,
+   "first": "cam_e_a",
+   "last": "cam_e_b",
+   "camera": "The camera tracks to the right beside the riders at their speed, so that they keep their places in the picture while the avenue slides past behind them from right to left.",
+   "say": "A sunny autumn afternoon on the ginkgo avenue. Three friends ride their bicycles from left to right along the path at the same steady speed, one behind the other, the gaps between them staying the same; their feet turn the pedals steadily and the wheels roll on the path. The tall roommate in the rust-orange hoodie with the guitar on his back, in front, looks back over his shoulder and talks from <152.8>s to <155.2>s, then faces forward again. The student in the olive hoodie, in the middle, laughs back at him from <153.5>s, his head tipping back. The small roommate in the striped sweater rides behind, smiling. Nobody leaves the path, nobody stops."
+  },
+  "cam_e2": {
+   "t0": 156.42,
+   "t1": 162.79,
+   "tail": 0.1,
+   "first": "cam_e2_a",
+   "last": "cam_e2_b",
+   "camera": "The camera tracks to the right close beside the student at his speed, so that he keeps his place in the middle of the picture while the avenue slides past behind him from right to left.",
+   "say": "The student in the olive hoodie rides his light-blue bicycle at a steady speed, laughing at what the tall roommate ahead of him at the right says over his shoulder (<156.6>s to <157.9>s). At <158.0>s the small roommate in the striped sweater rides in from the left edge on his dark-red bicycle, standing on his pedals, and by <159.6>s he has drawn level just behind the student, sits down and rides on beside him at the same speed. At <159.46>s the student looks up as a gust shakes the trees; he lets go of the handlebar with his right hand, reaches up and at <160.15>s snatches at the air above his head, closing his hand. At <160.86>s he holds up a single gold ginkgo leaf by its stalk at shoulder height to show the others, beaming; the tall one looks back at it and laughs, the small one laughs. His left hand stays on the handlebar the whole time; all wheels stay on the path."
+  },
+  "cam_f": {
+   "t0": 162.79,
+   "t1": 168.61,
+   "tail": 0.1,
+   "first": "cam_f_a",
+   "last": "cam_f_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Golden hour on the ginkgo avenue. The student in the olive hoodie with his dark grey backpack walks away from us down the middle of the path at an easy, steady pace, one step a beat, never stopping, getting smaller and smaller as he goes toward the low sun; his arms swing, his backpack bobs a little, his long shadow follows him on the path. He does not turn round. The trees stand still; only their leaves stir a little in the light."
+  },
+  "cam_g": {
+   "t0": 168.61,
+   "t1": 169.74,
+   "tail": 0.1,
+   "first": "cam_g_a",
+   "last": "cam_g_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Night in the dormitory, three friends on low stools round the hotpot. The tall roommate in the rust-orange hoodie strums his guitar and sings; the small roommate in the striped sweater laughs with his head thrown back; the student in the olive hoodie laughs with them. At <169.1>s the phone lying on the table in front of the student lights up; at <169.3>s he looks down at it and his laugh fades into a quiet face, while the other two go on laughing and singing. Nobody gets up; the stools and the table stay where they are."
+  },
+  "cam_g2": {
+   "t0": 169.74,
+   "t1": 170.58,
+   "tail": 0.1,
+   "first": "cam_g2_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Seen from straight above: the phone lies on the wooden table, its screen lit with the grandmother's small smiling picture, and buzzes in short bursts, trembling slightly on the wood but staying in place. The student's hand lies beside it; at <170.12>s his fingers lift a little and curl toward the phone. Nothing on the screen changes; nothing else on the table moves."
+  },
+  "cam_g3": {
+   "t0": 170.58,
+   "t1": 172.526,
+   "tail": 0.1,
+   "first": "cam_g_b",
+   "last": "cam_g3_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The dormitory, the three on their stools round the hotpot. The student in the olive hoodie looks down at the lit phone in front of him with a small quiet smile. At <171.1>s his right hand moves to the phone and his thumb presses its side; at <171.41>s its screen goes dark, and his hand rests on the table beside it. At <171.97>s he lifts his head, turns to the tall roommate and laughs with them again. All the while the tall one strums his guitar and sings and the small one laughs. Nobody gets up; the stools and the table stay where they are."
+  },
+  "cam_g4": {
+   "t0": 172.526,
+   "t1": 173.37,
+   "tail": 0.1,
+   "first": "cam_g4_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Seen from straight above: the phone lies dark and still on the wooden table. Soft shadows of the friends' heads and arms pass slowly over the table as they laugh and sway out of view, and the warm lamplight wavers a little. The phone, the bowl, the can and the pot do not move."
+  },
+  "cam_h": {
+   "t0": 173.37,
+   "t1": 178.09,
+   "tail": 0.1,
+   "first": "cam_h_a",
+   "last": "cam_h_b",
+   "camera": "The camera holds still on the bench, then from <176.05>s tilts slowly down past the stone edge onto the water and comes to rest at <177.55>s.",
+   "say": "A calm night by the campus lake. The student and the girl sit side by side on the bench in the lamp's light, shoulders touching, sharing one pair of white earphones; their heads nod a little to the music. At <175.85>s she leans her head onto his shoulder and he glances down at her with a soft smile; they stay like that. Nobody walks by, and nobody sits on the empty stone edge to the right of the bench. As the camera comes down, the dark water shows their rippling reflection, and beside it, below the empty stone edge, the reflection of a small boy in a straw hat sitting with his knees drawn up, glowing with a warm light of his own: he is only in the water, never on the bank. The water ripples gently; the reflections waver but keep their places."
+  },
+  "cam_i": {
+   "t0": 178.09,
+   "t1": 179.98,
+   "tail": 0.1,
+   "first": "cam_i_a",
+   "last": "cam_i_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Seen from straight above: the student's hands rest on the open sketchbook with its crayon drawings. At <178.75>s his right hand lifts the right half of the book by its outer edge and folds it over; it stands upright on the spine at <179.1>s and comes down closed over the left page at <179.62>s; his right hand settles flat on the closed cover, his left hand at its edge. The book's spine stays where it is; the desk and the things on it do not move."
+  },
+  "cam_i2": {
+   "t0": 179.98,
+   "t1": 180.93,
+   "tail": 0.1,
+   "first": "cam_i2_a",
+   "last": "cam_i2_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "At floor level under the bed: the student's hand pushes the small tied box steadily along the floor, in under the bed and into the shadow, the box sliding flat on the tiles without lifting or tumbling. At <180.3>s he lets go; his hand stays resting on the floor at the edge of the shadow, fingers open, and the box sits still in the dark."
+  },
+  "cam_j": {
+   "t0": 180.93,
+   "t1": 184.74,
+   "tail": 0.1,
+   "first": "cam_j_a",
+   "last": "cam_j_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "A grey rainy evening on the ginkgo avenue. The girl under her dark navy umbrella walks steadily away down the middle of the wet path; at <182.7>s she slows and stops; at <183.2>s she half turns her head to the left as if to look back, but does not turn round; at <184.35>s she walks on, away. The student stands in the left foreground and does not move from the spot: his feet stay exactly where they are, his arms hang; he watches her; from <183.6>s his head slowly goes down and his right hand closes into a loose fist. Puddles ripple; the bare trees stand still."
+  },
+  "cam_j2": {
+   "t0": 184.74,
+   "t1": 187.05,
+   "tail": 0.1,
+   "first": "cam_j2_a",
+   "last": "cam_j2_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Close on the student in the grey rain, in profile, looking down the avenue after her; water runs down his soaked hair, drops slide on his glasses. At <185.55>s his gaze drops; at <186.14>s he shuts his eyes and his head bows a little; he stays like that, breathing. Far away down the avenue the girl's small umbrella goes on away into the grey mist until it is almost gone. His shoulders do not move."
+  },
+  "cam_k": {
+   "t0": 187.05,
+   "t1": 191.46,
+   "tail": 0.1,
+   "first": "cam_k_a",
+   "last": "cam_k_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "A packed job fair under cold white light. The whole crowd keeps moving: knots of young people in dark suits press toward the booths, raise their papers, crane their necks, turn to talk, squeeze past each other; near the camera shoulders and heads jostle. The student in the pale blue shirt stands on his toes holding his résumé up high. At <187.52>s the knot behind him surges forward past him and he staggers half a step to the left, his glasses knocked askew; at <187.94>s he pushes his glasses back up; at <188.35>s he raises his résumé high again; at <189.19>s he is bumped again from behind and lurches, the paper crumpling against his chest; from <189.75>s he stands still, holding the résumé flat against his chest with both hands, shoulders dropped, head lowered, while the crowd streams on round him. Everyone keeps their own face and clothes; feet stay on the floor; the booths do not move."
+  },
+  "cam_l1": {
+   "t0": 191.46,
+   "t1": 192.8,
+   "tail": 0.1,
+   "first": "cam_l1_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Night in the library reading room; everyone is quietly busy. The student at the near left writes in his notebook. The young woman at the near right turns a page. At the back two students whisper over one book, a girl stretches her arms above her head and lowers them, a man in glasses rubs his eyes, another reader puts a book into his bag. Everyone stays in their seat; the lamps stay lit."
+  },
+  "cam_l2": {
+   "t0": 192.8,
+   "t1": 193.63,
+   "tail": 0.1,
+   "first": "cam_l2_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Later in the library reading room. The student at the near left reads with his chin on his hand, then turns a page; the young woman at the near right turns a page; at the back the man in glasses rubs his eyes and the girl in the purple sweater writes. Everyone stays in their seat; nobody new comes in."
+  },
+  "cam_l3": {
+   "t0": 193.63,
+   "t1": 195.02,
+   "tail": 0.1,
+   "first": "cam_l3_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Later still in the library reading room. The student at the near left writes, bent over his notebook. The young woman at the near right slides her book into her tote bag and lifts the bag onto her shoulder, still sitting. Both stay in their seats; the empty seats stay empty."
+  },
+  "cam_l4": {
+   "t0": 195.02,
+   "t1": 196.95,
+   "tail": 0.1,
+   "first": "cam_l4_a",
+   "last": "cam_l4_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Near midnight, the library reading room dark but for one lamp. The student writes for a moment under his lamp; at <195.3>s he stops, lays down the pen, sits back in his chair and lifts his head, looking up over the dark empty room toward the far window; he stays like that, breathing slowly. Every other seat stays empty; the other lamps stay dark."
+  },
+  "cam_m": {
+   "t0": 196.95,
+   "t1": 198.64,
+   "tail": 0.1,
+   "first": "cam_m_a",
+   "last": "cam_m_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The dormitory washroom late at night. The student leans on the trough's rim with both hands, head down, the tap at his right hand running a thin steady stream; his shoulders rise and fall with slow breaths and his head sinks a little lower; he does not look up. In the mirror, the small boy in the straw hat stands quite still in the reflected doorway in his own warm light, looking at the student's back; he tilts his head a little. The real doorway at the right stays empty the whole time: nobody appears in it. Nothing else moves."
+  }
+ }
+}

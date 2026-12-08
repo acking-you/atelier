@@ -42,12 +42,14 @@ in Google Drive under `atelier/<work>/`.
     <td width="34%"><img src="assets/readme/buchongfeng-arc.jpg" alt=""></td>
     <td>
       <b>《不重逢》</b> · 华晨宇 · music film, 5:37<br>
-      A life on one road, in manga-style figures on painted sets: a village
-      childhood, a county-town school, the train, a university and a big city.
-      At each stage the man leaves his eight-year-old self a little further
-      behind, until a night on a footbridge, when the boy hands him back his
-      straw hat and runs home down the road of their life.<br>
-      <sub><code>bc/</code> (Motion Canvas, TypeScript on Canvas 2D) ·
+      A life told as one road: a village in the rice fields, a county-town
+      school, the green train, a university, a big city. At every stage the
+      boy he was at eight is left a little further behind, until on a night
+      overpass the boy hands him his straw hat and runs back down the whole
+      road into the sunrise. Oil canvases in Monet's manner, painted by our
+      own program and made to live: depth under every canvas, wind and breath, pages turned.<br>
+      <sub><code>bo/</code> (version 11, Python); <code>bx/</code> keeps versions 6 and 7
+      (codex pictures, a video model: rejected), <code>bc/</code> version 5, an ink handscroll ·
       <a href="docs/works/buchongfeng.md">work page</a></sub>
     </td>
   </tr>
@@ -74,8 +76,10 @@ is made four ways, from left to right:
 
 Each work names its toolchain on its page; the rules are in
 [AGENTS.md › Choosing a toolchain](AGENTS.md#choosing-a-toolchain).
-《好想爱这个世界啊》 is drawn in Python, as chalk; 《不重逢》 in Motion Canvas, as manga
-figures on painted sets.
+《好想爱这个世界啊》 is drawn in Python as chalk. 《不重逢》 is Python too: after an ink handscroll
+(`bc/`), pasted codex drawings and a video model between key frames (`bx/`, both rejected), the
+film is `bo/`: an album a person opens, its pictures and drawings made by codex and painted again
+by our own program, built one reviewed segment at a time.
 
 ### The steps
 
@@ -107,7 +111,9 @@ in the lyric lines.
 | --- | --- |
 | **Works** | [《好想爱这个世界啊》](docs/works/haoxiang.md) · [《不重逢》](docs/works/buchongfeng.md) · [《我离孤单几公里》](docs/works/woligudan.md) |
 | **hx film** | [Design](hx/DESIGN.md) · [Storyboard](hx/STORYBOARD.md) · [Chalk kit](hx/chalk/README.md) · [Scene guide](hx/scenes/README.md) |
-| **bc film** | [Design](bc/DESIGN.md) · [Storyboard](bc/STORYBOARD.md) · [Running and rendering](bc/README.md) |
+| **bo film** | [Design](bo/DESIGN.md) (version 12 of 《不重逢》: the rules the reviews set, the segments, the university's shots, commands) |
+| **bx film** | [Design](bx/DESIGN.md) · [How a shot was made](bx/PRODUCTION.md) · [Run](bx/README.md) (versions 6 and 7, rejected) |
+| **bc film** | [Story](bc/STORY.md) · [Design](bc/DESIGN.md) |
 | **Shared code** | [`mv/engine`](mv/engine/__init__.py) colour and primitives · [`mv/encode.py`](mv/encode.py) encoding |
 
 All pages: [docs index](docs/README.md).

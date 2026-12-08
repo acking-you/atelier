@@ -14,6 +14,17 @@ _tmp/
 *.mkv
 *.wav
 
-# Node toolchains (bc/): dependencies and builds come from the lockfile
+# canvases version 8 painted from the studies (bo/_attic/v8_tableaux/paint.py), about 1 GB
+bo/_cache/
+
+# generated pictures as codex returned them (bx/): the film uses the cut files beside them
+bx/art/raw/
+# shots conformed to frames (bx/flow.py pick): made from the takes, about 2 GB
+bx/art/clips/
+
+# the frame interpolator bx/flow.py uses for held drawings (fetched, see bx/README.md)
+bx/_tools/
+
+# Node toolchains (bc/, bx/): dependencies and builds come from the lockfile
 node_modules/
 dist/

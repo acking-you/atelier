@@ -1,0 +1,1041 @@
+{
+ "assets": {
+  "sch_station": {
+   "kind": "plate",
+   "layout": 72,
+   "prompt": "A small county-town bus station in the south of China on a clear early summer morning, seen exactly from the side at a low eye height (keep the layout's composition and camera). The lower third is an open bay of worn grey concrete with faded painted bay lines, running level across the whole picture, free and empty for a coach to stop in front of us. Behind the bay, the station's low hall: a long single-storey building with a deep canopy on thin square pillars, a long sign board along its roof carrying only abstract coloured blocks, a few benches in the shade under the canopy. Beyond the right end of the hall the town begins: a street of three- and four-storey shop houses with awnings, receding into warm morning haze. A low sun beyond the hall on the right: long cool shade across the near concrete, warm light on the far fronts, a pale blue sky with a few small clouds, overhead wires sagging across the sky. Nothing in the near foreground."
+  },
+  "sch_street": {
+   "kind": "plate",
+   "layout": 75,
+   "refs": [
+    {
+     "id": "anchor_school",
+     "as": "the same school seen from the street: keep its building (white tile, red-brown trim along the open corridors, blue-framed windows), its wall and railing, its style, palette and brushwork"
+    }
+   ],
+   "prompt": "A county-town street in the south of China on a summer morning, in one-point perspective straight up the middle of the road from a standing eye height (keep the layout's composition and camera): a two-lane asphalt road with pavements runs straight away from us to a cross road; three- and four-storey shop houses stand shoulder to shoulder on both sides, ground-floor shops with roller shutters half up, awnings, hanging shop signs and banners that carry only abstract coloured blocks and strokes, air-conditioner boxes, laundry on a balcony, a street tree on each side, parked scooters at the kerb on the left; at the far end of the street, across the cross road, the school: its gateposts and black iron railing and, behind them, the long white teaching building with red-brown trim. A low warm sun from the right: the right-hand row of houses throws long cool shadows across the road, the left-hand fronts glow, bands of sun fall through gaps between houses. Morning haze, a pale blue sky. The road in the lower half is clear for a figure walking away from us up the middle."
+  },
+  "sch_dorm": {
+   "kind": "plate",
+   "layout": 83.5,
+   "prompt": "A school dormitory room at night, lit only by moonlight, seen from the side at the height of the top bunks (keep the layout's composition): two metal bunk beds stand end to end along the back wall, head to head, their top bunks at the height of the middle of the picture, each with a thin mattress, a crumpled quilt and a pillow, the top bunks empty and clear; between them on the back wall a window with the full moon and blue night sky, its cold light falling in a pale patch across the bunks; enamel washbasins and plastic buckets under the lower bunks, towels on the rails, shoes on the floor, a door ajar at the far right with a thin line of warm corridor light. Deep blue night tones, the moonlight cool and silvery, the room quiet and a little bare."
+  },
+  "sch_dorm_close": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "sch_dorm",
+     "as": "the same dormitory room on the same night: keep its metal bunks, its window, its moonlight, palette and brushwork"
+    },
+    {
+     "id": "sch_snack",
+     "as": "the two boys who will sit on these two mattresses (they are drawn later, not in this picture): the two mattresses must lie side by side so that these two figures fit on them as they are drawn, the left boy on the left mattress and the right boy on the right one"
+    }
+   ],
+   "prompt": "The same dormitory at night, closer, seen from the side at the height of the top bunks: the head ends of two top bunks that stand end to end, so that their two thin mattresses lie in one line across the picture with only a narrow gap of a hand's width between them in the middle, where the two metal head rails stand back to back (low rails, no taller than a seated boy's waist). Each mattress has a crumpled quilt pushed to its outer end and is clear and empty in the half near the middle; the tops of the mattresses at about two thirds of the picture height. Behind them, in the middle, the window with the full moon and the blue night sky, its cold light falling across both mattresses from behind; the upper part of the picture is the dim wall and the window, empty; below the mattresses the bunks' frames and the floor in deep shadow. No people. Deep blue night tones, silvery moonlight."
+  },
+  "sch_class_night": {
+   "kind": "plate",
+   "layout": 88,
+   "prompt": "An empty classroom of a Chinese county-town high school at night, seen from the back of the room at the eye height of a seated student, looking toward the blackboard (keep the layout's composition and camera): the room is EMPTY of desks and chairs, the bare speckled terrazzo floor runs clear from the bottom of the picture to the low platform and the long green blackboard on the front wall (the blackboard carries only faint abstract chalk smudges); fluorescent tubes hang in rows from the ceiling, their cool white-green light flat over everything; along the left wall a row of tall windows black with night, the full moon small and bright in the second one, its glow on the sill; pale green-painted dado along the walls, a clock and a loudspeaker over the blackboard, a few posters of abstract coloured blocks on the right wall. Quiet, late, a little tired."
+  },
+  "sch_field": {
+   "kind": "plate",
+   "layout": 95.5,
+   "refs": [
+    {
+     "id": "anchor_school",
+     "as": "the same school seen from the street: keep its building (white tile, red-brown trim along the open corridors, blue-framed windows), its wall and railing, its style, palette and brushwork"
+    }
+   ],
+   "prompt": "The sports ground of the same county-town school on an early summer morning, seen from high up in front (from a third-floor window, looking down at about forty degrees), wide: a large flat field of worn grass fills most of the picture, empty and evenly lit, with faint white lines; around it the red running track curving at the far end; beyond the far track a low wall, a row of camphor trees and, at the top of the picture, the long white teaching building with its red-brown trim catching the low sun from the right; long soft morning shadows of the trees across the far track, light mist. The field is completely empty and level, ready for hundreds of students to stand on it in rows."
+  },
+  "sch_court": {
+   "kind": "plate",
+   "layout": 97,
+   "refs": [
+    {
+     "id": "anchor_school",
+     "as": "the same school seen from the street: keep its building (white tile, red-brown trim along the open corridors, blue-framed windows), its wall and railing, its style, palette and brushwork"
+    }
+   ],
+   "prompt": "The same school's outdoor basketball court at sunset, seen from a low lens at the edge of the court (keep the layout's composition): on the left the long teaching building rises dark against the low sun, its upper windows catching orange glints, its long shadow already lying across the left part of the court; the rest of the concrete court glows warm orange in the level light, painted lines faded; on the right a single basketball hoop on a steel post with its net, and at the court's edge two bicycles leaning on their stands by a lamp post; beyond the court a low wall, poplar trees and far low hills under a sky of orange, rose and violet bands with a few long clouds; the sun low in the middle distance. The court's floor in the lower third is open and clear for two boys playing."
+  },
+  "sch_coach": {
+   "kind": "prop",
+   "who": [
+    "teen"
+   ],
+   "n": 6,
+   "rows": 3,
+   "refs": [
+    {
+     "id": "sch_station",
+     "as": "the bus station the coach pulls into: light the coach as this place is lit (low morning sun from behind the hall on the right, cool shade on the side facing us, warm rim light on its roof and nose)"
+    }
+   ],
+   "prompt": "Six drawings of the same small white county coach with a blue stripe along its side, about nine metres long, a luggage rack on the roof with a few tied bundles, seen in exact side view facing right, every drawing at the same size and the same height, the coach's wheels standing on the same ground line in every drawing. Its passenger door is on the side facing us at the front, ahead of the front wheel: a two-leaf folding glass door with two steps inside. The windows show a dim interior with seat backs, no faces. 1 driving, the door closed, the wheels' hub caps and spokes in one position, a little dust at the rear wheel; 2 exactly the same, only the wheels turned an eighth of a turn; 3 stopped, the folding door half open; 4 stopped, the door fully folded open, the doorway empty, its two steps leading up into the dim inside; 5 the same as 4 with the boy (the attached model sheet: thirteen, tracksuit, no glasses, a navy-blue school backpack on his back with a rolled quilt in blue-and-white striped cloth strapped across its bottom) standing on the top step in the doorway facing us, one hand on the grab rail, looking down at the steps; 6 the same as 4 with the boy on the bottom step, leaning out, his front foot reaching down toward the ground, his hand still on the rail. The coach is identical in every drawing except its wheels, its door and the boy."
+  },
+  "sch_scooter": {
+   "kind": "prop",
+   "n": 4,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "sch_street",
+     "as": "the town street they ride across: light them as this street is lit (low warm morning sun from the right)"
+    }
+   ],
+   "prompt": "Four drawings, in exact side view, all moving to the right, at the same scale: 1 a middle-aged townswoman in a wide sun hat and a floral blouse riding a small pale-green electric scooter with a basket of vegetables on its footboard, her wheels in one position; 2 exactly the same, only the wheels turned; 3 an older man in a white vest and grey trousers riding a small red motorbike with a gas canister strapped on the back, his wheels in one position; 4 exactly the same, only the wheels turned. Both are relaxed, unhurried, part of the morning."
+  },
+  "sch_walk_back": {
+   "kind": "strip",
+   "who": [
+    "teen"
+   ],
+   "n": 8,
+   "refs": [
+    {
+     "id": "sch_street",
+     "as": "the street he walks up: light him as this street is lit (low warm sun from the right, his right side warm, his left side cool)"
+    }
+   ],
+   "prompt": "Eight full-body drawings of the boy (thirteen, tracksuit, no glasses, a navy-blue school backpack on his back with a rolled quilt in blue-and-white striped cloth strapped across its bottom) walking straight away from us, seen exactly from behind: the eight successive drawings of one complete walk cycle for hand-drawn animation. Both his hands hold the backpack's shoulder straps in front of his chest, so his arms stay close; his shoulders and the backpack sway a little with each step; his hair with its upright tuft bobs. Drawings: 1 contact: his right foot reaches forward and plants its heel ahead (that foot higher and a little smaller, further from us), his left foot behind on its toes with the sole of the shoe showing; 2 down: weight sinks onto the right leg, the left foot peels off the ground, sole showing; 3 passing: the right leg straight under him, the left foot lifted and swinging forward past it; 4 up: he rises on the right leg, the left foot reaching forward; 5 contact: his left foot plants its heel ahead, his right foot behind on its toes with its sole showing; 6 down: weight sinks onto the left leg, the right foot peels off; 7 passing: the left leg straight, the right foot swinging past it; 8 up: he rises on the left leg, the right foot reaching forward. The body sways a little toward the standing leg each time; the two halves of the cycle are mirror images, never the same step twice."
+  },
+  "sch_river_back": {
+   "kind": "plate",
+   "layout": 101,
+   "prompt": "A quiet river road on the edge of a county town at sunset, seen from low down in the middle of the road in one-point perspective, looking straight toward the low sun: a narrow pale concrete road runs straight away from us along the bank of a wide calm river on the left; the sun sits low at the far end of the river, just above a hazy line of far roofs and hills, and lays a long glittering path of light down the water toward us; on the right of the road a verge of tall summer grass and a row of tall poplars, their long shadows lying across the road toward us; a few far utility poles; the sky orange and gold near the sun, rose and violet above. Everything glows warm and long-shadowed. The road is empty and its near half clear for two cyclists riding away from us."
+  },
+  "sch_river_far": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "sch_river_back",
+     "as": "the same river at the same sunset: keep its palette, its light and its brushwork"
+    }
+   ],
+   "prompt": "The same wide calm river at sunset seen exactly across it from the road on its bank, as the far backdrop of a sideways tracking shot: the upper half of the picture is sky, orange and gold toward the low sun near the right edge, rose and violet toward the left, with long thin clouds lit from below; across the river a long low far bank with a hazy line of roofs, trees and low hills; the river fills the lower half of the picture, calm, mirroring the sky, with a glittering path of sunlight on the water under the sun at the right. No near bank, no road, nothing in the foreground."
+  },
+  "sch_river_road": {
+   "kind": "layer",
+   "n": 2,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "sch_river_far",
+     "as": "the river beyond this road at the same sunset: same palette, same warm light from the right, same brushwork"
+    }
+   ],
+   "prompt": "Two long horizontal strips, one above the other with a clear band of background between them. Each strip is the same narrow pale concrete river road seen exactly from the side, running straight across the whole width of the image from the left edge to the right edge at a constant height: along its top edge a low kerb and a fringe of grass and reeds of the river bank standing up against the background; the flat road surface in warm sunset light with faint cracks and joints; along its bottom edge a thin strip of tall grass of the near verge. Low sun from the right: every blade lit warm on its right side. The two strips differ in their grass and reeds."
+  },
+  "sch_lookback": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "sch_river_back",
+     "as": "the same river road at the same sunset, now seen the other way: keep its road, river, poplars, palette and brushwork"
+    }
+   ],
+   "prompt": "The same river road at sunset seen the other way, looking back the way we came, from the height of a cyclist's shoulder in the middle of the road: the narrow pale concrete road runs straight away from us into the distance toward the small far town, where the long white school building sits small among the roofs; the river is now on the right, calm and gold; the row of tall poplars along the left verge; the low sun is behind us, so the road, the grass and the poplars glow warm gold-orange and long shadows reach ahead along the road; the sky ahead is soft rose, lilac and pale blue. The road is empty; far down it, about a third of the way to the town, the light lies especially warm on the road."
+  },
+  "sch_class_day": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "sch_class_night",
+     "as": "the same classroom from the same spot: keep every shape where it is (walls, windows, tubes, blackboard, clock, posters, floor, camera)"
+    }
+   ],
+   "prompt": "The same classroom from exactly the same spot, now on a hot June afternoon during an exam: change only the light. The fluorescent tubes are off; hard white sunlight pours in through the left windows in long bright slanted patches across the empty floor and up the right wall, the air a little hazy and white with heat, the window frames' shadows sharp; outside the windows a pale hot sky and the bright green of tree tops; the blackboard carries faint abstract chalk marks; the clock over it. The room is still empty of desks and chairs."
+  },
+  "sch_pan_rank": {
+   "kind": "picture",
+   "aspect": "portrait",
+   "who": [
+    "teen"
+   ],
+   "style": "Style: a black-and-white manga panel: confident black ink lines of varied weight, flat areas of fine dot screentone in two or three greys, clean white paper highlights, simple appealing faces in the same character design as the model sheet; no colour at all, no speech balloons, no sound effects.",
+   "prompt": "A tall ranking board on a school corridor wall, seen straight on and filling the picture from top to bottom: a dark heading band at the top, then one long column of about thirty-five rows, each row a short dark block for a name and a long horizontal bar for a score, the bars getting shorter row by row down the board (abstract marks only, nothing readable). At the bottom of the picture, overlapping the lowest rows, the boy's head and shoulders seen from behind, looking up at the board, very still, his hair with its upright tuft."
+  },
+  "sch_pan_eye": {
+   "kind": "picture",
+   "style": "Style: a black-and-white manga panel: confident black ink lines of varied weight, flat areas of fine dot screentone in two or three greys, clean white paper highlights, simple appealing faces in the same character design as the model sheet; no colour at all, no speech balloons, no sound effects.",
+   "prompt": "The plain wall of a school nurse's room, seen straight on: at the left third an eye-test chart on the wall, rows of small rings with gaps in them, large at the top and smaller row by row; the rest of the wall plain with soft screentone shading and a strip of window light, empty, leaving the right two thirds of the picture clear."
+  },
+  "sch_pan_face": {
+   "kind": "strip",
+   "who": [
+    "teen",
+    "teen_g"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "style": "Style: a black-and-white manga panel: confident black ink lines of varied weight, flat areas of fine dot screentone in two or three greys, clean white paper highlights, simple appealing faces in the same character design as the model sheet; no colour at all, no speech balloons, no sound effects.",
+   "prompt": "Four drawings of the boy's head and shoulders, close, three-quarter view facing left, the same size and place in each: 1 without glasses, squinting hard at something far away to the left, eyes narrowed, brows knotted; 2 now wearing his new thin-framed glasses (as on the second model sheet), eyes shut tight in a blink; 3 the same glasses, eyes wide open behind them, surprised, everything suddenly sharp; 4 the same glasses, a small quiet smile, eyes lowered a little, a touch sad."
+  },
+  "sch_pan_bldg": {
+   "kind": "picture",
+   "who": [
+    "teen"
+   ],
+   "refs": [
+    {
+     "id": "anchor_school",
+     "as": "the same school seen from the street: keep its building (white tile, red-brown trim along the open corridors, blue-framed windows), its wall and railing, its style, palette and brushwork"
+    }
+   ],
+   "style": "Style: a black-and-white manga panel: confident black ink lines of varied weight, flat areas of fine dot screentone in two or three greys, clean white paper highlights, simple appealing faces in the same character design as the model sheet; no colour at all, no speech balloons, no sound effects.",
+   "prompt": "A tall picture: the same school's teaching building seen from its very foot, looking straight up its front in a steep worm's-eye view. The building fills the picture from the bottom to near the top edge like a cliff: five storeys of windows and corridor railings stacked one above the other, its verticals converging steeply toward a small patch of summer sky with a cloud at the very top. At the bottom centre, on the paved ground at the foot of the wall, the boy seen from behind, tiny (about a twentieth of the picture's height), his backpack on, his head tipped back looking up at it.",
+   "aspect": "portrait"
+  },
+  "sch_teen_land": {
+   "kind": "strip",
+   "who": [
+    "teen"
+   ],
+   "n": 5,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_coach",
+     "as": "the coach he has just stepped down from: drawings 5 and 6 show this same boy; keep his look, his backpack and quilt, his size and his light exactly"
+    },
+    {
+     "id": "sch_station",
+     "as": "the bus station he arrives in: light him as this place is lit (low morning sun from behind on the right, his front in cool shade, a warm rim on his hair and right shoulder)"
+    }
+   ],
+   "prompt": "Five full-body drawings of the boy (thirteen, tracksuit, no glasses, a navy-blue school backpack on his back with a rolled quilt in blue-and-white striped cloth strapped across its bottom), at the same scale, standing on one ground line: 1 he lands on the ground from the coach's step, facing us, knees bent to take his weight, arms a little out, the backpack bounced up; 2 standing straight, facing us, both thumbs hooked in the backpack's shoulder straps, looking down at his feet; 3 the same stance, his head turned to his right (our left) looking past the coach, lips parted, a little lost; 4 he turns his body toward our right, three-quarter view from behind, looking up and away toward the town with wonder; 5 three-quarter view from behind, he takes his first step toward the right."
+  },
+  "sch_dorm_teen": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 5,
+   "anchor": "bbox",
+   "tall": 0.62,
+   "refs": [
+    {
+     "id": "sch_dorm",
+     "as": "the dormitory he is in at night: light him as this room is lit (cool blue moonlight, deep blue shadow)"
+    }
+   ],
+   "prompt": "Five drawings of the boy (seventeen, glasses, tracksuit) on his top bunk at night, three-quarter view facing our right, at the same scale; the bunk itself is not drawn, only the boy and his crumpled pale-blue quilt, as if on an invisible mattress at one height: 1 sitting with his back to the wall, knees drawn up and hugged with one arm, a phone in his other hand, its cold white light on his face and glasses, looking at it, waiting, a little hopeful; 2 the same pose, the phone's screen dark now, his face in shadow, his eyes lowered; 3 his phone hand has fallen onto his knees, his head bowed, a quiet sigh; 4 lying down on his side, curled up toward the wall, his back to us, the quilt pulled over his legs; 5 the same, curled up, his back to us, his shoulders drawn in a little more."
+  },
+  "sch_dorm_pal": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 4,
+   "anchor": "bbox",
+   "tall": 0.62,
+   "refs": [
+    {
+     "id": "sch_dorm",
+     "as": "the dormitory he is in at night: light him as this room is lit (cool blue moonlight, deep blue shadow)"
+    }
+   ],
+   "prompt": "Four drawings of the round-faced boy with the buzz cut on his top bunk at night, three-quarter view facing our left, at the same scale; the bunk itself is not drawn, only the boy and his crumpled quilt, as if on an invisible mattress at one height: 1 lying on his back, one knee up, hands behind his head, awake, looking at the ceiling; 2 the same, his head turned toward our left, looking across the room, worried for his friend; 3 propped up on one elbow, his other hand rummaging under his pillow; 4 sitting up cross-legged, holding up a crinkly bag of snacks toward our left with a hopeful little grin."
+  },
+  "sch_snack": {
+   "kind": "strip",
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "n": 6,
+   "rows": 2,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "sch_dorm_close",
+     "as": "the two top bunks they are on, at night: light them as it is lit (cool blue moonlight from the window between them, from behind)"
+    },
+    {
+     "id": "sch_snack",
+     "as": "an earlier try at the same moment: keep how the two boys look, their tracksuits, quilts and the snack bag; draw the new six drawings"
+    }
+   ],
+   "prompt": "Six drawings of the same moment between two boys on two top bunks facing each other across a narrow gap, at night, seen from the side. In every drawing both boys are drawn, the boy with glasses on the left, the round-faced boy with the buzz cut on the right, each sitting or lying on his own crumpled quilt (only the boys and their quilts are drawn: no bunks, no rails, no room), always at the same places and the same scale, so that the six drawings lie one over the other; the round-faced boy's outstretched arm and the small yellow bag of crisps bridge the gap between them in every drawing. 1 the boy with glasses lies curled on his side facing away to the left, his back to the gap; the round-faced boy sits cross-legged leaning out over the gap, holding the open bag out toward his back, a kind grin; 2 the boy with glasses lifts his head and looks back over his shoulder at the bag, eyes wide, unsure; 3 he props himself up on one elbow, turned toward the bag, mouth pressed small, his free hand lifted halfway and stopped (he hesitates); the round-faced boy gives the bag a little encouraging shake, eyebrows raised; 4 he reaches across the gap and takes one crisp from the bag, their hands both at the bag; 5 he sits up holding the crisp, looking down at it, the first small shy smile; the round-faced boy pulls the bag back, laughing quietly; 6 both sit facing each other, the boy with glasses eating the crisp and smiling openly, the round-faced boy laughing with his eyes shut, the bag in his lap."
+  },
+  "sch_writers": {
+   "kind": "strip",
+   "n": 8,
+   "rows": 2,
+   "anchor": "feet",
+   "tall": 0.85,
+   "refs": [
+    {
+     "id": "sch_class_night",
+     "as": "the classroom they sit in during evening study: light them as this room is lit (flat cool white-green light of the fluorescent tubes from above)"
+    },
+    {
+     "id": "teen_glasses_sheet",
+     "as": "the school tracksuit every student wears (blue and white): keep its design and colours, but these are other students, not this boy"
+    }
+   ],
+   "prompt": "Eight drawings in two rows: four different students of the same county-town high school, each seated on a plain wooden chair at their own small wooden school desk, seen exactly from behind at the height of a seated person, all at the same scale, the desk and chair legs standing on one ground line. Every student wears the same blue-and-white tracksuit jacket. Each desk is piled high on its left and right with stacked textbooks and test books, like little blocks of a city, leaving a gap in the middle where the student writes. Each pair is the same student at the same desk, identical except the head, the writing arm and the pen: 1-2 a boy with short black hair, bent low over his paper writing: in 1 his writing hand at the left of the page, in 2 at the right and his head dipped; 3-4 a girl with a black ponytail, writing, her ponytail swinging a little between the two; 5-6 a boy with a crew cut, his head propped on his left hand, writing slowly, in 6 his head sunk a little lower; 7-8 a girl with a short bob and a hair clip, writing fast, in 8 her elbow moved along.",
+   "key": "green"
+  },
+  "sch_study_teen": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "tall": 0.85,
+   "refs": [
+    {
+     "id": "sch_class_night",
+     "as": "the classroom he sits in during evening study: light him as this room is lit (flat cool white-green light of the fluorescent tubes)"
+    },
+    {
+     "id": "sch_writers",
+     "as": "the other students at their desks in the same room: draw his desk, chair and book piles exactly like theirs, at the same scale"
+    }
+   ],
+   "prompt": "Four drawings of the boy with glasses seated on a plain wooden chair at his small wooden school desk piled high on both sides with stacked textbooks and test books, seen from behind and a little to his left (three-quarter back view), all at the same scale and the same place, desk and chair identical in each: 1 bent over his paper writing, his hand at the left of the page; 2 the same, his hand moved to the right, his head dipped; 3 he stops writing and lifts his head a little; 4 he looks up and to his left toward a night window, his face turned in three-quarter profile, a glint of moonlight on his glasses, tired and far away.",
+   "key": "green"
+  },
+  "sch_examinees": {
+   "kind": "strip",
+   "n": 8,
+   "rows": 2,
+   "anchor": "feet",
+   "tall": 0.85,
+   "refs": [
+    {
+     "id": "sch_class_day",
+     "as": "the classroom they sit their exam in: light them as this room is lit (hard white June sunlight from the windows on the left, hot and bright)"
+    },
+    {
+     "id": "sch_writers",
+     "as": "the same school desks and chairs, seen the same way: keep the desk, chair, scale and viewpoint, but the desks are bare"
+    }
+   ],
+   "prompt": "Eight drawings in two rows: four different students sitting an exam, each seated on a plain wooden chair at their own small wooden school desk, seen exactly from behind at the height of a seated person, all at the same scale, the desk and chair legs standing on one ground line. Every student wears the school's white short-sleeved summer shirt with a blue collar trim and dark-blue trousers instead of the tracksuit. Each desk is bare except one exam paper and a pen. Each pair is the same student at the same desk, identical except the head, the writing arm and the pen: 1-2 a boy with short black hair bent low writing hard, in 2 his hand further right; 3-4 a girl with a black ponytail writing, in 4 her head tilted the other way; 5-6 a boy with a crew cut, his left hand gripping his hair, writing, in 6 his pen moved; 7-8 a girl with a short bob, writing fast, in 8 her elbow moved along.",
+   "key": "green"
+  },
+  "sch_exam_teen": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 4,
+   "anchor": "feet",
+   "tall": 0.85,
+   "refs": [
+    {
+     "id": "sch_class_day",
+     "as": "the classroom he sits his exam in: light him as this room is lit (hard white June sunlight from the left)"
+    },
+    {
+     "id": "sch_examinees",
+     "as": "the other students at their desks in the same exam: draw his desk and chair exactly like theirs, at the same scale and from the same viewpoint"
+    }
+   ],
+   "prompt": "Four drawings of the boy with glasses, in the school's white short-sleeved summer shirt with a blue collar trim and dark-blue trousers instead of the tracksuit, seated on a plain wooden chair at his small bare wooden school desk with one exam paper, seen from behind and a little to his left, all at the same scale and the same place, desk and chair identical in each: 1 bent low over the paper writing, his hand at the left of the page; 2 the same, his hand moved to the right; 3 he lifts his head, looking ahead; 4 he sits up straight and looks up ahead at the clock high on the front wall, very still.",
+   "key": "green"
+  },
+  "sch_exam_close": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 4,
+   "rows": 2,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "sch_class_day",
+     "as": "the classroom of the exam: light him as this room is lit (hard white June sunlight from the window on our left; the air hot)"
+    }
+   ],
+   "prompt": "Four drawings with exactly the same framing: the boy with glasses, in the school's white short-sleeved summer shirt with a blue collar trim and dark-blue trousers instead of the tracksuit, seen from the front and a little to our right, seated at his desk, close: his head and shoulders, both forearms and the near edge of the desk with the exam paper (its lines only abstract marks, nothing readable) and his pen hand; his face shiny with heat, hair damp. 1 writing fast, the pen at the start of a line, eyes down, brows tense; 2 the same, the pen further along the line, his head dipped a little; 3 the same, a bead of sweat running down his temple, the pen moving on; 4 he pushes his glasses up his nose with the back of his pen hand, eyes still on the paper."
+  },
+  "sch_exam_bell": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 4,
+   "rows": 2,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "sch_exam_close",
+     "as": "the same boy at the same desk a moment earlier: keep the framing, the scale, his look, his shirt and the light exactly"
+    }
+   ],
+   "prompt": "Four drawings with exactly the same framing as the attached drawings: the boy with glasses, in the school's white short-sleeved summer shirt with a blue collar trim and dark-blue trousers instead of the tracksuit, at his desk after the final bell: 1 he has laid the pen down on the paper and sits up, eyes closed, breathing out a long breath, shoulders dropping; 2 he leans back in his chair, eyes still closed, arms loose; 3 leaning back, eyes open, a small tired smile, looking up toward the window light on our left; 4 the same, breathing in, his chest a little higher, the smile a little wider."
+  },
+  "sch_clock": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "sch_class_day",
+     "as": "the same classroom on the same hot June afternoon: keep its wall colours, light and brushwork"
+    }
+   ],
+   "prompt": "A close view of the front wall of the same classroom in the June glare, high up: a round white wall clock with a black rim in the middle of the picture, its face with twelve bold hour marks and small minute ticks and NO HANDS at all (an empty face, a small black pin at the centre); below it the top edge of the green blackboard along the bottom of the picture; a hot slanted patch of white sunlight from a window lies across the wall and over the right half of the clock, with the cross-shaped shadow of the window frame in it; dust motes drifting in the light. Pale, hot, very bright."
+  },
+  "sch_fan": {
+   "kind": "prop",
+   "n": 3,
+   "refs": [
+    {
+     "id": "sch_class_day",
+     "as": "the classroom it hangs in: light it as this room is lit"
+    }
+   ],
+   "prompt": "Three drawings of the same old ceiling fan seen from the side and a little below, hanging from the top of each drawing on its long metal rod: a round pale-green motor housing and three long pale-green metal blades, all at the same size and place; 1 the blades at one angle, softly blurred with speed; 2 the blades turned forty degrees; 3 the blades turned eighty degrees."
+  },
+  "sch_ex_t": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 8,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_field",
+     "as": "the sports ground where they exercise in the early morning: light him as it is lit (soft low sun from our right)"
+    }
+   ],
+   "prompt": "Eight full-body drawings of the boy with glasses (tracksuit) doing the school's morning exercise routine to music, facing us, seen from the front and a little above, the eight successive positions of one complete eight-count cycle, all at the same scale with his feet on one ground line: 1 standing straight, heels together, arms at his sides; 2 arms swung forward and up to shoulder height, palms down; 3 arms raised straight overhead, palms facing each other, up on his toes; 4 arms opened out sideways at shoulder height, heels down; 5 his right foot stepped out to the side, hands on his hips, elbows out; 6 bending sideways toward the stepped-out foot, the other arm arcing over his head; 7 back upright, feet apart, arms out sideways at shoulder height; 8 feet together again, arms coming down to his sides. Earnest and a little sleepy."
+  },
+  "sch_dribble": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 6,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_court",
+     "as": "the court at sunset where they play: light them as this place is lit (the low sun behind them on our right, warm orange rim light, the front of them in soft warm shade)"
+    }
+   ],
+   "prompt": "Six full-body drawings of the round-faced boy playing basketball, three-quarter view facing our left, all at the same scale on one ground line, an orange basketball drawn where it is: 1 dribbling, knees bent, the ball pushed down and low by his feet; 2 dribbling, the ball bounced back up into his right hand at his waist; 3 he looks up, steps forward and lifts the ball to his chest in both hands to pass; 4 the pass made: arms stretched forward, hands open, the ball gone (not drawn); 5 standing, clapping his hands once, grinning; 6 starting to run toward our left, laughing."
+  },
+  "sch_shoot": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 6,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_court",
+     "as": "the court at sunset where they play: light them as this place is lit (the low sun behind them on our right, warm orange rim light, the front of them in soft warm shade)"
+    }
+   ],
+   "prompt": "Six full-body drawings of the boy with glasses (tracksuit) playing basketball, three-quarter view facing our right, all at the same scale on one ground line, an orange basketball drawn where it is: 1 ready, knees bent, both hands up in front of him asking for the ball; 2 catching the ball at his chest in both hands; 3 dipping into a crouch, the ball lifted to his forehead to shoot, eyes on the hoop up to our right; 4 jumping straight up, both arms stretched up, the ball just leaving his fingertips toward the upper right; 5 landing, knees bent, his arm still raised, mouth open, watching the ball; 6 a fist pump, laughing (it went in)."
+  },
+  "sch_ride_back_t": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_river_back",
+     "as": "the river road at sunset they ride on: light them as it is lit (the low sun ahead of them, so seen from behind they are almost in silhouette with a warm orange rim all round)"
+    }
+   ],
+   "prompt": "Six drawings of the boy with glasses (tracksuit, a schoolbag on his back) riding a plain dark-blue bicycle with a black saddle and a rear rack straight away from us, seen exactly from behind, rider and bicycle as one drawing, all at the same scale, the tyres touching one ground line: 1 seated, pedalling: his right foot pushing down at the bottom of the stroke, the left knee up; 2 seated, the pedals level, the right foot coming up; 3 seated, his left foot at the bottom, the right knee up; 4 seated, the pedals level, the left foot coming up; 5 standing up on the pedals, leaning forward over the handlebar, the right foot pushing down hard, the bicycle tilted a little to our left; 6 standing on the pedals, the left foot pushing down hard, the bicycle tilted a little to our right."
+  },
+  "sch_ride_back_p": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_river_back",
+     "as": "the river road at sunset they ride on: light them as it is lit (the low sun ahead of them, so seen from behind they are almost in silhouette with a warm orange rim all round)"
+    },
+    {
+     "id": "sch_ride_back_t",
+     "as": "his friend riding beside him: the same view, the same scale, the same light; keep the same way of drawing the bicycle"
+    }
+   ],
+   "prompt": "Six drawings of the round-faced boy with the buzz cut riding a plain red bicycle with a black saddle straight away from us, seen exactly from behind, rider and bicycle as one drawing, all at the same scale, the tyres touching one ground line: 1 seated, pedalling: his right foot at the bottom of the stroke, the left knee up; 2 the pedals level, the right foot coming up; 3 his left foot at the bottom, the right knee up; 4 the pedals level, the left foot coming up; 5 pedalling, his right foot down, turning his head to look back over his right shoulder, laughing, his face seen in profile; 6 the same look back, laughing, his left foot down."
+  },
+  "sch_ride_side_t": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_river_far",
+     "as": "the river at sunset beside the road they ride: light them as it is lit (the low sun ahead of them on our right: a warm orange rim on their fronts, their near sides in soft warm shade)"
+    }
+   ],
+   "prompt": "Six drawings of the boy with glasses (tracksuit, a schoolbag on his back) standing up on the pedals of a plain dark-blue bicycle with a black saddle and a rear rack, racing to the right in exact side view, rider and bicycle as one drawing, all at the same scale, both tyres on one ground line, the bicycle drawn identically in every drawing except the cranks, pedals and spokes; the spokes a soft blur of speed. The six successive positions of one full turn of the cranks: 1 the near (right) pedal at the front, level, his right foot pushing, the left pedal at the back; 2 the right pedal pushed down and forward, his weight on it; 3 the right pedal at the bottom, the left at the top; 4 the left pedal at the front pushing down; 5 the left pedal pushed down; 6 the left pedal at the bottom, the right at the top. He leans forward, fierce and happy, his hair and jacket streaming back; the bicycle rocks a little toward the pushing foot."
+  },
+  "sch_ride_side_p": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 6,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_river_far",
+     "as": "the river at sunset beside the road they ride: light them as it is lit (the low sun ahead of them on our right: a warm orange rim on their fronts, their near sides in soft warm shade)"
+    },
+    {
+     "id": "sch_ride_side_t",
+     "as": "his friend racing beside him: the same view, the same scale, the same light; keep the same way of drawing the bicycle"
+    }
+   ],
+   "prompt": "Six drawings of the round-faced boy with the buzz cut riding a plain red bicycle with a black saddle seated, to the right in exact side view, rider and bicycle as one drawing, all at the same scale, both tyres on one ground line, the bicycle drawn identically in every drawing except the cranks, pedals and spokes; the spokes a soft blur of speed. The six successive positions of one full turn of the cranks: 1 the near (right) pedal at the front, level; 2 the right pedal pushed down and forward; 3 the right pedal at the bottom, the left at the top; 4 the left pedal at the front; 5 the left pedal pushed down; 6 the left pedal at the bottom, the right at the top. He pedals hard, laughing, glancing ahead, his jacket fluttering."
+  },
+  "sch_turf": {
+   "kind": "layer",
+   "key": "none",
+   "n": 1,
+   "refs": [
+    {
+     "id": "sch_field",
+     "as": "the same sports ground: this is a close-up of its grass; keep its colour, its light and its brushwork"
+    }
+   ],
+   "prompt": "A close-up of the worn grass of the same school sports field seen from above at a steep angle, filling the whole picture evenly: short green grass with paler worn patches and a few tiny white clover flowers, in soft early-morning light from the right, nothing else, no lines, no objects, an even texture from edge to edge."
+  },
+  "sch_ball": {
+   "kind": "prop",
+   "n": 2,
+   "prompt": "Two drawings of the same orange basketball with black seams, as large as the space allows: 1 the seams in one position; 2 the ball turned a quarter turn."
+  },
+  "sch_pull": {
+   "kind": "strip",
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "n": 4,
+   "rows": 2,
+   "anchor": "bbox",
+   "refs": [
+    {
+     "id": "sch_court",
+     "as": "the court at sunset where they play: light them as this place is lit (the low sun behind them on our right, warm orange rim light, the front of them in soft warm shade)"
+    }
+   ],
+   "prompt": "Four drawings of the two boys together, in side view, all at the same scale on one ground line: the round-faced boy with the buzz cut on the right, the boy with glasses on the left. 1 the round-faced boy has caught his friend's wrist and stands facing him, grinning, about to pull; 2 he leans back toward our right and pulls, the boy with glasses tipping forward after him, startled into a laugh; 3 both running to our right, the round-faced boy ahead, looking back laughing, still holding his friend's hand; 4 the next running stride, legs the other way, both laughing."
+  },
+  "sch_lookback_t": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 3,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "sch_lookback",
+     "as": "the road he looks back along at sunset: light him as it is lit (the low sun behind him, so his back is in warm shade with a hot orange rim on his hair, ear and shoulder)"
+    }
+   ],
+   "prompt": "Three drawings with exactly the same framing: the boy with glasses (tracksuit, a schoolbag on his back), seen close from behind his right shoulder as he sits on his stopped bicycle and turns round at the waist to look back along the road, filling the right half of each drawing: the back of his head and hair, his ear, the edge of his glasses and cheek, his right shoulder and upper arm, his hand on the bicycle's saddle. 1 he has just turned, his head still turning; 2 turned, looking far back, very still; 3 the same, his hair and collar lifted by a breath of wind."
+  },
+  "sch_boy_far": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 3,
+   "anchor": "feet",
+   "prompt": "Three full-body drawings of the boy (eight, faded yellow T-shirt, straw hat) standing on a road facing us, quite still, watching someone go, all at the same scale on one ground line: 1 standing with his arms by his sides, looking straight ahead, quiet; 2 the same, his T-shirt and the hat's ribbon lifted by the wind; 3 the same, one hand lifted to hold his hat brim."
+  },
+  "sch_window": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "anchor_school",
+     "as": "the same school seen from the street: keep its building (white tile, red-brown trim along the open corridors, blue-framed windows), its wall and railing, its style, palette and brushwork"
+    }
+   ],
+   "prompt": "The outside of the top floor of the same school building, close, seen from the air level with the windows: a wall of white tile with a red-brown band, a row of five tall classroom windows with blue frames across the picture, every window standing wide open (its two casement panes swung fully outward against the wall), each opening dark and empty, the classroom inside in shadow; above the roof edge a deep blue June sky with towering white summer clouds filling the upper third. Bright noon light."
+  },
+  "sch_bldg_wide": {
+   "kind": "plate",
+   "aspect": "portrait",
+   "refs": [
+    {
+     "id": "anchor_school",
+     "as": "the same school seen from the street: keep its building (white tile, red-brown trim along the open corridors, blue-framed windows), its wall and railing, its style, palette and brushwork"
+    }
+   ],
+   "prompt": "The whole front of the same school teaching building seen from the far side of the sports ground on a bright June noon, the long four-storey building across the lower quarter of the picture, every classroom window open, the empty red track and a strip of grass in front of it along the bottom; above it a deep blue June sky with towering white summer clouds filling the upper three quarters of the picture, deep blue overhead, paler and whiter near the horizon."
+  },
+  "sch_ex_a": {
+   "kind": "strip",
+   "n": 8,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_ex_t",
+     "as": "the eight positions of the exercise: draw exactly these eight positions in this order, at this scale, from this viewpoint and in this light"
+    },
+    {
+     "id": "sch_writers",
+     "as": "four students of the same school seen from behind; for the look of the tracksuit"
+    }
+   ],
+   "prompt": "Eight full-body drawings of another student of the same school, a sturdy boy with a black crew cut and no glasses, in the same blue-and-white tracksuit, doing exactly the same eight positions of the morning exercise as the attached drawings, in the same order, facing us, seen from the front and a little above, at the same scale with his feet on one ground line. A little bored, doing it properly."
+  },
+  "sch_ex_b": {
+   "kind": "strip",
+   "n": 8,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sch_ex_t",
+     "as": "the eight positions of the exercise: draw exactly these eight positions in this order, at this scale, from this viewpoint and in this light"
+    },
+    {
+     "id": "sch_writers",
+     "as": "four students of the same school seen from behind; for the look of the tracksuit"
+    }
+   ],
+   "prompt": "Eight full-body drawings of another student of the same school, a girl with a black ponytail, in the same blue-and-white tracksuit, doing exactly the same eight positions of the morning exercise as the attached drawings, in the same order, facing us, seen from the front and a little above, at the same scale with her feet on one ground line; her ponytail swings with each move. Neat and a little sleepy."
+  },
+  "sch_throw": {
+   "kind": "strip",
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "n": 6,
+   "rows": 2,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "sch_window",
+     "as": "the open window they lean out of, seen from outside: frame every drawing on this middle window, with its blue frame and the dark classroom inside drawn, and light them as it is lit (bright June noon)"
+    }
+   ],
+   "prompt": "Six drawings with exactly the same framing: one open classroom window seen straight on from outside, its blue window frame drawn, its two casement panes swung open to the sides, the classroom dark behind; leaning out of it side by side over the sill the boy with glasses (left) and the round-faced boy with the buzz cut (right), both in the school's white short-sleeved summer shirt with a blue collar trim and dark-blue trousers instead of the tracksuit. 1 both hold thick stacks of test papers at their chests and glance at each other, grinning; 2 both swing the stacks up over their heads; 3 they fling them up into the sky, white sheets bursting out of their hands; 4 laughing, both arms up, a few loose sheets in the air; 5 leaning on the sill, laughing, the round-faced boy's arm round his friend's shoulders; 6 the same, both laughing with their heads tipped back."
+  },
+  "sch_throw_mates": {
+   "kind": "strip",
+   "n": 6,
+   "rows": 2,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "sch_throw",
+     "as": "two other students at the middle window of the same floor: draw these windows with exactly this framing, scale, window frame and light, and the students in the same white summer shirts"
+    },
+    {
+     "id": "sch_window",
+     "as": "the row of open windows they lean out of, seen from outside at noon"
+    }
+   ],
+   "prompt": "Six drawings with exactly the same framing as the attached ones: one open classroom window seen straight on from outside, its blue frame drawn and its two casement panes swung open, the classroom dark behind, and two classmates leaning out over the sill side by side, all in the school's white short-sleeved summer shirt with a blue collar trim. Drawings 1 to 3 are two girls (one with a black ponytail, one with a short bob and a hair clip); drawings 4 to 6 are two boys (one tall and thin with short black hair, one with a crew cut and a round chin). For each pair: first they hold thick stacks of test papers up over their heads, laughing; then they fling them out, white sheets bursting from their hands into the air; then they cheer, both arms up, mouths open. No one from the attached drawing appears.",
+   "nudge": {
+    "0": [
+     0,
+     -48
+    ],
+    "1": [
+     0,
+     -48
+    ],
+    "2": [
+     0,
+     -48
+    ]
+   }
+  },
+  "sch_arrive_a": {
+   "kind": "key",
+   "composite": 71.6,
+   "who": [
+    "teen"
+   ],
+   "refs": [
+    {
+     "id": "vil_minibus",
+     "as": "the same small minibus he boarded in his village: keep its design and colours exactly (white body, blue stripe, roof rack with bags, the sliding door at the front of its side)"
+    },
+    {
+     "id": "sch_station",
+     "as": "the bus station: keep its place, camera and light"
+    }
+   ],
+   "prompt": "A small county-town bus station on a clear early summer morning, seen exactly from the side at a low eye height: the open bay of worn grey concrete across the lower third, the station's low hall with its deep canopy on thin pillars behind it (its long sign board carries only abstract coloured blocks), the shop houses of the town beyond its right end in warm haze. The small white minibus with the blue stripe and the bags on its roof rack is driving in from the left along the bay, braking, facing right: only its front two thirds are in the picture, its rear cut by the left edge, its nose at about the middle of the picture; all its wheels stand on the concrete of the bay; it is about two fifths of the picture tall. Its sliding passenger door, just behind the front wheel, is closed. Through its windows only dim seat backs. Under the canopy behind, two small waiting travellers sit on a bench, far back and small (a tenth of the picture tall). Nobody else. Long cool shade lies across the near concrete; warm sun on the far fronts. Correct the rough frame: the vehicle must be this minibus, standing on the concrete, not floating; no bus stop signs or lettering."
+  },
+  "sch_walkup_a": {
+   "kind": "key",
+   "composite": 74.3,
+   "who": [
+    "teen"
+   ],
+   "refs": [
+    {
+     "id": "vil_l_walk13",
+     "as": "his luggage: a dark-blue school bag on his back with a rolled quilt in blue-and-white check strapped on top of it and a red enamel washbasin tied to its side: keep the bag, the quilt roll and the washbasin exactly"
+    },
+    {
+     "id": "sch_street",
+     "as": "the street: keep its place, camera and light"
+    }
+   ],
+   "prompt": "A county-town street on a summer morning in one-point perspective straight up the middle of the road from a standing eye height: shop houses on both sides with awnings and hanging signs that carry only abstract coloured blocks, street trees, a few scooters parked at the kerb on the left (each the right size for where it stands: a parked scooter is about as tall as a man's waist), and at the far end, across a cross road, the school gate with its posts and black iron railing and the long white teaching building behind it. A low warm sun from the right: the right-hand houses throw long cool shadows across the road. the boy at thirteen (the first model sheet: no glasses, his upright tuft of hair, the white-and-blue school tracksuit, white trainers), seen exactly from behind, walks away from us up the middle of the road, his left foot forward, both hands holding the straps of his bag; his luggage: a dark-blue school bag on his back with a rolled quilt in blue-and-white check strapped on top of it and a red enamel washbasin tied to its side. His feet are on the asphalt about a fifth of the picture above its bottom edge, and he is about three tenths of the picture tall. On the far cross road in front of the school gate, at the left of the gate, a woman rides a small electric scooter toward the right along that road: she is far away and tiny, about as tall as the gateposts are (about one twentieth of the picture), her wheels on the cross road. Correct the rough frame: the rider must be that small and on the road, the boy must walk on the ground with his luggage as described; no lettering anywhere."
+  },
+  "sch_eyetest_a": {
+   "kind": "key",
+   "who": [
+    "teen",
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "sch_pan_eye",
+     "as": "the school clinic with its eye chart: keep the place and the light"
+    }
+   ],
+   "prompt": "A school clinic on a bright morning, everything that matters in the middle half of the picture (the picture will be cropped to a tall panel at its centre): on the pale green wall an eye chart of rows of black rings, each ring broken by a small gap facing a different way, getting smaller row by row (no letters at all); in front of it, closer to us and a little to the right of the centre, the boy at thirteen (the first model sheet: no glasses, his upright tuft of hair, the white-and-blue school tracksuit, white trainers) from the chest up, in three-quarter view facing left toward the chart, about seven tenths of the picture tall: he squints hard at the chart, his eyes narrowed and his brow creased; in his right hand, raised to the height of his chest, he holds a new pair of thin dark glasses, folded open, about to put them on. Nobody else in the picture."
+  },
+  "sch_dormwide_a": {
+   "kind": "key",
+   "composite": 82.7,
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "refs": [
+    {
+     "id": "sch_dorm",
+     "as": "the dormitory: keep its place, camera and moonlight"
+    }
+   ],
+   "prompt": "A school dormitory at night, wide, looking down the aisle between two rows of iron bunk beds toward the window at the far end, where the moon shines: cold blue moonlight, deep shadows, sleeping shapes under quilts on the far bunks. On the near-left top bunk the schoolboy with glasses (his model sheet: thin dark glasses, his upright tuft of hair, the white-and-blue school tracksuit) sits on the mattress inside the bunk's guard rail, hugging his knees under his quilt, his phone held in both hands in front of his knees; its cold screen light falls on his face; he is about three tenths of the picture tall seated, and his bottom and feet rest on the mattress. Across the aisle on the near-right top bunk the school friend (round face, buzz cut, his model sheet) lies on his back under his quilt, awake, his head on his pillow at the end nearer the aisle, his face turned up. Both bunks' guard rails and ladders are in front of them where they belong. Nobody else awake. Correct the rough frame: each boy is on his own top bunk, in contact with the mattress, the right size for the bunk; no lettering."
+  },
+  "sch_bunks_a": {
+   "kind": "key",
+   "composite": 85.4,
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "refs": [
+    {
+     "id": "sch_dorm_close",
+     "as": "the two top bunks end to end: keep the place, camera and moonlight"
+    }
+   ],
+   "prompt": "Close on two top bunks of the dormitory at night, standing end to end, their iron head rails back to back in the middle of the picture; cold blue moonlight from a window behind. On the left bunk the schoolboy with glasses (his model sheet: thin dark glasses, his upright tuft of hair, the white-and-blue school tracksuit) lies on his side under his quilt, facing away from the middle toward the left, his back and shoulder toward his friend, his head on his pillow near the head rails, his glasses on. On the right bunk the school friend (round face, buzz cut, his model sheet) is sitting up on his mattress, leaning over the head rails, his right arm stretched out across them holding an opened bag of snacks toward the other boy's shoulder, a hopeful grin. Both are in contact with their mattresses and under or on their quilts; the head rails stand between them. The two figures fill about half of the picture's height. Correct the rough frame: one right hand each, the bag held by the friend only; no lettering on the bag (plain colours only)."
+  },
+  "sch_study_a": {
+   "kind": "key",
+   "composite": 87.3,
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "sch_class_night",
+     "as": "the classroom at night: keep the place, camera and light"
+    }
+   ],
+   "prompt": "Evening self-study in a school classroom, seen from the back of the room at a seated eye height: rows of desks, each piled with tall stacks of books and test papers like the blocks of a city, white fluorescent tubes on the ceiling, the blackboard at the front (only chalk smudges and lines), dark windows along the left wall with the full moon in one of them. Every student, seen from behind, sits on a chair at a desk bent over a page writing; nobody looks up. Near us at the right, at the second desk from the back, the schoolboy with glasses (his model sheet: thin dark glasses, his upright tuft of hair, the white-and-blue school tracksuit) sits on his chair seen from behind and a little from the side (his glasses' arm and his cheek just visible), bent over his page, pen in his right hand: he is about four tenths of the picture tall and his desk and book stacks are in front of him. Correct the rough frame: everyone sits on a chair, in contact with it and with the desk; heads and bodies of natural, varied sizes for their distance; no lettering on any book."
+  },
+  "sch_drill_a": {
+   "kind": "key",
+   "composite": 90.8,
+   "who": [
+    "teen_g"
+   ],
+   "prompt": "Morning exercises on the school sports field, cool fresh morning light, seen from a little above in front: the schoolboy with glasses (his model sheet: thin dark glasses, his upright tuft of hair, the white-and-blue school tracksuit) stands in the middle of the picture, in full figure from head to feet, about four tenths of the picture tall, his feet on the grass, doing the morning drill: arms stretched straight out to the sides at shoulder height, standing tall, his face calm. Around and behind him, rows of other students in the same white-and-blue tracksuits do exactly the same move, getting smaller row by row into the distance across the field; the rows are not ruled lines (spacing and heights vary a little, a few students are a moment behind with their arms still rising); the nearest neighbours at his sides are partly cut by the picture's edges. Every student stands on the grass. Correct the rough frame: everyone the right size for their distance; nobody floating; no lettering."
+  },
+  "sch_hoops_a": {
+   "kind": "key",
+   "composite": 96.3,
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "refs": [
+    {
+     "id": "sch_court",
+     "as": "the court at sunset: keep the place, camera and light"
+    }
+   ],
+   "prompt": "The school's outdoor basketball court at sunset, seen from its side at standing eye height: the tall teaching building rises at the left like a cliff of windows and its long shadow lies across the left third of the court; the rest of the court glows orange in the low sun from the right; one hoop on its pole at the right side of the court, its rim about twice as high as the boys; a fence at the back with two bicycles leaning against it. The school friend (round face, buzz cut, his model sheet), a little right of the centre, dribbles the ball: his right hand on top of the ball, the ball touching the court at his right foot, bent forward, grinning. the schoolboy with glasses (his model sheet: thin dark glasses, his upright tuft of hair, the white-and-blue school tracksuit) faces him a few steps to the left of the centre, knees bent, hands up ready to catch, in the sun just right of the shadow's edge. Both are seen in full figure, each about a quarter of the picture tall, feet on the court, long shadows. One ball only. Correct the rough frame: the boys must be the right size for the court and the hoop, standing on it, and the ball in his hand at the floor."
+  },
+  "sch_ride_a": {
+   "kind": "key",
+   "composite": 100.4,
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "refs": [
+    {
+     "id": "sch_river_back",
+     "as": "the river road at sunset: keep the place, camera and light"
+    }
+   ],
+   "prompt": "From behind and low on a river road at sunset: the paved road runs straight away from us to the horizon, the low orange sun ahead just above it, the river at the left with a glittering path of sunlight, a row of trees and reeds on the right. Two boys ride bicycles away from us side by side, close to the camera, seen exactly from behind: on the left the school friend (round face, buzz cut, his model sheet), on the right the schoolboy with glasses (his model sheet: thin dark glasses, his upright tuft of hair, the white-and-blue school tracksuit), both seated on their saddles pedalling, school bags on their backs. Each boy and his bicycle together are about half of the picture tall; both wheels of each bicycle are on the road, the riders' hands on the handlebars and feet on the pedals. Their long shadows stretch back toward us. Correct the rough frame: rider and bicycle are one solid drawing each, wheels on the asphalt, correct bicycles (two wheels, frame, handlebars, pedals)."
+  },
+  "sch_pass_a": {
+   "kind": "key",
+   "composite": 103.2,
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "refs": [
+    {
+     "id": "sch_river_far",
+     "as": "the river at sunset behind them: keep the light"
+    }
+   ],
+   "prompt": "Side view of the river road at sunset, the camera at the riders' height beside the road: the river and the low sun in the background at the right, warm orange sky, reeds; the road crosses the whole picture in the lower half; a strip of grass verge along the bottom edge, close to us, soft and out of focus. Two boys race bicycles to the right, seen exactly side on: on the far lane, just right of the centre, the school friend (round face, buzz cut, his model sheet) sits on his saddle pedalling, laughing; on the near lane, a bicycle length behind him at the left, the schoolboy with glasses (his model sheet: thin dark glasses, his upright tuft of hair, the white-and-blue school tracksuit) stands on his pedals, leaning forward over the handlebars, pushing hard. Each rider with his bicycle is about four tenths of the picture tall; every wheel is on the road surface, the near rider's bicycle a little larger than the far one's. Backlit rims of light, long shadows on the road. Correct the rough frame: two separate bicycles, one rider each, wheels on the road, right sizes."
+  },
+  "sch_glance_a": {
+   "kind": "key",
+   "composite": 106.5,
+   "who": [
+    "teen_g",
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "sch_lookback",
+     "as": "the road looking back: keep the place, camera and light"
+    }
+   ],
+   "prompt": "At the bend of the river road in the low evening sun, looking back along the road the way they came: the road runs away from us into the distance between the river (now at the right) and the trees, empty, warm light raking along it from behind the camera, long shadows of the trees across it. At the right edge of the picture, close to us and partly cut by the edge, the shoulder, upper arm and the back of the head of the schoolboy with glasses (his model sheet: thin dark glasses, his upright tuft of hair, the white-and-blue school tracksuit) as he sits on his stopped bicycle turned round looking back along the road (we see the back of his head, his hair's tuft and the arm of his glasses, not his face), his hand on the handlebar's end, about half of the picture tall. Far back on the empty road, small, a little left of the centre, stands the child (the boy at eight from his model sheet: straw hat, yellow T-shirt, navy shorts, sandals), on the road, facing us, his arms at his sides, watching: he is about a tenth of the picture tall, and he glows softly with a warm summer light of his own, a gentle halo around him. Nobody else. Correct the rough frame: no close-up of a face; the road and the child are the picture."
+  },
+  "sch_hall_a": {
+   "kind": "key",
+   "composite": 107.6,
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "sch_class_day",
+     "as": "the classroom in June: keep the place, camera and light"
+    }
+   ],
+   "prompt": "The final exam in a school classroom on a hot June day, seen from the back of the room at a seated eye height: single desks set apart in rows, every student, seen from behind, sitting on a chair bent over an exam paper, writing; white glaring sunlight through the tall windows along the left wall; two ceiling fans; the blackboard at the front with only chalk lines, and above it a round white wall clock. Students wear the white short-sleeved summer shirt. In the middle of the picture, two rows ahead of us and a little right of the centre, sits the schoolboy with glasses (his model sheet: his face, thin dark glasses, his upright tuft of hair), now eighteen, in the summer school uniform: a white short-sleeved shirt with a thin blue trim at the collar and the dark-blue tracksuit trousers, seen from behind (the arm of his glasses visible), bent over his paper, pen in hand, about a third of the picture tall. Everyone sits on a chair in contact with it, desks in front of them; sizes shrink naturally with distance. Correct the rough frame: one clock only, sizes right, no lettering on anything."
+  },
+  "sch_face_a": {
+   "kind": "key",
+   "composite": 112,
+   "who": [
+    "teen_g"
+   ],
+   "prompt": "Close, facing him across his desk: the schoolboy with glasses (his model sheet: his face, thin dark glasses, his upright tuft of hair), now eighteen, in the summer school uniform: a white short-sleeved shirt with a thin blue trim at the collar and the dark-blue tracksuit trousers, from the chest up, about three quarters of the picture tall, his head bent over the exam paper on the desk in front of him, writing with the pen in his right hand, his left hand flat on the paper; his eyes on the line he writes, behind his glasses; a bead of sweat at his right temple; his hair a little damp. Behind him the classroom's windows in white June glare, blurred and out of focus. The paper carries only grey lines and marks, no writing that can be read. Correct the rough frame: his face and glasses as on his model sheet, two hands only, the pen held properly."
+  },
+  "sch_tick_a": {
+   "kind": "key",
+   "composite": 114.3,
+   "prompt": "A round white wall clock on a pale classroom wall in the glare of a June afternoon, in the middle of the picture, keeping exactly the size and place it has in the rough frame (its face fills about half of the picture's height): a thin dark rim, twelve plain bars for the hours and fine marks for the minutes, NO numbers and NO HANDS at all (the face is empty in the middle except for a small dark pin at its centre). A slanting patch of hot sunlight from a window falls across the wall to the right of the clock. Nothing else. Correct the rough frame: remove the clock's hands entirely."
+  },
+  "sch_fling_a": {
+   "kind": "key",
+   "composite": 118.7,
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "refs": [
+    {
+     "id": "sch_window",
+     "as": "the building's top floor from outside: keep the place and light"
+    }
+   ],
+   "prompt": "The top floor of the white school building from outside, seen straight on from a little below, on a hot bright June day under a deep blue sky: a row of tall windows with their blue frames swung wide open. At the middle window the schoolboy with glasses (his model sheet: his face, thin dark glasses, his upright tuft of hair), now eighteen, in the summer school uniform: a white short-sleeved shirt with a thin blue trim at the collar and the dark-blue tracksuit trousers and his school friend (round face, buzz cut, his model sheet, in the same white short-sleeved summer shirt) lean out side by side from the waist up, each holding a thick stack of white test papers up high in both hands, about to fling them, laughing; their hands and forearms are outside the window, their waists at the sill. At the window to the left two girls in the same summer shirts, at the window to the right two boys, each holding up their own stack of papers too. Every figure is framed by its window, about a quarter of the picture tall. No paper in the air yet. Correct the rough frame: everyone in their window, in contact with the sill, two hands each."
+  },
+  "sch_sky_a": {
+   "kind": "key",
+   "composite": 121,
+   "refs": [
+    {
+     "id": "sch_bldg_wide",
+     "as": "the school building from its sports ground: keep the place and the light"
+    }
+   ],
+   "prompt": "The long white school teaching building seen wide from its sports ground on a bright June day: the red running track across the bottom of the picture, the building with its rows of windows across the middle (every window of the top floors open, tiny students at them with their arms raised), a deep blue sky with great white clouds above it filling the top half. The building's flat roof is at about the middle of the picture. No papers in the air yet, nothing flying. No lettering anywhere."
+  },
+  "sch_arrive_b": {
+   "kind": "key",
+   "edit": "sch_arrive_a",
+   "who": [
+    "teen"
+   ],
+   "prompt": "Two and a half seconds later: the minibus has driven a little further right and stopped, now wholly in the picture except its very rear, its nose about three fifths of the way across; its wheels on the concrete; its sliding passenger door, just behind the front wheel, stands open showing the dim steps inside. the boy at thirteen (the first model sheet: no glasses, his upright tuft of hair, the white-and-blue school tracksuit, white trainers) with his luggage: a dark-blue school bag on his back with a rolled quilt in blue-and-white check strapped on top of it and a red enamel washbasin tied to its side stands on the concrete just in front of the open door, both feet on the ground, in three-quarter view facing right toward the town, his head turned to look off to the right; standing, he is a little over half as tall as the minibus. The travellers on the bench are unchanged."
+  },
+  "sch_walkup_b": {
+   "kind": "key",
+   "edit": "sch_walkup_a",
+   "who": [
+    "teen"
+   ],
+   "prompt": "Four seconds later: the boy has walked on up the middle of the road, seen from behind, now further away and smaller: about a sixth of the picture tall, his feet on the asphalt well above where they were, his right foot forward, hands on his straps, the same luggage. The woman on the scooter has gone (the cross road in front of the gate is empty). Everything else exactly as it was."
+  },
+  "sch_eyetest_b": {
+   "kind": "key",
+   "edit": "sch_eyetest_a",
+   "who": [
+    "teen",
+    "teen_g"
+   ],
+   "prompt": "A second later: the boy now wears the new thin dark glasses (as the second model sheet shows them, on the face of the boy at thirteen); his right hand has come down out of the picture; his eyes are wide open behind the lenses and he gives a small surprised smile, still facing the chart. Same place, same size, same pose otherwise."
+  },
+  "sch_dormwide_b": {
+   "kind": "key",
+   "edit": "sch_dormwide_a",
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "prompt": "Three seconds later: on the near-left top bunk the boy with glasses lies curled on his side under his quilt facing the wall at the left, his back to the aisle, his head on the pillow; the dark phone lies beside his pillow, its screen off (no light on his face any more). Across the aisle the school friend sits up on his mattress on the near-right top bunk, his quilt over his legs, holding a bag of snacks (plain colours, no lettering) in his right hand, looking across the aisle at him. Everything else exactly as it was."
+  },
+  "sch_bunks_b": {
+   "kind": "key",
+   "edit": "sch_bunks_a",
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "prompt": "Two seconds later: the boy with glasses has turned toward his friend and is propped up on his left elbow on his mattress, facing the middle, holding one small snack in his right hand, smiling shyly; the friend still sits leaning on the head rails with the opened bag in his hand, laughing. Each boy stays on his own bunk, the head rails between them."
+  },
+  "sch_study_b": {
+   "kind": "key",
+   "edit": "sch_study_a",
+   "who": [
+    "teen_g"
+   ],
+   "prompt": "Three seconds later: exactly the same picture; the boy with glasses is again bent over his page, writing; a student two rows ahead has turned a page. Nothing else changes."
+  },
+  "sch_hoops_b": {
+   "kind": "key",
+   "edit": "sch_hoops_a",
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "prompt": "Four seconds later: the building's shadow now covers the whole court except a strip at its right end. The ball rests on the court under the hoop. The school friend and the boy with glasses run together toward the right, in the strip of last sun near the right edge of the picture: the friend in front, laughing, looking back, holding the other boy by the wrist; the boy with glasses a step behind him, laughing too. Both in full figure at the same size as before, feet on the court (one foot of each touching the ground). Everything else exactly as it was."
+  },
+  "sch_ride_b": {
+   "kind": "key",
+   "edit": "sch_ride_a",
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "prompt": "Three seconds later: the two riders have ridden far down the road away from us and are small, about a tenth of the picture tall, still seen from behind, wheels on the road: the school friend on the left a bicycle length ahead; the boy with glasses on the right standing on his pedals, leaning forward. Their long shadows stretch back toward us along the road. The road near us is empty. Everything else exactly as it was."
+  },
+  "sch_glance_b": {
+   "kind": "key",
+   "edit": "sch_glance_a",
+   "who": [
+    "teen_g",
+    "boy"
+   ],
+   "prompt": "A second later: exactly the same picture, except that the child far back on the road now holds his straw hat on with one hand, the hem of his T-shirt lifted by a breath of wind. The boy at the right edge has not moved."
+  },
+  "sch_face_b": {
+   "kind": "key",
+   "edit": "sch_face_a",
+   "who": [
+    "teen_g"
+   ],
+   "prompt": "Two seconds later: the same pose, writing, his pen further along the line; the drop of sweat has run down to his cheek; his glasses sit a little higher on his nose. Nothing else changes."
+  },
+  "sch_bell_b": {
+   "kind": "key",
+   "edit": "sch_face_b",
+   "who": [
+    "teen_g"
+   ],
+   "prompt": "Two seconds later, the exam over: his pen lies on the desk on the paper, his hands rest on the desk's edge; he has leaned back in his chair, his shoulders dropped, his face lifted toward the light at the upper left, eyes half closed behind his glasses, a small relieved smile. Same place, same light, same size."
+  },
+  "sch_fling_b": {
+   "kind": "key",
+   "edit": "sch_fling_a",
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "prompt": "Two seconds later: the papers are gone from everyone's hands (there is no paper anywhere in the picture). The boy with glasses and his friend have both arms raised high, hands open and empty, laughing and cheering, still leaning out of the middle window; at the other windows the classmates cheer with their arms up. Everyone stays framed by their own window."
+  },
+  "sch_drill_b": {
+   "kind": "key",
+   "composite": 95.9,
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "sch_drill_a",
+     "as": "the same shot a few seconds later, the camera pulled back and up: the same students, tracksuits, morning light and painting style"
+    }
+   ],
+   "prompt": "Morning exercises seen from high above the front of the school sports field, wide: hundreds of students in white-and-blue tracksuits stand in rows across the whole green field, every one with arms straight out to the sides at shoulder height, small with distance (the nearest about a tenth of the picture tall, the furthest tiny); the rows are not ruled lines (spacing and heights vary a little, a few students are a moment late with their arms still rising); a running track around the field, trees and the low school buildings at the far edge, cool fresh morning light. Every student stands on the grass, the right size for the distance. The boy with glasses is one small figure in the middle of them."
+  },
+  "sch_pass_b": {
+   "kind": "key",
+   "composite": 106.1,
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "refs": [
+    {
+     "id": "sch_pass_a",
+     "as": "the same shot three seconds later, the camera having tracked along with them and moved a little closer: the same two boys, bicycles, clothes, light and painting style"
+    }
+   ],
+   "prompt": "Side view of the river road at sunset, a little closer than before: the river and the low sun in the background at the right, warm orange sky, reeds; the road crosses the picture in the lower half; the near grass verge along the bottom edge soft and out of focus. the schoolboy with glasses (his model sheet: thin dark glasses, his upright tuft of hair, the white-and-blue school tracksuit) on the near lane, just right of the centre, stands on his pedals, leaning forward, now clear ahead, his hair blown back, a grin; he and his bicycle are about half of the picture tall, both wheels on the road. Behind him at the left, on the far lane, the school friend sits on his saddle pedalling, laughing, a little smaller. Long shadows on the road; backlit rims of light. Correct the rough frame: two separate bicycles, one rider each, wheels on the road, right sizes."
+  },
+  "sch_hall_b": {
+   "kind": "key",
+   "edit": "sch_hall_a",
+   "who": [
+    "teen_g"
+   ],
+   "prompt": "Four seconds later: nobody has changed place and nothing in the room has changed. The boy with glasses in the middle (the one with the upright tuft of hair) is bent over his paper writing, exactly where he sits; the blades of the two ceiling fans stand at another angle; a few pens are at slightly different places."
+  },
+  "sch_sky_b": {
+   "kind": "key",
+   "composite": 124.5,
+   "refs": [
+    {
+     "id": "sch_sky_a",
+     "as": "the same shot five seconds later, the camera tilted up from the building into the sky: the same sky, clouds, light and painting style"
+    }
+   ],
+   "prompt": "A deep blue June sky with great towering white clouds lit by the sun, filling the whole picture; the flat roof edge of the white school building runs along the very bottom of the picture, only a thin strip of it. Nothing in the air: no paper, no birds. Correct the rough frame: remove every paper."
+  }
+ }
+}

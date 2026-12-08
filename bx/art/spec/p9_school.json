@@ -1,0 +1,276 @@
+{
+ "assets": {
+  "hoop_dribble16": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_hoops_a",
+     "as": "the court at sunset and the two players as they look in the film: keep their faces, clothes, body proportions (natural, about seven heads tall) and the light (a low orange sun behind them at the left, warm rim light, cool shadow)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the schoolboy with glasses (seventeen, the white-and-blue school tracksuit, white trainers) dribbling a basketball while running to the right in pure side view, low and quick, his eyes ahead: the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first (two running steps and one bounce of the ball). The orange basketball is in every drawing: pushed down by his right hand, on its way down, touching the ground beside his feet, coming up again, meeting his hand. His left arm is held out a little for balance. The arm and leg nearer the viewer in the normal colours, the far ones in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "hoop_shot16": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_hoops_a",
+     "as": "the court at sunset and the two players as they look in the film: keep their faces, clothes, body proportions (natural, about seven heads tall) and the light (a low orange sun behind them at the left, warm rim light, cool shadow)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the schoolboy with glasses (seventeen, the white-and-blue school tracksuit, white trainers) taking ONE jump shot with a basketball, in pure side view facing right: one action in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 to 3 he stops, both feet planted, gathering the orange ball in both hands at his waist, knees bending; 4 to 6 he rises, the ball going up past his chest and face; 7 and 8 he is in the air at the top of his jump, the ball above his forehead on his right hand, his left hand steadying it; 9 the ball rolls off his fingertips, still touching them; 10 to 12 the follow-through high in the air, his right arm stretched up and his wrist bent over, and NO ball in the drawing any more (the ball in flight is added later); 13 to 15 he comes down and lands softly; 16 he stands, his arm still half raised, watching the ball's flight. All sixteen at exactly the same scale; the standing drawings have their feet on one ground line and the jumping ones are drawn higher above that line by the height of the jump."
+  },
+  "hoop_defend16": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_hoops_a",
+     "as": "the court at sunset and the two players as they look in the film: keep their faces, clothes, body proportions (natural, about seven heads tall) and the light (a low orange sun behind them at the left, warm rim light, cool shadow)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the school friend (seventeen, the white-and-blue school tracksuit, white trainers; natural proportions, about seven heads tall, exactly his build in the reference picture, NOT a big-headed cartoon child) guarding at basketball, in pure side view facing LEFT: crouched low with bent knees, both arms spread wide, grinning, shuffling backward (toward the right of the picture) with quick sliding side steps: the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first (two shuffles). The arm and leg nearer the viewer in the normal colours, the far ones in the darker shadow tone. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "hoop_block12": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 12,
+   "refs": [
+    {
+     "id": "sch_hoops_a",
+     "as": "the court at sunset and the two players as they look in the film: keep their faces, clothes, body proportions (natural, about seven heads tall) and the light (a low orange sun behind them at the left, warm rim light, cool shadow)"
+    }
+   ],
+   "prompt": "Twelve full-body drawings of the school friend (seventeen, the white-and-blue school tracksuit, white trainers; natural proportions, about seven heads tall, exactly his build in the reference picture, NOT a big-headed cartoon child) trying to block a shot at basketball, in pure side view facing LEFT: one action in twelve drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 and 2 crouched, arms wide; 3 to 5 he springs straight up, his left arm stretching high above his head, fingers spread; 6 and 7 at the top of his jump, reaching, mouth open; 8 to 10 he comes down and lands; 11 and 12 he has turned his head and shoulders to the right to follow the ball flying over him, one hand shading his eyes. All twelve at exactly the same scale; the standing drawings have their feet on one ground line and the jumping ones are drawn higher above that line by the height of the jump."
+  },
+  "ride_back16_t": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_ride_a",
+     "as": "the two as they ride in the film, seen from behind: keep the bicycles (his dark blue, his friend's red), the school bags, the clothes and the sunset light exactly"
+    }
+   ],
+   "prompt": "Sixteen drawings of the schoolboy with glasses (seventeen, the white-and-blue school tracksuit, a dark-blue school bag on his back) riding his dark-blue bicycle straight away from us, seen exactly from behind (his back and bag, the back of his head with its upright tuft, the saddle, the rear wheel edge-on, his legs going up and down on the pedals): the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first, ONE full turn of the pedals: in 1 his left foot is at the top and his right at the bottom, by 9 the other way round. The bicycle leans a very little from side to side with each push. The whole bicycle is in every drawing; all sixteen at exactly the same size, the rear wheel standing on one ground line."
+  },
+  "ride_back16_p": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_ride_a",
+     "as": "the two as they ride in the film, seen from behind: keep the bicycles (his dark blue, his friend's red), the school bags, the clothes and the sunset light exactly"
+    }
+   ],
+   "prompt": "Sixteen drawings of the school friend (seventeen, the white-and-blue school tracksuit, a school bag on his back; natural proportions, exactly his build in the reference picture) riding his red bicycle straight away from us, seen exactly from behind (his back and bag, the back of his head, the saddle, the rear wheel edge-on, his legs going up and down on the pedals): the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first, ONE full turn of the pedals: in 1 his left foot is at the top and his right at the bottom, by 9 the other way round. The bicycle leans a very little from side to side with each push. The whole bicycle is in every drawing; all sixteen at exactly the same size, the rear wheel standing on one ground line."
+  },
+  "race_side16_t": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_pass_a",
+     "as": "the two as they ride in the film, seen from the side: keep the bicycles (his dark blue, his friend's red), their size, the riders' proportions, clothes and the sunset light exactly"
+    }
+   ],
+   "prompt": "Sixteen drawings of the schoolboy with glasses (seventeen, the white-and-blue school tracksuit, a dark-blue school bag on his back) sprinting on his dark-blue bicycle to the right in pure side view: standing up out of the saddle, leaning over the handlebars, laughing, his hair streaming back: the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first, ONE full turn of the pedals (in 1 the pedal nearer the viewer is at the top, in 5 forward, in 9 at the bottom, in 13 behind), his body rocking a little over the bike with each push, the spokes of both wheels turned a little further in each drawing. The whole bicycle is in every drawing; all sixteen at exactly the same size, both wheels standing on one ground line."
+  },
+  "race_side16_p": {
+   "kind": "strip",
+   "who": [
+    "pal"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_pass_a",
+     "as": "the two as they ride in the film, seen from the side: keep the bicycles (his dark blue, his friend's red), their size, the riders' proportions, clothes and the sunset light exactly"
+    }
+   ],
+   "prompt": "Sixteen drawings of the school friend (seventeen, the white-and-blue school tracksuit, a light school bag on his back; natural proportions, exactly his build in the reference picture) riding his red bicycle to the right in pure side view, seated, pedalling hard, his head turned a little toward the viewer, laughing: the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first, ONE full turn of the pedals (in 1 the pedal nearer the viewer is at the top, in 5 forward, in 9 at the bottom, in 13 behind), the spokes of both wheels turned a little further in each drawing. The whole bicycle is in every drawing; all sixteen at exactly the same size, both wheels standing on one ground line."
+  },
+  "sch_pass_bg": {
+   "kind": "key",
+   "edit": "sch_pass_a",
+   "who": [],
+   "prompt": "The same picture with both cyclists and their bicycles gone, and their shadows gone too: the empty road, the verge with its grasses and the river continue where they were. Nobody is in the picture. Everything else exactly as it is."
+  },
+  "child_wave16": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_glance_a",
+     "as": "the road at sunset on which he stands far off, and how he looks there: light him as there (the warm low sun behind him, a soft glow round his edges)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the boy (eight years old, his straw hat with its red band, yellow T-shirt, dark shorts, sandals) standing still in the middle of a road and facing us, seen from the front, looking straight at us with a small quiet smile, his right arm raised high above his head and waving slowly from side to side: the sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first (the hand goes over to one side and comes back). The evening wind stirs the hem of his shirt and the ribbon of his hat a little. All sixteen at exactly the same size, the feet on one ground line."
+  },
+  "sch_fling_bg": {
+   "kind": "key",
+   "edit": "sch_fling_a",
+   "who": [],
+   "prompt": "The same picture with nobody at the windows and no stacks of paper: the three open windows show only the dark inside of the classrooms. The shutters, the wall, the railing and everything else exactly as they are."
+  },
+  "paper_tumble16": {
+   "kind": "prop",
+   "n": 16,
+   "prompt": "Sixteen drawings of ONE sheet of white exam paper tumbling through the air, for hand-drawn animation: the sixteen successive drawings of one slow tumble, each only a small step on from the one before, the sixteenth leading back into the first: seen flat and wide, tilting, turning edge-on to a thin sliver, curling, showing its other side, and back. A few faint grey lines of writing on it (no readable text). The side turned away from the light is in a soft blue-grey shadow tone. All sixteen sheets about the same size."
+  },
+  "fling_pair16_a": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 4,
+   "refs": [
+    {
+     "id": "sch_fling_a",
+     "as": "the windows they stand at and how the students look there: keep the uniform (white short-sleeved shirt with a blue collar), the body proportions and the light (bright sun from the upper left)"
+    }
+   ],
+   "prompt": "Sixteen drawings of two students seen from the front, from the waist up, standing side by side as at an open window (no window is drawn): a schoolgirl with a side ponytail and a schoolgirl with a short bob and a red hair clip, both in the white short-sleeved school shirt with a blue collar, throwing their exam papers into the air. ONE action in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before: 1 to 3 each holds a thick stack of white papers above the head with both hands, laughing; 4 to 6 they swing the stacks down to their chests, bending their knees; 7 to 9 they fling them upward with all their strength, arms shooting up, the stacks leaving their hands in 9 (draw NO loose sheets in the air, they are added later; from 10 on their hands are empty); 10 to 16 they bounce and cheer with open hands stretched up, mouths wide open, each drawing a little different, 16 leading back into 10. All sixteen pairs at exactly the same size, their waists on one line at the bottom of each drawing."
+  },
+  "fling_pair16_b": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 4,
+   "refs": [
+    {
+     "id": "sch_fling_a",
+     "as": "the windows they stand at and how the students look there: keep the uniform (white short-sleeved shirt with a blue collar), the body proportions and the light (bright sun from the upper left)"
+    }
+   ],
+   "who": [
+    "teen_g",
+    "pal"
+   ],
+   "prompt": "Sixteen drawings of two students seen from the front, from the waist up, standing side by side as at an open window (no window is drawn): the schoolboy with glasses and his school friend, both in the white short-sleeved school shirt with a blue collar, throwing their exam papers into the air. ONE action in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before: 1 to 3 each holds a thick stack of white papers above the head with both hands, laughing; 4 to 6 they swing the stacks down to their chests, bending their knees; 7 to 9 they fling them upward with all their strength, arms shooting up, the stacks leaving their hands in 9 (draw NO loose sheets in the air, they are added later; from 10 on their hands are empty); 10 to 16 they bounce and cheer with open hands stretched up, mouths wide open, each drawing a little different, 16 leading back into 10. All sixteen pairs at exactly the same size, their waists on one line at the bottom of each drawing."
+  },
+  "fling_pair16_c": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 4,
+   "refs": [
+    {
+     "id": "sch_fling_a",
+     "as": "the windows they stand at and how the students look there: keep the uniform (white short-sleeved shirt with a blue collar), the body proportions and the light (bright sun from the upper left)"
+    }
+   ],
+   "prompt": "Sixteen drawings of two students seen from the front, from the waist up, standing side by side as at an open window (no window is drawn): a schoolboy with messy hair and a round-faced schoolboy with a buzz cut, both in the white short-sleeved school shirt with a blue collar, throwing their exam papers into the air. ONE action in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before: 1 to 3 each holds a thick stack of white papers above the head with both hands, laughing; 4 to 6 they swing the stacks down to their chests, bending their knees; 7 to 9 they fling them upward with all their strength, arms shooting up, the stacks leaving their hands in 9 (draw NO loose sheets in the air, they are added later; from 10 on their hands are empty); 10 to 16 they bounce and cheer with open hands stretched up, mouths wide open, each drawing a little different, 16 leading back into 10. All sixteen pairs at exactly the same size, their waists on one line at the bottom of each drawing."
+  },
+  "gk_board": {
+   "kind": "key",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "sch_study_a",
+     "as": "the same classroom on another evening: keep the room, its light and the brushwork"
+    }
+   ],
+   "prompt": "The front of a county high-school classroom during late evening self-study, a few weeks before the college entrance examination, seen from a seat in the middle of the room, exactly straight on: the long dark-green blackboard fills most of the picture's width and is completely blank and clean (no writing, no drawings, no marks: the words are added later), a chalk ledge under it; above it, centred, a plain round wall clock; fluorescent tubes on the ceiling give a cool white light; at the left edge a window, dark blue night outside. Along the bottom of the picture, in front of us, the backs of the heads and shoulders of one row of students bent over their desks behind tall stacks of books and exam papers (six of them, each with different hair, in the white-and-blue tracksuit); the schoolboy with glasses and the upright tuft of hair is among them, his head propped on one hand. Quiet, tired, concentrated. Nobody is shown from the front."
+  },
+  "gk_gate": {
+   "kind": "key",
+   "who": [
+    "grandma"
+   ],
+   "refs": [
+    {
+     "id": "sch_gate_a",
+     "as": "the same school gate seen on another day from the side: keep its white-tiled pillars, its iron gate, the teaching building behind it and the brushwork"
+    }
+   ],
+   "prompt": "The gate of the county high school on the morning of the college entrance examination, seen from across the street exactly straight on (the gate's front parallel to the picture) and from a little above the heads of the people in front, in bright early-summer sun from the upper right: two square white-tiled pillars with the iron gate standing open between them; high across the gate, from pillar to pillar, hangs a long plain red cloth banner, perfectly straight, flat and unwrinkled, completely blank (no writing, no marks: the words are added later); through the gate the drive leads to the white teaching building. Along the bottom quarter of the picture a crowd of waiting parents stands behind a rope, seen from behind (only their backs and the backs of their heads): among them the grandmother in her blue flowered jacket with her grey bun, a mother under a sun umbrella, a father holding a bottle of water, others fanning themselves with newspapers. The wide pavement between the crowd and the gate is EMPTY and fully visible (the candidates who walk in are added later). Hot, bright, expectant."
+  },
+  "gk_in16_t": {
+   "kind": "strip",
+   "who": [
+    "teen_g"
+   ],
+   "n": 16,
+   "prompt": "Sixteen full-body drawings of the schoolboy with glasses (eighteen now, his upright tuft of hair) walking straight away from us, seen exactly from behind, on the morning of the examination: the white short-sleeved school shirt with a blue collar, dark-blue trousers, white trainers, a clear plastic document folder in his right hand, his back straight, his steps even: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the left foot, 9 to 16 the same step on the right foot; the sole of the lifted shoe shows behind. Natural proportions, about six and a half heads tall. The left arm and leg in the normal colours, the right arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "gk_in16_a": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_fling_a",
+     "as": "students of the same school in the same summer uniform: keep the uniform, the proportions and the style"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a schoolgirl of eighteen with a high ponytail walking straight away from us, seen exactly from behind, on the morning of the examination: the white short-sleeved school shirt with a blue collar, dark-blue trousers, white trainers, a clear plastic document folder held against her chest with both arms, her head a little down: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the left foot, 9 to 16 the same step on the right foot; the sole of the lifted shoe shows behind. Natural proportions, about six and a half heads tall. The left arm and leg in the normal colours, the right arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "gk_in16_b": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "sch_fling_a",
+     "as": "students of the same school in the same summer uniform: keep the uniform, the proportions and the style"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a tall schoolboy of eighteen with a crew cut walking straight away from us, seen exactly from behind, on the morning of the examination: the white short-sleeved school shirt with a blue collar, dark-blue trousers, white trainers, a clear plastic document folder in his left hand, a bottle of water in his right, rolling his shoulders loose as he goes: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the left foot, 9 to 16 the same step on the right foot; the sole of the lifted shoe shows behind. Natural proportions, about six and a half heads tall. The left arm and leg in the normal colours, the right arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "gk_in16_c": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "gk_in16_t",
+     "as": "a student of the same school in the same summer uniform, drawn the same way: keep the uniform, the proportions, the line and the size; this is another person"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a small schoolgirl of eighteen with a short straight bob walking straight away from us, seen exactly from behind, on the morning of the examination: the white short-sleeved school shirt with a blue collar, dark-blue trousers, white trainers, a canvas tote bag hanging from her right shoulder, both hands holding its strap, quick short steps: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the left foot, 9 to 16 the same step on the right foot; the sole of the lifted shoe shows behind. Natural proportions, about six and a half heads tall. The left arm and leg in the normal colours, the right arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "gk_in16_d": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "gk_in16_t",
+     "as": "a student of the same school in the same summer uniform, drawn the same way: keep the uniform, the proportions, the line and the size; this is another person"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a sturdy, slightly plump schoolboy of eighteen with short black tousled hair walking straight away from us, seen exactly from behind, on the morning of the examination: the white short-sleeved school shirt with a blue collar, dark-blue trousers, white trainers, a small dark-grey backpack on both shoulders, his arms swinging wide, an unhurried heavy step: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the left foot, 9 to 16 the same step on the right foot; the sole of the lifted shoe shows behind. Natural proportions, about six and a half heads tall. The left arm and leg in the normal colours, the right arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  },
+  "gk_in16_e": {
+   "kind": "strip",
+   "n": 16,
+   "refs": [
+    {
+     "id": "gk_in16_t",
+     "as": "a student of the same school in the same summer uniform, drawn the same way: keep the uniform, the proportions, the line and the size; this is another person"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of a slim schoolgirl of eighteen with two low braids over her back walking straight away from us, seen exactly from behind, on the morning of the examination: the white short-sleeved school shirt with a blue collar, dark-blue trousers, white trainers, a clear plastic document folder in her left hand, her right hand lifted to her chest, light steps: the sixteen successive drawings of ONE complete walk cycle (two steps) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the step on the left foot, 9 to 16 the same step on the right foot; the sole of the lifted shoe shows behind. Natural proportions, about six and a half heads tall. The left arm and leg in the normal colours, the right arm and leg in the darker shadow tone. All sixteen at exactly the same size."
+  }
+ }
+}

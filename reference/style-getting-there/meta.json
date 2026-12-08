@@ -1,0 +1,16 @@
+{
+  "url": "https://x.com/Rubzem/status/2125304202587234481",
+  "author": "Rubzem",
+  "posted": "2026-11-24",
+  "duration_s": 86.383,
+  "size": "1920x1080",
+  "game": "https://tesana.com/game/getting-there",
+  "use": "style reference only for bc/ version 3; never composited or copied",
+  "method_paraphrased": [
+    "asked an agent in plain words for a beautiful, low-cortisol, hand-painted 2D storybook game about a kid and a dog going home",
+    "made many GPT reference pictures first to fix the look; they became the loading screens between chapters",
+    "first chapter about 4 hours in one session (mostly building context), four more chapters about 1 hour in the same session",
+    "all game assets and sounds procedural; prompts not published"
+  ],
+  "frames": "frames/: stills about every 2 s (s_001 to s_043), crops and contact sheets"
+}

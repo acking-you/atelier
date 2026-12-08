@@ -4,6 +4,8 @@ numpy==2.5.4
 scipy==1.18.1
 pillow==13.0.0
 imageio-ffmpeg==0.8.1
+# bo/v10: layers looked up through a moving camera, cut-outs brought to the drawing's edges
+opencv-python-headless==5.1.0.95
 # analysis of a new recording (hx/analyze.py)
 librosa==1.0.0
 soundfile==0.14.0

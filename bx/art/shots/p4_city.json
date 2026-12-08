@@ -1,0 +1,209 @@
+{
+ "shots": {
+  "cty_photo": {
+   "t0": 198.64,
+   "t1": 203.08,
+   "tail": 0.1,
+   "first": "cty_photo_a",
+   "last": "cty_photo_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Bright June noon on the library lawn. The tall friend with long wavy hair hauls the hero in by the neck, laughing; the hero stumbles in against him, holding his cap on; the small friend with round glasses squeezes in on the hero's other side. By <199.75>s the three have their arms round each other's shoulders and turn to face the camera, smiling, shifting their weight, the small friend straightening the hero's cap. From <201.4>s they hold still and smile for a photograph; at <201.97>s they squeeze their eyes shut for an instant, and at <202.3>s they burst out laughing, doubling over and leaning into each other. Their feet stay on the grass; nobody leaves the spot and nobody else comes in."
+  },
+  "cty_caps": {
+   "t0": 203.08,
+   "t1": 206.42,
+   "tail": 0.1,
+   "first": "cty_caps_a",
+   "last": "cty_caps_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Seen from below against the blue June sky. The three friends have just flung their caps up out of the picture: their arms are stretched high, hands open and empty, and they look up after them, laughing and cheering. From <204.2>s their arms come down: the tall friend throws his right arm round the hero's shoulders and points up with his left hand, the hero cheers with both fists, the small friend shades his eyes with one hand; all three keep looking up. The clouds drift slowly. No caps appear anywhere in the picture."
+  },
+  "cty_huddle": {
+   "t0": 206.42,
+   "t1": 209.75,
+   "tail": 0.1,
+   "first": "cty_huddle_a",
+   "last": "cty_huddle_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Waist up on the lawn, bareheaded, arms round each other's shoulders. The three laugh up at the sky with their heads together, the laughter shaking their shoulders; at <207.53>s the tall friend ruffles the hero's hair with his free hand; at <208.08>s the small friend lays his head on the hero's shoulder; from <208.64>s the laughter settles into quiet smiles, the hero's eyes half closed. They stay pressed together where they are."
+  },
+  "cty_part": {
+   "t0": 209.75,
+   "t1": 211.97,
+   "tail": 0.1,
+   "first": "cty_part_a",
+   "last": "cty_part_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Late golden afternoon at the street by the gate. The yellow taxi drives steadily away to the right along the near lane and leaves the picture at the right edge by <211.4>s; the tall friend leans out of its rear window and waves back at <210.86>s. The white coach drives away to the left along the far lane, gathering speed, and by <211.97>s only its back end is still in the picture at the left edge. The friend with round glasses walks away to the left along the far pavement, pulling his suitcase. The hero, seen from behind, does not move from the spot and keeps his left hand on his suitcase; at <210.5>s he raises his right hand and waves after them."
+  },
+  "cty_wave": {
+   "t0": 211.97,
+   "t1": 213.08,
+   "tail": 0.1,
+   "first": "cty_wave_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Close, in profile. The hero waves after his friends with his raised hand, two slow waves, smiling; from <212.6>s the hand slows and sinks and the smile fades into a wistful look; he goes on looking to the right. His head and shoulders stay where they are; the gold street behind him stays soft and still."
+  },
+  "cty_sunset": {
+   "t0": 213.08,
+   "t1": 214.19,
+   "tail": 0.1,
+   "first": "cty_sunset_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Sunset, wide and still. The hero stands alone at the top of the subway steps, looking back over his shoulder to the left; at <213.7>s he turns his head back toward the stairs. His feet and his suitcase do not move. Only the leaves of the trees stir."
+  },
+  "cty_steps": {
+   "t0": 214.19,
+   "t1": 216.416,
+   "tail": 0.1,
+   "first": "cty_steps_a",
+   "last": "cty_steps_b",
+   "camera": "The camera is locked off at the top of the stairs and does not move.",
+   "say": "The hero stands on the top step, seen from behind, and takes a breath (his shoulders rise and fall). At <214.75>s he steps down onto the first step and walks down the stairs step by step at an even pace, a step on every half beat, each foot landing flat on a tread, his right hand pulling the suitcase down behind him so that it bumps down one step at a time. By <216.4>s he is six steps down. He walks straight down the middle of the stairs and does not turn round; the stairs do not move."
+  },
+  "cty_plat": {
+   "t0": 216.416,
+   "t1": 220.86,
+   "tail": 0.1,
+   "first": "cty_plat_a",
+   "last": "cty_plat_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Rush hour on the platform. The commuters wait with their backs to us, shifting their weight, the sleepy young man nodding; the man in the light-blue shirt looks at his phone. At <216.96>s the train's lit nose bursts out of the tunnel at the far left and runs in fast along the track from left to right in front of the far wall, braking steadily, its cars sliding past, until it stands still at <219.75>s, filling the track. The commuters' hair and coats stir in its wind; the man looks up from his phone at <217.3>s. At <220.31>s the train's doors slide open. The train stays on its track; the commuters stay on the platform behind the yellow line."
+  },
+  "cty_board": {
+   "t0": 220.86,
+   "t1": 223.08,
+   "tail": 0.1,
+   "first": "cty_board_a",
+   "last": "cty_board_b",
+   "camera": "The camera is locked off on the platform, facing the open door, and does not move.",
+   "say": "The crowd surges forward into the car, pushing; the man in the light-blue shirt is carried over the threshold by the people behind him; at <221.97>s he is inside and turns round in the packed doorway to face out; at <222.6>s his eyes widen: he has seen someone on the platform to the left, past the camera. The others settle, holding the straps. The car does not move."
+  },
+  "cty_door_1": {
+   "t0": 223.08,
+   "t1": 226.11,
+   "tail": 0,
+   "first": "cty_door_a",
+   "last": "cty_door_m",
+   "camera": "The camera is locked off inside the car, behind the man's right shoulder, and does not move.",
+   "say": "Through the open doorway the boy in the straw hat stands still on the platform in his own warm light, looking at the man, while commuters hurry past him to the left. At <224.42>s he turns away, and from <224.78>s he walks off to the right along the platform, against the crowd, one hand holding his hat on. At <225.55>s the two door leaves slide out of the walls and close, meeting in the middle at <226.11>s; through their windows the boy is still seen walking away to the right. The man does not move; only his breathing lifts his shoulder."
+  },
+  "cty_door_2": {
+   "t0": 226.11,
+   "t1": 229.75,
+   "tail": 0.1,
+   "first": "cty_door_m",
+   "last": "cty_door_b",
+   "camera": "The camera is locked off inside the car, behind the man's right shoulder, and does not move.",
+   "say": "The doors are closed. Through their windows the boy in the straw hat walks away along the platform to the right. At <226.55>s the man raises his right hand and lays it flat on the glass of the right door leaf. At <227.53>s the train starts to move: the platform slides past the windows to the right, slowly and then faster and faster, the people and the boy's warm yellow light streaking into a blur; at <228.63>s the platform ends and the windows go black in the tunnel; in the black glass the man's own reflection appears, faint, his head bowed, his hand still on the glass. The car's interior and the man stay steady; only the view outside moves."
+  },
+  "cty_pan_call": {
+   "t0": 229.75,
+   "t1": 236.416,
+   "tail": 0.1,
+   "first": "cty_pan_call_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The man's hand holds the phone steady, with only the slight drift of a living hand. On its screen the grandmother on the video call laughs, talks happily, peers closer into her camera, and waves her hand beside her face; she laughs again and waves again. The room behind stays soft and still."
+  },
+  "cty_pan_room": {
+   "t0": 231.97,
+   "t1": 236.416,
+   "tail": 0.1,
+   "first": "cty_pan_room_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The man sits on the end of the bed and does not get up. The cat on the window sill pushes its head into his hand; he scratches it behind the ears and smiles; the cat closes its eyes and leans in again. The lamp glows; outside, more windows light up in the towers, one by one."
+  },
+  "cty_pan_roof": {
+   "t0": 233.08,
+   "t1": 236.416,
+   "tail": 0.1,
+   "first": "cty_pan_roof_a",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The two lean on the rail with their drink cans; at <233.64>s they knock their cans together, then drink; the colleague laughs while the man smiles out at the skyline. They stay leaning on the rail; the evening sky darkens slowly."
+  },
+  "cty_office": {
+   "t0": 247.5,
+   "t1": 251.94,
+   "tail": 0.1,
+   "first": "cty_office_a",
+   "last": "cty_office_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "The office at midnight. The man types steadily at his keyboard in his monitor's light, about two keystrokes a second, his body still; the night-shift workers in the rows type in the same steady rhythm. At <250.86>s the man stops typing: his hands rest on the keys and he lifts his eyes from the screen toward the dark windows at the far end. Nobody gets up; the empty chairs stay where they are.",
+   "res": 2208
+  },
+  "cty_glass": {
+   "t0": 251.94,
+   "t1": 256.42,
+   "tail": 0.1,
+   "first": "cty_glass_a",
+   "last": "cty_glass_b",
+   "camera": "The camera pushes slowly forward and down through the window toward the boy under the lamp.",
+   "say": "Night. The man's faint reflection in the glass looks down; from <252.6>s it fades away as the camera passes through the glass and descends toward the street. Far below, the boy in the straw hat stands in the lamp's pool in his own warm light, looking straight up; as the camera comes closer, at <254.9>s he smiles a little. He does not move from the spot. The wet street shines; nothing else moves."
+  },
+  "cty_stands": {
+   "t0": 256.42,
+   "t1": 259.05,
+   "tail": 0.1,
+   "first": "cty_stands_a",
+   "last": "cty_stands_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Night, his window from outside. The man leans toward the glass, staring down; at <257.53>s he straightens up, pushing his chair back; at <258.08>s he turns away to the right, and at <258.5>s he runs off along the aisle to the right, out of the window's view behind the mullion. His chair rolls back and turns, empty. In the windows at the left and right the colleagues go on typing and do not look up.",
+   "res": 2208
+  },
+  "cty_arrive": {
+   "t0": 259.05,
+   "t1": 262.4,
+   "tail": 0.1,
+   "first": "cty_arrive_a",
+   "last": "cty_arrive_b",
+   "camera": "The camera is locked off on the walkway and does not move.",
+   "say": "Night after rain on a city footbridge walkway. The man comes up the top step at the right and hurries to the left along the walkway, slowing down; at <261.2>s he comes to a stop in the middle of the picture, in the middle of the walkway, and stands upright with his hands on his hips, catching his breath. At <261.63>s he lifts his face and looks along the walkway to the left, where a warm golden light glows; his face softens. From then on his feet do not move. The city lights glimmer beyond the glass railing."
+  },
+  "cty_over": {
+   "t0": 262.4,
+   "t1": 265.31,
+   "tail": 0.1,
+   "first": "cty_over_a",
+   "last": "cty_over_b",
+   "camera": "The camera is locked off on the walkway behind the man and does not move.",
+   "say": "A footbridge walkway on a rainy night, seen from behind the man. At the far end the boy in the straw hat stands still in his own warm golden light, facing this way; he does not move from the spot. The man stands a moment, his shoulders rising and falling as he breathes; at <262.76>s he begins to walk slowly along the middle of the walkway toward the boy, one step on each beat, and keeps walking away from the camera, getting smaller. The lamps' reflections shimmer on the wet floor."
+  },
+  "cty_smile": {
+   "t0": 265.31,
+   "t1": 267.53,
+   "tail": 0.1,
+   "first": "cty_smile_a",
+   "last": "cty_smile_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Close on the boy in the straw hat. He watches the man coming toward him from the right; his face softens, and at <266.0>s he smiles, his eyes crinkling, his head tilting a little. His own warm light glows on his face. The city lights behind him stay soft and still."
+  },
+  "cty_meet": {
+   "t0": 267.53,
+   "t1": 271.97,
+   "tail": 0.1,
+   "first": "cty_meet_a",
+   "last": "cty_meet_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "On the deck, side on. The man walks the last two steps slowly toward the boy and stops one step from him at <269.5>s; at <269.8>s he goes down on one knee, so that their faces are level. The boy looks up at him the whole time and does not move his feet. At <270.56>s the boy lifts his straw hat off his head with both hands and holds it out to the man.",
+   "res": 2208
+  },
+  "cty_hat": {
+   "t0": 271.97,
+   "t1": 274.19,
+   "tail": 0.1,
+   "first": "cty_hat_a",
+   "last": "cty_hat_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "Close, side on. The man takes the hat's brim in both hands; the boy's small hands hold on a moment, then at <273.05>s let go and sink to his sides, and he smiles. The man draws the hat slowly to his chest and holds it there, looking at the boy. Neither moves from his place."
+  },
+  "cty_wind": {
+   "t0": 274.19,
+   "t1": 278.083,
+   "tail": 0.1,
+   "first": "cty_wind_a",
+   "last": "cty_wind_b",
+   "camera": "The camera is locked off and does not move.",
+   "say": "A medium on the two on the deck. The boy, smiling, steps back two paces to the left, one step at <274.47>s and one at <275.03>s, then stands facing the man. The man rises slowly from his knee and stands upright, holding the hat at his chest with both hands. From <275.86>s a wind rises from the right, stronger and stronger: the boy's hair and T-shirt and the man's hair and shirt blow to the left. They look at each other; after the boy's two steps neither moves his feet."
+  }
+ }
+}

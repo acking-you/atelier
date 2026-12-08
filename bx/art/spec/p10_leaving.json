@@ -1,0 +1,300 @@
+{
+ "assets": {
+  "sta_bg": {
+   "kind": "key",
+   "edit": "road_sta_b",
+   "who": [],
+   "prompt": "The same picture with the grandmother gone and the lamp post gone: she is no longer there, nor is her shadow; the lamp post with its lamp and its concrete foot is no longer there, nor is its shadow. The platform's asphalt, the gravel, the rails, the grassy bank with its fence, the trees and the fields continue where they stood. Nobody is in the picture. Everything else exactly as it is."
+  },
+  "sta_train": {
+   "kind": "layer",
+   "n": 2,
+   "rows": 2,
+   "refs": [
+    {
+     "id": "road_sta_a",
+     "as": "the green train standing at the platform: paint this very train (its dark green side, the two cream bands, the grey roof edge, the windows with rounded corners and pale curtains, the dark underframe, bogies and wheels) in this very light (late golden light, the low sun beyond the train: a warm rim along its roof, its near side in soft warm shade)"
+    }
+   ],
+   "prompt": "Two long pieces of the side of the same old green passenger train, seen exactly from the side, each running across the WHOLE width of the image from its left edge to its right edge, one above the other, at exactly the same scale, to be joined end to end (piece 2 continues piece 1 to the right). Each piece shows the whole height of the carriage: the grey roof edge, the dark green body with a cream band under the windows and another along the top, the dark underframe with its bogies and black wheels, the wheels' lowest points on one level line. Piece 1 (top): the REAR END of the last carriage: at the far left the end of the train (the end wall with its door, a handrail, two small red tail lamps), then to the right a row of five evenly spaced windows; the THIRD window from the rear end is lowered wide open, its opening dark inside, nobody in it; behind the glass of the other windows, faint dim shapes of seated passengers and pale curtains; the piece's right end is cut off perfectly straight between two windows. Piece 2 (bottom): the same carriage side continuing: six evenly spaced windows with faint passengers behind the glass, both ends cut off perfectly straight between windows. No platform, no rails, no ground, no people outside."
+  },
+  "gma_wave8": {
+   "kind": "strip",
+   "who": [
+    "grandma"
+   ],
+   "n": 8,
+   "rows": 2,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "road_sta_a",
+     "as": "how she stands on the platform: keep this very view of her (from behind over her right shoulder, turned three-quarters away from us toward the train on the right, her face in lost profile), her proportions, and this light (the low golden sun beyond the train: a warm rim of light round her, her near side in soft warm shade)"
+    }
+   ],
+   "prompt": "Eight drawings of the grandmother (grey hair in a bun, blue jacket with small white flowers) from the hips up, seen from behind over her right shoulder exactly as in the reference, waving goodbye to someone on a train to her upper right, her RIGHT arm raised high: the eight successive drawings of ONE loop of the wave for smooth hand-drawn animation, each only a small step on from the one before, the eighth leading back into the first: the open hand swings from the elbow over to the right, back through the middle, over to the left, and back. Only the raised forearm and hand move, and her head tips very slightly with them. Her body, her bun, her jacket and her left arm hanging at her side are EXACTLY the same in every drawing (the same size, the same place in its cell, the same lines). The bottom of every drawing is cut off perfectly straight and level across her hips. She has exactly two arms. A small brave smile on the cheek we see."
+  },
+  "gma_lower12": {
+   "kind": "strip",
+   "who": [
+    "grandma"
+   ],
+   "n": 12,
+   "rows": 3,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "road_sta_a",
+     "as": "how she stands at the beginning of this action: keep this very view of her (from behind over her right shoulder, turned three-quarters away toward the right), her proportions and this light (low golden sun ahead of her: a warm rim round her, her near side in soft warm shade)"
+    },
+    {
+     "id": "road_sta_b",
+     "as": "how she stands at the end of this action (her hand on her chest, looking after the train)"
+    }
+   ],
+   "prompt": "Twelve drawings of the grandmother (grey hair in a bun, blue jacket with small white flowers) from the hips up, seen from behind over her right shoulder exactly as in the references: ONE slow action in twelve drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 and 2: her right arm still raised high, the open hand no longer waving, held still. 3 to 8: the arm comes slowly down, the elbow bending, the hand sinking and drawing in toward her chest. 9 to 12: her right hand rests flat on her chest; her head turns a little further to the right and tilts, looking after the train that has gone; a small wistful smile. Her body, her bun, her jacket and her left arm hanging at her side are EXACTLY the same in every drawing (the same size, the same place in its cell, the same lines). The bottom of every drawing is cut off perfectly straight and level across her hips. She has exactly two arms."
+  },
+  "car_wave16": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 16,
+   "rows": 4,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "road_sta_a",
+     "as": "the open train window he leans in and how he looks there: keep this very view of him, his size and this light (the low sun behind the train: a warm rim on his hair and shoulders)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the young man (messy hair with its upright tuft, glasses, olive hoodie) at an open train window, seen from outside the train, waving goodbye to someone on the platform below him to the left. Only what shows above the window sill is drawn: his head, shoulders and chest and his raised right arm; the bottom of every drawing is cut off perfectly straight and level across his chest (the sill hides the rest), his left forearm lying along that bottom edge. The sixteen successive drawings of ONE loop of the wave for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first: the open hand swings over to one side, back through the middle, over to the other side, and back; his head and shoulders lean a little with it. A big smile, his eyes on her, a little wet. His chest and shoulders stay in the same place in every drawing."
+  },
+  "win_bg": {
+   "kind": "key",
+   "edit": "road_win_a",
+   "who": [],
+   "prompt": "The same picture with the young man gone: the right-hand seat is empty, its green cushion and high backrest continue where he sat, the floor where his feet were. And the boy running outside is gone: the rice continues where he ran. Nobody is in the picture. Everything else exactly as it is."
+  },
+  "seat_reach12": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 12,
+   "rows": 3,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "road_win_a",
+     "as": "how he sits in the carriage at the beginning of this action: keep this very view of him (side view facing left, turned a little away from us toward the window in the far wall), his size, and this light (warm afternoon light from the window ahead of him)"
+    },
+    {
+     "id": "road_win_b",
+     "as": "how he sits at the end of this action: leaned to the window, his hand flat on the glass"
+    }
+   ],
+   "prompt": "Twelve full-figure drawings of the young man (messy hair with its upright tuft, glasses, olive hoodie, blue jeans, white sneakers; no backpack) sitting on a train bench, seen from the side facing left exactly as in the references; the bench, the window and the carriage are NOT drawn. ONE action in twelve drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 and 2: he sits upright, his back straight, both hands on his thighs, looking out to the left, tired and quiet. 3 to 5: he has seen something outside: his eyes widen, he leans forward from the hips. 6 to 9: the hand on the window's side rises from his thigh and reaches forward and up to the height of his face, the palm opening, until it lies flat as if pressed against a pane of glass in front of him. 10 to 12: the palm stays flat on the glass; his head turns further to the left, following something that is falling behind; his shoulders sink a little. His seat, his thighs, his lower legs and his feet flat on the floor stay in exactly the same place in every drawing."
+  },
+  "child_hatrun16": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 16,
+   "rows": 2,
+   "prompt": "Sixteen full-body drawings of the boy (eight years old, his straw hat with its red band, yellow T-shirt, dark shorts, sandals) running to the RIGHT as fast as he can, in pure side view, against a strong wind, holding his straw hat on his head with his near hand (flat on the crown, the elbow up), his face turned up and ahead to the right toward something he is trying to keep up with, his mouth open, out of breath, anxious not to be left behind (he is not laughing). The sixteen successive drawings of ONE complete run cycle (two strides) for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. Drawings 1 to 8 are the stride on the left foot, 9 to 16 the same stride on the right foot, each with a moment in the air. The far arm and far leg in the darker shadow tone. The hat's brim, its ribbon and his T-shirt flutter back to the left in the wind; the near hand stays on the hat in every drawing. All sixteen at exactly the same size."
+  },
+  "tun_field": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "road_country",
+     "as": "the same country on the same afternoon: keep its sky, its light, its palette and its brushwork"
+    }
+   ],
+   "prompt": "A wide late-summer country view in the south of China on a bright windy afternoon, looking exactly side-on at a railway from a grassy field ridge. In the middle distance a single-track railway on a low grassy embankment runs perfectly straight and level across the picture, a little above the middle of the height, from the left edge to the right, where it runs straight into a steep green hill that fills the right fifth of the picture: the tunnel's portal of pale stone is seen exactly from the side, so that the track simply ends at the hill's clean, nearly vertical edge and nothing of the tunnel's inside is seen. A row of low concrete posts stands along the far side of the track. Beyond the embankment: green and golden rice paddies, a far line of trees, low blue mountains, and a big sky with towering white cumulus; warm light from the right. Along the bottom third, close to us, the ridge we stand on: tall sunlit grass and a few wild flowers bending to the left in the strong wind, and at the lower left of the middle a clear patch of the ridge's bare earth path, empty (a figure is added there later). No train on the track."
+  },
+  "child_watch16": {
+   "kind": "strip",
+   "who": [
+    "boy"
+   ],
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "prompt": "Sixteen full-body drawings of the boy (eight years old, his straw hat with its red band, yellow T-shirt, dark shorts, sandals) standing still on a path, seen from behind in three-quarter back view (we see his back, the back of his head under the hat, and a little of his right cheek), turned toward the far right, looking after something going away in the distance. He has just stopped running: his chest heaves, his left arm hangs at his side; his right hand holds his straw hat on his head against a strong wind that blows from the right. He does not wave. The sixteen successive drawings of ONE loop for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first: the brim and the ribbon of the hat, the hem of his T-shirt and the legs of his shorts flutter to the left in the wind, in waves; his shoulders rise and fall once with his breath. His feet stand in exactly the same place in every drawing. All sixteen at exactly the same size."
+  },
+  "tun_bg": {
+   "kind": "key",
+   "edit": "road_tun_a",
+   "who": [],
+   "prompt": "The same picture with the young man gone: the right-hand seat is empty, its green cushion and backrest continue where he sat. And the face in the black glass is gone: the window is only black glass with the faintest reflections of the lamp-lit carriage. Nobody is in the picture. Everything else exactly as it is."
+  },
+  "tunnel_reach12": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 12,
+   "rows": 3,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "road_tun_a",
+     "as": "how he sits in the carriage in the tunnel at the beginning of this action: keep this very view of him (side view facing left, turned a little away from us toward the black window in the far wall), his size, and this light (a dim warm lamp from above)"
+    },
+    {
+     "id": "road_tun_m",
+     "as": "how he sits at the end of this action: leaned to the window, his hand flat on the glass"
+    }
+   ],
+   "prompt": "Twelve full-figure drawings of the young man (messy hair with its upright tuft, glasses, olive hoodie, blue jeans, white sneakers; no backpack) sitting on a train bench at night in a tunnel, seen from the side facing left exactly as in the references, lit warm and dim from above; the bench, the window and the carriage are NOT drawn. ONE slow action in twelve drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 to 3: he sits upright, hands on his thighs, looking into a black window to the left, still, wistful. 4 to 8: he leans slowly forward from the hips; the hand on the window's side rises from his thigh and reaches forward and up to the height of his face, the palm opening. 9: the palm lies flat as if pressed against a pane of glass in front of him. 10 to 12: the palm stays flat on the glass; his head bows slowly, his eyes closing, his shoulders sinking. His seat, his thighs, his lower legs and his feet flat on the floor stay in exactly the same place in every drawing."
+  },
+  "road_country_eve": {
+   "kind": "key",
+   "edit": "road_country",
+   "who": [],
+   "letterbox": false,
+   "refs": [
+    {
+     "id": "sta_bg",
+     "as": "the evening this picture must be in: the same sky, the same low golden light and the same palette (it is the same hour at a place nearby)"
+    }
+   ],
+   "prompt": "The same picture a few hours later, at sunset. Keep every shape exactly where it is (the far mountains, the village and its trees, the paddies, the raised ridge path, the tall rice at the bottom: every band still running level across the whole width); change only the light and the sky, to the late golden evening of the reference: a violet-blue sky with long orange and rose clouds, the low sun out of the picture to the right, long warm golden light lying over the land, soft violet shadows. Nobody and no vehicle is in the picture."
+  },
+  "tun_field_eve": {
+   "kind": "key",
+   "edit": "tun_field",
+   "who": [],
+   "letterbox": false,
+   "refs": [
+    {
+     "id": "sta_bg",
+     "as": "the evening this picture must be in: the same sky, the same low golden light and the same palette (it is the same hour at a place nearby)"
+    }
+   ],
+   "prompt": "The same picture a few hours later, at sunset. Keep every shape exactly where it is (the straight level railway on its embankment with its posts, the pale stone portal and the steep green hill at the right, the far trees and mountains, the tall grass bending in the wind and the bare earth path in the foreground); change only the light and the sky, to the late golden evening of the reference: a violet-blue sky with long orange and rose clouds, the low sun out of the picture to the right, long warm golden light lying over the land, soft violet shadows. Nobody and no vehicle is in the picture."
+  },
+  "gma_wave16b": {
+   "kind": "strip",
+   "who": [
+    "grandma"
+   ],
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sta_bg",
+     "as": "the platform she stands on, at sunset: light her as this place is lit (the low golden sun far ahead of her beyond the track: a warm rim of light round her, her back in soft warm shade)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the grandmother, exactly as on her model sheet (the same proportions, the grey bun, the blue jacket with small white flowers, dark trousers, black cloth shoes), standing on a station platform, seen from behind in three-quarter back view (we see her back, her bun and her right cheek in lost profile), turned toward a train window above her to the upper right, waving goodbye with her RIGHT arm. ONE loop in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first. The acting is soft and alive, never stiff: her right arm is raised with the elbow bent, the open hand a little above her head, and the forearm and the loose hand swing from the elbow like a slow windscreen wiper: over to the right and back (drawings 1 to 8, a big wave), and once more, smaller (9 to 16). With the big wave she rises a little on her toes and leans toward the train; with the small one she sinks back onto her heels. Her head follows her hand a little. Her left arm hangs at her side, the hand closed round a folded handkerchief. Her feet stay in exactly the same place in every drawing. She has exactly two arms. All sixteen at exactly the same size."
+  },
+  "gma_rest16": {
+   "kind": "strip",
+   "who": [
+    "grandma"
+   ],
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "sta_bg",
+     "as": "the platform she stands on, at sunset: light her as this place is lit (the low golden sun far ahead of her beyond the track: a warm rim of light round her, her back in soft warm shade)"
+    }
+   ],
+   "prompt": "Sixteen full-body drawings of the grandmother, exactly as on her model sheet (the same proportions, the grey bun, the blue jacket with small white flowers, dark trousers, black cloth shoes), standing on a station platform, seen from behind in three-quarter back view (we see her back, her bun and her right cheek in lost profile), turned toward a train window above her to the upper right; the train has just pulled away to the right. ONE slow action in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 to 3: her right arm is still raised with the elbow bent, the open hand a little above her head, no longer waving; she is up on her toes, leaning after the train. 4 to 9: she sinks back onto her heels; the arm comes slowly down, the elbow first, the hand drifting in toward her chest. 10 to 13: her right hand comes to rest flat on her chest; her head turns a little to the right, following the train as it goes. 14 to 16: she stands quite still, her shoulders a little lower, the hand on her chest (nearly the same drawing three times: only a breath). Her left arm hangs at her side all the time, the hand closed round a folded handkerchief. Her feet stay in exactly the same place in every drawing. She has exactly two arms. All sixteen at exactly the same size."
+  },
+  "car_wave16b": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 16,
+   "rows": 2,
+   "anchor": "cell",
+   "refs": [
+    {
+     "id": "sta_bg",
+     "as": "the station at sunset where his train stands: light him as this place is lit (the low golden sun behind him and to the right: a warm rim on his hair and shoulders, his front in soft warm shade)"
+    }
+   ],
+   "prompt": "Sixteen drawings of the young man (exactly as on his model sheet: natural proportions, messy hair with its upright tuft, glasses, olive hoodie; no backpack) leaning out of an open train window, seen from outside the train, waving goodbye to someone on the platform below him to the LEFT. He is shown from the waist up: he leans out over the sill toward the left, his left forearm lying along the sill, and waves with his whole RIGHT arm, stretched up and out, the hand open. Natural proportions: the arm long, the hand smaller than his face. The bottom of every drawing is cut off perfectly straight and level at his waist (the window sill hides the rest). ONE loop of the wave in sixteen drawings for smooth hand-drawn animation, each only a small step on from the one before, the sixteenth leading back into the first: the arm swings from the shoulder in a wide arc over to one side and back to the other, his shoulders and head leaning with it. A big smile, his eyes a little wet, looking down to the left at her. His waist stays in the same place in every drawing. All sixteen at exactly the same size."
+  },
+  "road_country_calm": {
+   "kind": "key",
+   "edit": "road_country_eve",
+   "who": [],
+   "letterbox": false,
+   "prompt": "The same picture without any house and without the great tree: where the village and the tree stood, the far line of low dark-green trees and bamboo continues, even and quiet, all along the far edge of the paddies, under the same mountains and the same sky. Nobody and no building is in the picture. Everything else exactly as it is."
+  },
+  "seat_lean12": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 12,
+   "rows": 3,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "road_win_a",
+     "as": "how he sits in the carriage at the beginning of this action: keep this very view of him, his size and this light (warm evening light from the window ahead of him)"
+    }
+   ],
+   "prompt": "Twelve full-figure drawings of the young man (messy hair with its upright tuft, glasses, olive hoodie, blue jeans, white sneakers; no backpack) sitting on a train bench, seen from the side facing left exactly as in the reference; the bench, the window and the carriage are NOT drawn. ONE action in twelve drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 and 2: he sits upright, his back straight, both hands on his thighs, looking out to the left, tired and quiet. 3 to 5: he has seen something outside: his eyes widen, he sits up and leans forward from the hips. 6 to 9: his far arm stretches forward, low, nearly straight, and its open hand comes to lie flat against a pane of glass in front of him at the height of his chest (the glass is not drawn). 10 to 12: the palm stays flat on the glass at chest height; he leans a little closer, his face in profile above and behind his hand, looking out, his brows drawn, his shoulders sinking. In every drawing we see his head from the side, in clear profile (forehead, glasses, nose, mouth, chin): he never turns his head away from us, and his hand and arm never cross or touch his head or his face: there is always clear empty space between his face and his hand. He has exactly two arms. His seat, his thighs, his lower legs and his feet flat on the floor stay in exactly the same place in every drawing."
+  },
+  "tunnel_lean12": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 12,
+   "rows": 3,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "road_tun_a",
+     "as": "how he sits in the carriage in the tunnel at the beginning of this action: keep this very view of him, his size and this light (a dim warm lamp from above)"
+    }
+   ],
+   "prompt": "Twelve full-figure drawings of the young man (messy hair with its upright tuft, glasses, olive hoodie, blue jeans, white sneakers; no backpack) sitting on a train bench, seen from the side facing left exactly as in the reference, at night in a tunnel, lit warm and dim from above; the bench, the window and the carriage are NOT drawn. ONE action in twelve drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 to 3: he sits upright, both hands on his thighs, looking into a black window to the left, still, wistful. 4 to 8: he leans slowly forward from the hips; his far arm stretches forward, low, nearly straight, the palm opening. 9: the open hand lies flat against a pane of glass in front of him at the height of his chest (the glass is not drawn). 10 to 12: the palm stays flat on the glass; his head bows slowly, his eyes closing, his shoulders sinking. In every drawing we see his head from the side, in clear profile (forehead, glasses, nose, mouth, chin): he never turns his head away from us, and his hand and arm never cross or touch his head or his face: there is always clear empty space between his face and his hand. He has exactly two arms. His seat, his thighs, his lower legs and his feet flat on the floor stay in exactly the same place in every drawing."
+  },
+  "seat_touch12": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 12,
+   "rows": 3,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "road_win_a",
+     "as": "how he sits in the carriage at the beginning of this action: keep this very view of him, his size, his proportions and this light (warm evening light from the window ahead of him)"
+    }
+   ],
+   "prompt": "Twelve full-figure drawings of the young man (exactly as on his model sheet: natural proportions, messy hair with its upright tuft, glasses, olive hoodie, blue jeans, white sneakers; no backpack) sitting on a train bench, seen from the side facing left exactly as in the reference; the bench, the window and the carriage are NOT drawn. ONE quiet, natural action in twelve drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 and 2: he sits upright, both hands on his thighs, looking out to the left, tired and quiet. 3 to 5: he has seen something outside: his eyes widen and he leans a little forward from the hips. 6 to 9: his far hand rises from his thigh, the elbow staying bent and low, close to his body, the forearm coming nearly upright, until his fingers and palm rest lightly against a pane of glass in front of him (the glass is not drawn): the hand at the height of his nose, about one head's width in front of his face, with clear empty space between his face and his hand. 10 to 12: the hand stays on the glass; he leans a little closer, his eyes following something that falls behind, his brows drawn, his shoulders sinking. The gesture is gentle: he touches the glass, he does not push it; the arm is never stretched out straight. His arms have their natural length, exactly as on his model sheet, in every drawing. In every drawing we see his head from the side in clear profile (forehead, glasses, nose, mouth, chin): he never turns his head away from us, and his hand never crosses or touches his head or his face. He has exactly two arms. His seat, his thighs, his lower legs and his feet flat on the floor stay in exactly the same place in every drawing."
+  },
+  "tunnel_touch12": {
+   "kind": "strip",
+   "who": [
+    "student"
+   ],
+   "n": 12,
+   "rows": 3,
+   "anchor": "feet",
+   "refs": [
+    {
+     "id": "road_tun_a",
+     "as": "how he sits in the carriage in the tunnel at the beginning of this action: keep this very view of him, his size, his proportions and this light (a dim warm lamp from above)"
+    }
+   ],
+   "prompt": "Twelve full-figure drawings of the young man (exactly as on his model sheet: natural proportions, messy hair with its upright tuft, glasses, olive hoodie, blue jeans, white sneakers; no backpack) sitting on a train bench, seen from the side facing left exactly as in the reference, at night in a tunnel, lit warm and dim from above; the bench, the window and the carriage are NOT drawn. ONE quiet, natural action in twelve drawings for smooth hand-drawn animation, each only a small step on from the one before. 1 to 3: he sits upright, both hands on his thighs, looking into a black window to the left, still, wistful. 4 to 8: he leans a little forward from the hips; his far hand rises slowly from his thigh, the elbow staying bent and low, close to his body, the forearm coming nearly upright. 9: his fingers and palm rest lightly against a pane of glass in front of him (the glass is not drawn): the hand at the height of his nose, about one head's width in front of his face, with clear empty space between his face and his hand. 10 to 12: the hand stays on the glass; his head bows slowly, his eyes closing, his shoulders sinking. The gesture is gentle: he touches the glass, he does not push it; the arm is never stretched out straight. His arms have their natural length, exactly as on his model sheet, in every drawing. In every drawing we see his head from the side in clear profile (forehead, glasses, nose, mouth, chin): he never turns his head away from us, and his hand never crosses or touches his head or his face. He has exactly two arms. His seat, his thighs, his lower legs and his feet flat on the floor stay in exactly the same place in every drawing."
+  }
+ }
+}

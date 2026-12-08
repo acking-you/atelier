@@ -1,0 +1,106 @@
+{
+ "assets": {
+  "rank_bg": {
+   "kind": "plate",
+   "refs": [
+    {
+     "id": "sch_study_a",
+     "as": "the same county-town senior high school, as this film painted its classroom: keep this manner exactly (this film's impressionist oil: visible loaded brush strokes, no outlines), these walls with their green dado, this light's colours"
+    }
+   ],
+   "prompt": "A corridor wall inside the same school at dusk, after everyone has gone home, seen straight on. The whole wall, from a low green dado up to near the ceiling and from the left third of the picture to its right edge, is covered by the school's examination ranking: seven tall sheets of red paper pasted side by side, each sheet filled from top to bottom with dozens and dozens of short horizontal rows of small dark brush marks (names and numbers far too small to read: only marks, no legible writing anywhere), a gold band across the top of each sheet. The sheets are a little curled at their corners; the lowest rows are at the height of a boy's waist, the highest far above his reach. At the far left a tall corridor window lets in the last orange light of the sunset, which falls in a long warm slant across the wall and the polished terrazzo floor; the rest of the corridor is in cool blue-violet evening shadow; one fluorescent tube above is not yet lit. Empty: no people. The floor's far edge, where it meets the wall, lies at 84% of the height. Scale: a schoolboy standing before the wall with his feet at 90% of the height would be about 52% of the picture's height tall, the sheets rising well above his head."
+  },
+  "rank_him16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "prompt": "Sixteen full-figure drawings of the boy at seventeen (exactly as on his model sheet: blue-and-white school tracksuit, thin black rectangular glasses, his hair with its upright tuft; a dark blue school bag hanging from his right shoulder), seen from BEHIND, standing alone in front of a wall on which the examination ranking is posted, far taller than he is (the wall is NOT drawn). He looks for his own name, finds it, and it is not where he hoped. One continuous, quiet piece of acting in sixteen even moments, eight in the upper row and eight in the lower, all at the same size, each standing on its row's ground line; his feet do not move after the third drawing. Upper row: (1) he arrives: the last half step, his head already tipped back, looking up; (2) standing, both feet down, looking up at the top of the wall; (3) standing still, his head tipped back; (4) his right hand comes up, the forefinger out; (5) the hand high, above his head and a little to the right, the finger on the wall at the top of a list; (6) the finger moving down the list, the arm coming down, his head following it down; (7) further down, the hand at the height of his head; (8) further down, at the height of his shoulder. Lower row: (9) further down, at the height of his chest; his head now bowed to look; (10) the finger stops, at the height of his waist: there is his name; he is quite still; (11) the same, held; his shoulders sink a little; (12) his hand flattens against the wall there, the fingers spread; (13) his head sinks until his forehead almost rests against the wall above his hand; (14) the same, held; the hand slowly closing into a fist against the wall; (15) he lifts his head again and straightens; the fist comes away from the wall; (16) standing upright, his arm at his side, his fist closed, his head lifted, looking at the top of the list again. Each drawing differs from the one before by one small, even step: no jump, no drawing twice. Seen squarely from behind in every drawing: we never see his face; the bag stays on his right shoulder. Natural proportions exactly as on his model sheet (not a big-headed cartoon); the arm natural, never stiff; exactly two arms and two legs; hands drawn simply but correctly, in plain skin colour. Lit by soft, even light from the left; plain colours, no rim light, no cast shadows."
+  },
+  "seat_window16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "student"
+   ],
+   "refs": [
+    {
+     "id": "road_win_a",
+     "as": "the carriage he sits in and how large he is in it: he sits on the right-hand bench beside the big window; keep his size, his clothes and this warm evening light. In the new drawings he is seen from a little further behind, and he turns toward the window"
+    },
+    {
+     "id": "seat_touch12",
+     "as": "an earlier sheet of this moment, drawn from the side: keep his look and his size; but the new sheet is seen from behind his right shoulder, and his hand truly goes to the window beside him"
+    }
+   ],
+   "prompt": "Sixteen full-figure drawings of the young man (exactly as on his model sheet: natural proportions, messy hair with its upright tuft, glasses, olive hoodie, blue jeans, white sneakers; no backpack) sitting on a train bench at the window, seen from BEHIND and a little to his right (a three-quarter back view): we see his back, his right shoulder, the back of his head and, when he turns it, his face in profile toward the LEFT of the picture, where the window is. The bench, the window and the carriage are NOT drawn. The train is taking him away from home; outside the window he sees the child he once was, running along beside the train, and falling behind. One continuous, quiet piece of acting in sixteen even moments, eight in the upper row and eight in the lower, all at the same size; his seat, his thighs, his lower legs and his feet flat on the floor stay in exactly the same place in every drawing. Upper row: (1) he sits slumped a little, both hands in his lap, his head turned to the left, looking out, tired and quiet; (2) the same; a slow breath; (3) he has seen something outside: his head lifts, his back straightens; (4) he leans toward the window, to the left, from the hips; (5) leaning further; his LEFT hand (the one nearer the window) leaves his lap; (6) the left hand rising toward the window, the elbow bent; (7) the hand almost at the glass, at the height of his shoulder; (8) his palm and fingers laid flat against the glass, out to the left of him at the height of his face, the arm bent and relaxed. Lower row: (9) he leans closer still, his forehead near the glass, beside his hand; (10) the same, held; his eyes follow something that is falling behind: his head turns a little further to the left and back, along the glass; (11) his head turned further back still, following; his hand slides a little along the glass the same way; (12) the same, held, as far as he can follow; (13) what he followed is gone: his head stops; his fingers slowly curl against the glass; (14) his hand slides down the glass and comes away; (15) his hand back in his lap; he sits looking at the window, his head a little bowed; (16) the same; his shoulders sunk, quite still. Each drawing differs from the one before by one small, even step: no jump, no drawing twice. The gesture is gentle: he touches the glass, he does not push it; the arm is never stretched out stiff. His arms have their natural length; exactly two arms; hands drawn simply but correctly, in plain skin colour. Lit warmly from the left, from the window; plain colours, no rim light, no cast shadows."
+  },
+  "sch_study_alone": {
+   "kind": "key",
+   "edit": "sch_study_a",
+   "who": [
+    "teen_g"
+   ],
+   "prompt": "The same picture, hours later the same night: everyone has gone home except him. Every other student is gone: their chairs stand empty, pushed in a little, and their desks still carry the tall piles of books, an open exercise book and a pen here and there. Only the boy with the upright tuft of hair, right of the middle in the nearest row, still sits exactly where and as he sat, bent over his desk, writing. The tube lights at the back of the room are switched off, so that the far end of the room is dimmer and bluer; the tube over him is still lit. The clock on the wall shows half past eleven. The windows on the left are black night, the moon a little lower; nothing and nobody is at the windows. Everything else (the room, the blackboard, the notices, the floor, the view and the manner of painting) exactly as it is."
+  },
+  "sch_study_a_nohim": {
+   "kind": "key",
+   "edit": "sch_study_a",
+   "who": [],
+   "prompt": "Exactly the same picture. Only this changes: the boy with the upright tuft of hair who sits right of the middle in the nearest row is gone, and so is his chair: where they were we see what was behind them: his desk from its near side (its legs, its shelf, on its top his open exercise book and his pile of books), the floor, the row in front. Nobody and nothing else changes: every other person, desk, chair, book, light and shadow exactly where it is, the same view and the same manner of painting."
+  },
+  "sch_study_alone_nohim": {
+   "kind": "key",
+   "edit": "sch_study_alone",
+   "who": [],
+   "prompt": "Exactly the same picture: the empty classroom late at night, one tube lit. Only this changes: the boy with the upright tuft of hair who sits right of the middle in the nearest row is gone, and so is his chair: where they were we see what was behind them: his desk from its near side (its legs, its shelf, on its top his open exercise book and his pile of books), the floor, the row in front. Nobody and nothing else changes: every desk, chair, book, light and shadow exactly where it is, the same view and the same manner of painting. The room is now quite empty of people."
+  },
+  "sch_hall_nohim": {
+   "kind": "key",
+   "edit": "sch_hall_b",
+   "who": [],
+   "prompt": "Exactly the same picture. Only this changes: the boy with the upright tuft of hair who sits in the middle of the nearest row is gone, and so is his chair: where they were we see what was behind them: his desk from its near side (its legs, its shelf, on its top his examination paper and a pen), the floor, the row in front. Nobody and nothing else changes: every other person, desk, chair, book, light and shadow exactly where it is, the same view and the same manner of painting."
+  },
+  "night_asks12": {
+   "kind": "strip",
+   "n": 12,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "sch_study_alone",
+     "as": "the classroom at night in which he sits (the one boy in the picture): draw him exactly as he sits there: this view of him from behind, his school tracksuit jacket and trousers, his chair, his size against the chair, this cool light from the tube above him"
+    }
+   ],
+   "prompt": "Twelve drawings of the boy at seventeen (blue-and-white school tracksuit jacket and trousers, white trainers, his hair with its upright tuft, glasses) sitting on a wooden school chair with a metal frame, seen from BEHIND exactly as in the reference: the chair's back is toward us, in front of his lower back. The chair IS drawn, complete, in every drawing; the desk in front of him, the books and the room are NOT drawn (his forearms rest in the air where the desk top is). One continuous, quiet piece of acting in twelve even moments, six in the upper row and six in the lower, all at the same size; the chair, his seat, his legs and his feet stay in exactly the same place in every drawing. (1) bent over the desk, writing, his right hand with the pen forward on the desk, his left forearm lying on it, his head down; (2) the same, the writing hand a little further along its line; (3) he has stopped: the pen lifted a finger's breadth, his head still down; (4) he begins to straighten his back, his head coming up; (5) sitting upright, the pen laid down, both forearms resting forward on the desk, his head level, looking straight ahead; (6) his head beginning to tip back; (7) his head tipped well back: he is looking up, high above what is in front of him, as someone looks up to ask something of the sky; the crown of his hair with its tuft leans toward us; (8) the same, held, his shoulders lifted a little with a breath; (9) his head coming down again; (10) sitting upright, his head level, looking at his page; his hand taking up the pen; (11) bending forward again; (12) bent over the desk, writing: exactly as in the first drawing. Each drawing differs from the one before by one small, even step: no jump. Seen squarely from behind in every drawing: we never see his face. Natural proportions exactly as on his model sheet; exactly two arms and two legs. Plain colours, no rim light, no cast shadows."
+  },
+  "hall_asks12": {
+   "kind": "strip",
+   "n": 12,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "teen_g"
+   ],
+   "refs": [
+    {
+     "id": "sch_hall_b",
+     "as": "the examination hall in which he sits, in the middle of the nearest row (the boy with the upright tuft): draw him exactly as he sits there: this view of him from behind, his white short-sleeved summer school shirt with the blue collar and his blue trousers, his chair, his size against the chair, this warm afternoon sunlight from the left"
+    },
+    {
+     "id": "night_asks12",
+     "as": "the same acting, drawn for another scene in his winter tracksuit: the same twelve moments in the same order, at the same size"
+    }
+   ],
+   "prompt": "Twelve drawings of the boy at seventeen (white short-sleeved summer school shirt with a blue collar, blue school trousers with a white stripe, white trainers, his hair with its upright tuft, glasses) sitting on a wooden school chair with a metal frame, seen from BEHIND exactly as in the reference: the chair's back is toward us, in front of his lower back. The chair IS drawn, complete, in every drawing; the desk in front of him, the paper and the room are NOT drawn (his forearms rest in the air where the desk top is). One continuous, quiet piece of acting in twelve even moments, six in the upper row and six in the lower, all at the same size; the chair, his seat, his legs and his feet stay in exactly the same place in every drawing. (1) bent over the desk, writing, his right hand with the pen forward on the desk, his left forearm lying on it, his head down; (2) the same, the writing hand a little further along its line; (3) he has stopped: the pen lifted a finger's breadth, his head still down; (4) he begins to straighten his back, his head coming up; (5) sitting upright, the pen laid down, both forearms resting forward on the desk, his head level, looking straight ahead; (6) his head beginning to tip back; (7) his head tipped well back: he is looking up, high above what is in front of him, as someone looks up to ask something of the sky; the crown of his hair with its tuft leans toward us; (8) the same, held, his shoulders lifted a little with a breath; (9) his head coming down again; (10) sitting upright, his head level, looking at his page; his hand taking up the pen; (11) bending forward again; (12) bent over the desk, writing: exactly as in the first drawing. Each drawing differs from the one before by one small, even step: no jump. Seen squarely from behind in every drawing: we never see his face. Natural proportions exactly as on his model sheet; exactly two arms and two legs. Plain colours, no rim light, no cast shadows."
+  }
+ }
+}

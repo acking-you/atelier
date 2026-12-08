@@ -1,0 +1,40 @@
+{
+ "assets": {
+  "boy_turn": {
+   "kind": "strip",
+   "n": 8,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "boy_bye",
+     "as": "this same boy, drawn for the same shot: keep his design, his colours, his proportions and his size exactly (bare-headed, no straw hat). The new sheet is the turn of its third to sixth drawings (from seen from behind to facing us), drawn in eight even moments instead of four"
+    }
+   ],
+   "prompt": "Eight drawings of the boy (eight years old, bare-headed: his untidy dark-brown hair, no hat; yellow T-shirt, dark navy shorts, brown sandals), who has run far down a field path and stopped with his back to us, turning round on the spot to face us, one moment after another, evenly spaced, so that played quickly in order they make one smooth turn; rows of four, reading order. (1) Seen squarely from behind, standing still, feet a little apart, arms hanging relaxed at his sides, exactly as the reference's third drawing. (2) The same body, unchanged, still squarely from behind; only his head has begun to turn toward the right of the picture: we just see the edge of his right ear and a sliver of cheek. (3) His head now in profile, facing the right of the picture, looking back over his right shoulder; his shoulders have begun to follow a little; hips and feet still as in drawing 2. (4) His body turned about a third of the way round toward the right of the picture (seen three-quarters from behind), his head in profile or a little beyond, looking toward us; his right foot lifting and stepping round to the right, weight on the left foot. (5) His whole body in side view facing the right of the picture, the right foot set down, the left foot on its toes ready to follow; his head already turned further toward us, three-quarters, both eyes showing. (6) His body three-quarters toward us, his left foot swinging round and coming down; his face toward us, a small smile beginning. (7) Almost squarely facing us, both feet settling on the ground, arms relaxed at his sides, a gentle smile. (8) Facing us squarely, standing still, feet a little apart, arms at his sides, a warm small smile, his eyes looking at us, exactly as the reference's sixth drawing. The head always leads and the body follows; each drawing is turned a little further than the one before, never back, and no two drawings are alike. Each step is a real step: one foot lifts and is set down while the other carries his weight; he never slides round on both feet. All eight at exactly the same size and height as the reference drawings, each standing on its row's ground line. Natural proportions exactly as in the reference (not a big-headed cartoon); the same hair shape, shirt, shorts and sandals in every drawing; a simple appealing face with two eyes and a small mouth in drawings 5 to 8; hands and feet drawn simply but correctly; no hand or arm ever crosses or touches his head; exactly two arms and two legs. Lit by soft, even daylight from the upper left; plain colours, no cast shadows."
+  },
+  "boy_wave16": {
+   "kind": "strip",
+   "n": 16,
+   "rows": 2,
+   "anchor": "feet",
+   "who": [
+    "boy"
+   ],
+   "refs": [
+    {
+     "id": "boy_turn",
+     "as": "this same boy, drawn for the same shot: the first drawing of the new sheet is exactly the last drawing of this one (facing us, standing, arms at his sides, a warm small smile); keep his design, his colours, his proportions and his size exactly in every drawing"
+    },
+    {
+     "id": "boy_bye",
+     "as": "the same boy waving, drawn earlier (its eighth drawing): the wave of the new sheet ends in a pose like that one, the arm up high and out, well clear of his head"
+    }
+   ],
+   "prompt": "Sixteen drawings of the boy (eight years old, bare-headed: his untidy dark-brown hair; yellow T-shirt, dark navy shorts, brown sandals), seen from the front, standing in one place and waving goodbye with his whole arm: one continuous movement in sixteen even moments, eight in the upper row and eight in the lower, all at the same size, each standing on its row's ground line. Upper row: (1) facing us, standing, both arms at his sides, a warm small smile, looking at us; (2) his right arm (on OUR LEFT) just leaving his side, the smile a little wider; (3) the arm out low to his side; (4) the arm at the height of his waist, out to the side, the hand opening; (5) the arm at the height of his shoulder, straight out to the side, the hand open, his mouth opening in a smile; (6) the arm above his shoulder, going up, he rises a little on his toes; (7) the arm up high and out to the side, well clear of his head, the hand open wide, he is laughing; (8) the top of the wave: the arm up high, out to the side, the hand tipped outward. Lower row, the wave itself, the arm swinging from the shoulder with the forearm following: (9) the arm swinging in toward his head, but never near it: the hand stays a hand's width out from his hair; (10) the forearm leaning a little further in, the hand still clear of his head; (11) the arm swinging out again; (12) out to the side, a little lower than the top; (13) swinging in again, a smaller swing; (14) swinging out; (15) the arm up high and out to the side, the hand open wide; (16) the same as fifteen, held: the arm up high and out, he is laughing, his eyes on us. Each drawing differs from the one before by one small, even step of the arm: no jump, no drawing twice. His feet do not leave their place (from the sixth drawing he is up on his toes a little, and stays so), his body leans a little away from the raised arm, his other arm hangs at his side a little out for balance: his body, head and face change only slowly and a little from drawing to drawing (the smile growing into a laugh), never suddenly. No hand or arm ever crosses or touches the head; exactly two arms and two legs; hands drawn simply but correctly, five fingers. Natural proportions exactly as in the references, not a big-headed cartoon. Lit by soft, even daylight from the upper left; plain colours, no cast shadows."
+  }
+ }
+}
