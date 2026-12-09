@@ -260,6 +260,10 @@ SHOTS = [
         ("sch_arrive_a", (72.3, "sch_arrive_b", 0.7)),
         cam=((0.47, 0.5, 0.94), (0.52, 0.5, 1.0)),
         enter=0.7,
+        # (one piece: taken apart by depth, the bus was a card that lost the lower part of its
+        # dark tyres to the dark ground under them, as the bus at the roadside had; the owner,
+        # 2026-12-09: its tyres are still not whole)
+        flat=True,
     ),
     Tab(
         74.19,

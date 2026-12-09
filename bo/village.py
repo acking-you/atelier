@@ -646,10 +646,15 @@ ROAD_Y = 0.800
 # ground they stand on, and its wheels ended in a ragged flat edge (the owner, 2026-12-08: the
 # tyres' lower halves are torn away)
 ROAD_WHEELS = ((0.686, 0.710, 0.0281, 0.0499), (0.869, 0.707, 0.0281, 0.0499))
+# the grandmother in the gateway, from her waist down: by depth alone the house's card took her
+# head and her jacket and left her trousers and her shoes in the ground behind it, which moves
+# otherwise as the camera goes along: her legs slid out from under her and the card's lower
+# edge lay over them (the owner, 2026-12-10: her legs are hidden)
+GATE_LEGS = ((0.192, 0.667, 0.0140, 0.024), (0.1936, 0.693, 0.0135, 0.0085))  # trousers, shoes
 
 
 def road_space() -> Space:
-    return kept("road", _road_space, 6)
+    return kept("road", _road_space, 8)
 
 
 def _road_space() -> Space:
@@ -657,7 +662,7 @@ def _road_space() -> Space:
         "vil_l_m",
         (
             Cut("pole", (0.42, 0.0, 0.56, 1.0), lift=0.2),
-            Cut("house", (0.0, 0.0, 0.365, 0.73), lift=0.03, hide=()),
+            Cut("house", (0.0, 0.0, 0.365, 0.73), lift=0.03, hide=(), plus=GATE_LEGS),
             Cut("post", (0.365, 0.24, 0.425, 0.70), lift=0.025, hide=()),
             Cut("post2", (0.89, 0.27, 0.96, 0.72), lift=0.025, hide=()),
             Cut("bus", (0.6, 0.36, 0.95, 0.78), lift=0.04, hide=(), plus=ROAD_WHEELS),

@@ -66,7 +66,7 @@ END = 337.49
 DROP: set = set()
 ONLY = {  # the one state a shot shows (states that are laid in, a train, a light, stay)
     "shoulders": 0,
-    "station": 1, "bunks": 1, "eyetest": 1, "dorm": 0, "study": 0, "hoops": 0, "hall": 0,
+    "station": 1, "bunks": 1, "eyetest": 1, "dorm": 0, "study": 0, "hoops": 0,
     "face": 0, "bell": 1, "fling": 1, "station2": 0, "trainwin": 0, "tunnel": 0,
 }  # fmt: skip
 

@@ -88,6 +88,56 @@ def played(c, name: str, table, t: float, dx: float = 0.0, dy: float = 0.0) -> N
     c.restore()
 
 
+def acted(place, act: str, d: int, big: float = 1.0):
+    """A place's study with drawing d of an action laid where it was painted, as a motif: for a
+    figure who is to be painted with the place, by the place's own brush, and not apart (a boy
+    among thirty others at their desks: painted apart, with a finer brush and in a strip's
+    plain colours, he was a cut-out among them). place() is the study without him; act a
+    cutout's or a `changed` asset's drawings, kept `big` times as large as the picture."""
+
+    def make() -> np.ndarray:
+        out = np.asarray(place(), np.float32)
+        meta = json.loads((SPRITES / f"{act}.json").read_text())
+        f = meta["frames"][d]
+        sheet = Image.open(SPRITES / f"{act}.png").convert("RGBA")
+        cell = sheet.crop((f["x"], f["y"], f["x"] + f["w"], f["y"] + f["h"]))
+        if big != 1.0:
+            cell = cell.resize((round(f["w"] / big), round(f["h"] / big)), Image.LANCZOS)
+        c = np.asarray(cell, np.float32)
+        x0, y0 = round(-f["ax"] / big), round(-f["ay"] / big)
+        h, w = c.shape[:2]
+        a = c[..., 3:] / 255.0
+        out[y0 : y0 + h, x0 : x0 + w] = out[y0 : y0 + h, x0 : x0 + w] * (1 - a) + c[..., :3] * a
+        return np.clip(out + 0.5, 0, 255).astype(np.uint8)
+
+    make.__qualname__ = f"acted.{act}.{d}"
+    make.rev = _stamp(SPRITES / f"{act}.png")
+    return make
+
+
+@cache
+def _fine(make, box: tuple, k: float) -> tuple:
+    """The small dark marks of a face (dabs._features: eyes, brows, a mouth, the rims of
+    glasses) in a box of a motif, as an image k times the motif's size, and where it lies."""
+    x0, y0, x1, y1 = box
+    m = np.asarray(make(), np.float32)[y0:y1, x0:x1] / 255.0
+    size = (round((x1 - x0) * k), round((y1 - y0) * k))
+    big = cv2.resize(m, size, interpolation=cv2.INTER_CUBIC)
+    cell = np.dstack([np.clip(big, 0, 1), np.ones(big.shape[:2], np.float32)])
+    fine = dabs._features(cell, 2.6 * (y1 - y0) * k)
+    rgba = (np.clip(fine, 0, 1) * 255 + 0.5).astype(np.uint8)
+    return dabs.rgba_image(rgba[..., :3], rgba[..., 3]), x0 * k, y0 * k
+
+
+def finished(c, make, box: tuple, k: float, alpha: float = 0.85) -> None:
+    """A face of a canvas finished as a painter finishes one, with a fine brush: the small dark
+    marks of the face in `box` (px of the motif `make` builds) laid over the paint; k canvas
+    px a motif px. For the one figure of a painted crowd whose eyes must be read."""
+    img, x, y = _fine(make, tuple(box), float(k))
+    c.drawImage(img, x, y, skia.SamplingOptions(skia.FilterMode.kLinear),
+                skia.Paint(Alphaf=alpha))  # fmt: skip
+
+
 def outline(points, k: float = K) -> skia.Path:
     path = skia.Path()
     path.addPoly([skia.Point(x * k, y * k) for x, y in points], True)

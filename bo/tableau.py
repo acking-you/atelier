@@ -337,6 +337,7 @@ class Tab:
     only: int | None = None  # the one state the shot shows (a figure is in one pose a shot)
     drift: float | None = None  # how deep the shadows of clouds are that pass (None: by the
     #                             scene: outdoors by day, some; else none)
+    exact: bool = False  # the states are one picture to the px but for what changed (paint.chain)
 
     def __post_init__(self):
         first, *rest = self.poses
@@ -352,7 +353,9 @@ class Tab:
             files[0] = self.src
         if self.also is not None:
             self.also()
-        return chain(self.name, files, strokes=self.strokes, seed=self.seed, **how)
+        return chain(
+            self.name, files, strokes=self.strokes, seed=self.seed, exact=self.exact, **how
+        )
 
     def size(self) -> tuple[int, int]:
         h, w = self.states()[0].canvas.shape[:2]

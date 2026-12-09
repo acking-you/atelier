@@ -18,13 +18,14 @@ from functools import cache
 import cv2
 import numpy as np
 import skia
+from PIL import Image
 from scipy import ndimage
 
 from mv.engine.palette import to_oklab
 
 from . import air, dabs
 from .dabs import CACHE
-from .stage import CUBIC, TALL, WIDE, clamp, drawn, ease, glow, motif, seg, written
+from .stage import CUBIC, MOTIFS, TALL, WIDE, clamp, drawn, ease, glow, motif, seg, written
 from .tableau import Tab
 
 F = WIDE / 1920.0
@@ -186,14 +187,34 @@ def _fair_ready() -> None:
 
 # ---- 191.40: the library (LRC 44) -------------------------------------------------------------
 # The library empties around him in four states laid in one after another (version 8's
-# studies); he is the same in all four (his place is taken from the first), and so he is never
-# painted again. The clock's hands are ours: they race from ten to nearly midnight.
+# studies); he is the same in all four: he is taken from the first, and so he is never painted
+# again. The clock's hands are ours: they race from ten to nearly midnight.
+# How he is taken. The four studies are four pictures: in each he sits a little elsewhere and
+# a little larger. He used to be an outline drawn round him by hand, and all inside it came
+# from the first study: with him came a piece of the girl's sleeve at his left, of the other
+# girl's at his right, a lit lamp, and a paler ground all round his hair that stood in the
+# darker room like a patch cut out (the owner, 2026-12-09: his hair is cut out wrongly). Now
+# his head and shoulders are his own shape and nothing else (the study's matte, bx/matte.py,
+# parted from his neighbours where they touch him), the study he is laid on has its own
+# figure of him taken out first (filled from what is beside it, row by row), and only below
+# his shoulders, where nobody else is, does the first study's desk come with him (his book,
+# his bottle), inside the old outline.
 LIB = ("cam_l1_a", "cam_l2_a", "cam_l3_a", "cam_l4_a")
 HIM = [
     (405, 520), (470, 505), (560, 515), (590, 560), (600, 640), (650, 680), (690, 720),
     (700, 760), (740, 760), (745, 885), (330, 900), (290, 790), (300, 720), (350, 680),
     (395, 640), (400, 560),
 ]  # fmt: skip
+SHOULDERS = 715.0  # below this height (study px, 1920 wide) the desk before him comes with him
+# his neighbours of the first study, who touch him (px of the study as codex made it, 1672
+# wide): what the matte holds inside these outlines is theirs
+OTHERS = (
+    ((230, 430), (356, 430), (356, 545), (350, 594), (230, 597)),
+    ((512, 430), (512, 575), (522, 606), (540, 618), (560, 640), (574, 655), (760, 655),
+     (760, 430)),
+)  # fmt: skip
+LAMP = 280.0  # left of this (study px, 1920 wide) is the lamp on his desk: the room's, not his
+MATTES = MOTIFS.parent / "mattes"
 CLOCK = (958.5, 132.5, 83.0)  # the clock's middle on the library's studies, and its radius
 
 
@@ -210,20 +231,52 @@ def _clean_clock(m: np.ndarray) -> np.ndarray:
     return cv2.inpaint(m, hands.astype(np.uint8) * 255, 6, cv2.INPAINT_TELEA)
 
 
+def _figure(i: int, shape: tuple) -> np.ndarray:
+    """He in study i, his own shape (bool): of the study's matte, the piece his face is in."""
+    h, w = shape
+    k = w / 1920.0
+    a = np.asarray(Image.open(MATTES / f"{LIB[i]}.png").resize((w, h), Image.BILINEAR)) > 127
+    a[:, : round(LAMP * k)] = False
+    if i == 0:  # (he has neighbours only in the first)
+        theirs = np.zeros((h, w), np.uint8)
+        for shape in OTHERS:
+            cv2.fillPoly(theirs, [np.round(np.array(shape) * w / 1672.0).astype(np.int32)], 1)
+        a &= theirs == 0
+    lab, _n = ndimage.label(a)
+    box = lab[round(500 * k) : round(760 * k), round(430 * k) : round(690 * k)]
+    return lab == np.bincount(box[box > 0]).argmax()
+
+
+@cache
+def _him() -> tuple:
+    """He as the first study has him: the study, and how much of each place is his."""
+    first = motif(LIB[0])
+    h, w = first.shape[:2]
+    k = w / 1920.0
+    own = ndimage.binary_dilation(_figure(0, (h, w)), iterations=1).astype(np.float32)
+    desk = np.zeros((h, w), np.uint8)
+    cv2.fillPoly(desk, [np.round(np.array(HIM) * k).astype(np.int32)], 1)
+    desk[: round(SHOULDERS * k)] = 0
+    a = np.maximum(cv2.GaussianBlur(own, (0, 0), 1.2 * k),
+                   cv2.GaussianBlur(desk.astype(np.float32), (0, 0), 3.0 * k))  # fmt: skip
+    return first, a[..., None]
+
+
 def _lib(i: int):
     def lib() -> np.ndarray:
         m = motif(LIB[i]).copy()
         if i:
-            first = motif(LIB[0])
-            k = m.shape[1] / 1920.0
-            mask = np.zeros(m.shape[:2], np.uint8)
-            cv2.fillPoly(mask, [np.round(np.array(HIM) * k).astype(np.int32)], 255)
-            a = cv2.GaussianBlur(mask.astype(np.float32) / 255, (0, 0), 3.0 * k)[..., None]
+            first, a = _him()
+            # the study's own figure of him gives way to the room round it, all of it (filled
+            # only where ours would not cover it, the filling began at that figure's own hair
+            # and left a brown haze beside ours), and ours is laid there
+            theirs = ndimage.binary_dilation(_figure(i, m.shape[:2]), iterations=9)
+            m = cv2.inpaint(m, theirs.astype(np.uint8) * 255, 6, cv2.INPAINT_TELEA)
             m = (m * (1 - a) + first * a).astype(np.uint8)
         return _clean_clock(m)
 
     lib.__qualname__ = f"lib_{i}"
-    lib.rev = 1
+    lib.rev = 4
     return lib
 
 

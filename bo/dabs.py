@@ -642,6 +642,78 @@ class Rig:
         c.restore()
 
 
+class Bend:
+    """ONE drawing of a strip, still, of which parts turn about their joints without being cut
+    out of it: the drawing is bent. What lies well inside a part's outline turns with it whole,
+    what lies well outside stays, and across the outline the one goes over into the other, so
+    that nothing tears: a head of loose hair that goes back as he laughs (cut out along an
+    outline, as Rig cuts, the hair the outline left on the shoulders stood still and the head
+    came away from it; the owner, 2026-12-10: the heads look torn). parts: [(shape, joint)],
+    in the drawing's own px; an outline may run freely over the bare ground round the figure,
+    and where it crosses the figure (a neck) it is the hinge. soft: how broad the going over
+    is, px of the drawing."""
+
+    GRID = 10.0  # px of the drawing between the mesh's knots
+
+    def __init__(self, name, i, parts, up: int = 1, fine: bool = False, detail: int = 3,
+                 stand: float | None = None, soft: float = 9.0):  # fmt: skip
+        st = soft_strip(name, up, fine, stand)
+        f = json.loads((STRIPS / f"{name}.json").read_text())["frames"][i]
+        ox, oy = st.anchor[0] - f["ax"] * up, st.anchor[1] - f["ay"] * up
+        img = st.poses[detail][i]
+        h, w = img.height(), img.width()
+        # the mesh covers the drawing's own cell and a margin round it (a head that turns
+        # leaves its place a little)
+        x0, y0 = ox - 3 * self.GRID * up, oy - 3 * self.GRID * up
+        nx = int((f["w"] * up + 6 * self.GRID * up) // (self.GRID * up)) + 2
+        ny = int((f["h"] * up + 6 * self.GRID * up) // (self.GRID * up)) + 2
+        step = self.GRID * up
+        gx, gy = np.meshgrid(x0 + np.arange(nx) * step, y0 + np.arange(ny) * step)
+        self.at = np.stack([gx.ravel(), gy.ravel()], 1).astype(np.float32)
+        quad = np.arange((ny - 1) * nx).reshape(ny - 1, nx)[:, :-1].ravel()
+        self.tris = np.stack(
+            [quad, quad + 1, quad + nx, quad + 1, quad + nx + 1, quad + nx], 1
+        ).ravel().tolist()  # fmt: skip
+        self.texs = [skia.Point(float(px), float(py)) for px, py in self.at]
+        self.weights, self.joints = [], []
+        for shape, joint in parts:
+            m = Image.new("L", (w, h), 0)
+            pts = [(round(px * up + ox), round(py * up + oy)) for px, py in shape]
+            ImageDraw.Draw(m).polygon(pts, fill=255)
+            m = ndimage.gaussian_filter(np.asarray(m, np.float32) / 255, soft * up)
+            ix = np.clip(np.round(self.at[:, 0]).astype(int), 0, w - 1)
+            iy = np.clip(np.round(self.at[:, 1]).astype(int), 0, h - 1)
+            inside = (self.at[:, 0] >= 0) & (self.at[:, 0] < w) & (self.at[:, 1] >= 0)
+            inside &= self.at[:, 1] < h
+            self.weights.append(np.where(inside, m[iy, ix], 0.0).astype(np.float32)[:, None])
+            self.joints.append(np.array([joint[0] * up + ox, joint[1] * up + oy], np.float32))
+        self.shader = img.makeShader(skia.TileMode.kDecal, skia.TileMode.kDecal, CUBIC)
+        self.anchor, self.up = st.anchor, up
+
+    def draw(self, c: skia.Canvas, x: float, y: float, k: float, turns, **how) -> None:
+        """The drawing with its mark at (x, y), a px of it (as drawn) k canvas px; each part
+        turned so many degrees about its joint."""
+        to = self.at.copy()
+        for wgt, joint, deg in zip(self.weights, self.joints, turns):
+            a = math.radians(deg)
+            rot = np.array([[math.cos(a), math.sin(a)], [-math.sin(a), math.cos(a)]], np.float32)
+            to += wgt * ((self.at - joint) @ rot + joint - self.at)
+        p = skia.Paint(AntiAlias=True, Alphaf=how.get("alpha", 1.0), Shader=self.shader)
+        mesh = skia.Vertices(
+            skia.Vertices.kTriangles_VertexMode,
+            [skia.Point(float(px), float(py)) for px, py in to],
+            self.texs,
+            None,
+            self.tris,
+        )
+        c.save()
+        c.translate(x, y)
+        c.scale(k / self.up, k / self.up)
+        c.translate(-self.anchor[0], -self.anchor[1])
+        c.drawVertices(mesh, p, skia.BlendMode.kDst)
+        c.restore()
+
+
 @cache
 def soft_strip(name: str, up: int = 1, fine: bool = False, stand: float | None = None) -> Strip:
     """A strip painted without its ink lines: for figures that are drawn large (and, with up,

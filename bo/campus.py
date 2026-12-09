@@ -249,21 +249,26 @@ def _meet_ready() -> None:
 # Their first dinner together, that evening, in the canteen (added between the room and the drill,
 # the owner, 2026-12-05): codex's picture of the moment (canteen_key), the canteen without them
 # (canteen_bg, our words on its sign) and the three cut from the picture (canteen_cut). They laugh
-# on the beat: each head goes back on the beats of his bursts of laughter (dabs.Rig, a head about
-# its neck; the small one's on the hand under his chin); the tall one, telling the story, lifts
-# his open hand on the beat; steam rises from the soup and from the serving windows.
-CANTEEN = (  # drawing of canteen_cut; its pieces (shape, joint, parent) in its own px; laughing
-    (0, [([(219, 42), (294, 2), (394, 7), (474, 52), (504, 112), (499, 182), (474, 222), (434, 237),
-           (394, 237), (324, 232), (254, 222), (214, 172), (209, 102)], (399.0, 237.0), None),
+# on the beat: each head goes back on the beats of his bursts of laughter (dabs.Bend: a head
+# about its neck; the small one's on the hand under his chin); the tall one, telling the story,
+# lifts his open hand on the beat; steam rises from the soup and from the serving windows.
+# (The heads were cut out along outlines that ran through their hair, and turned as pieces:
+# the hair an outline left on the shoulders stood still, and the head came away from it; the
+# owner, 2026-12-10: their heads look torn as they shake. Now nothing is cut: each drawing is
+# bent, and the outlines, which only say what turns, go round all of a head and its hair.)
+CANTEEN = (  # drawing of canteen_cut; its parts (outline, joint) in its own px; laughing
+    (0, [([(205, 150), (210, 90), (240, 40), (290, 5), (360, -5), (430, 0), (480, 25), (510, 70),
+           (520, 130), (515, 190), (495, 228), (460, 243), (430, 246), (395, 243), (365, 246),
+           (335, 250), (300, 243), (262, 228), (232, 212), (212, 185)], (399.0, 237.0)),
          ([(462, 425), (478, 400), (500, 388), (540, 378), (556, 384), (552, 398), (598, 405),
            (625, 425), (610, 440), (585, 452), (540, 462), (500, 470), (470, 470), (458, 450)],
-          (470.0, 455.0), None)], 0.0),
-    (1, [([(75, 63), (140, 18), (220, 10), (300, 43), (315, 108), (300, 168), (275, 213),
-           (240, 230), (200, 230), (160, 213), (130, 173), (100, 128)],
-          (220.0, 228.0), None)], 1.3),
-    (2, [([(193, 52), (238, 14), (308, 7), (368, 32), (398, 92), (388, 152), (348, 192),
-           (298, 207), (248, 202), (213, 187), (188, 142), (183, 92)],
-          (216.0, 184.0), None)], 2.4),
+          (470.0, 455.0))], 0.0),
+    (1, [([(62, 120), (75, 70), (120, 25), (165, 5), (215, 5), (270, 30), (310, 70), (318, 125),
+           (305, 170), (288, 205), (265, 228), (235, 243), (200, 243), (170, 232), (140, 222),
+           (112, 212), (85, 205), (64, 170)], (215.0, 238.0))], 1.3),
+    (2, [([(176, 95), (182, 55), (210, 25), (255, 5), (315, 3), (365, 22), (400, 60), (415, 105),
+           (412, 150), (400, 185), (375, 202), (340, 208), (300, 210), (262, 206), (232, 197),
+           (212, 180), (198, 160), (186, 135)], (216.0, 184.0))], 2.4),
 )  # fmt: skip
 STEAM = ((764.0, 850.0), (1137.0, 821.0), (1473.0, 856.0), (1240.0, 367.0), (1424.0, 379.0))
 
@@ -279,8 +284,8 @@ canteen_motif.rev = 1
 
 
 @cache
-def _diner(d: int) -> dabs.Rig:
-    return dabs.Rig("canteen_cut", d, CANTEEN[d][1], up=1, fine=True)
+def _diner(d: int) -> dabs.Bend:
+    return dabs.Bend("canteen_cut", d, CANTEEN[d][1], up=1, fine=True)
 
 
 def _canteen(c, t, shot):

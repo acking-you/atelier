@@ -11,14 +11,16 @@ painted, so the brush that paints the wall paints them too. Measures are in px o
 
 from __future__ import annotations
 
+from functools import cache
+
 import numpy as np
 import skia
 
 from mv.engine.prims import hash01
 
 from . import air, dabs
-from .acting import drawing_at
-from .stage import WIDE, Cam, drawn, ease, emptied, front, motif, seg, written
+from .acting import acted, drawing_at, finished
+from .stage import WIDE, Cam, drawn, ease, emptied, motif, seg, written
 from .tableau import Tab
 
 F = WIDE / 1920.0
@@ -151,38 +153,49 @@ def _gate_ready() -> None:
 # blackboard, down over all of them (ask_hall: codex's picture of the same hall from its other
 # end; the teacher who keeps watch at the back, the clock, the blackboard with the paper's name
 # and hours, which are ours). Every head is bowed. As the words that ask to be looked at are
-# sung the second time he stops writing and lifts his face to us, one face among all the bowed
-# heads (the first call, 115.31); on the second, the long one (115.86), his mouth opens with it
-# and the camera comes down to him, all the way, through the held note; he shuts his mouth,
-# sets his jaw, and bends to the paper again before the bell. (He was seen from behind, far
-# off, and tipped his head back a little: there was no face in it, and nothing was at stake;
-# the owner, 2026-12-09: the two looks up want more tension, and to go with the music and
-# the story.) He with his desk is cut out of that picture, and what he does is drawn by codex
+# sung the second time he does what a candidate does: he stops writing and looks up, one face
+# among all the bowed heads (the first call, 115.31), still leaned over his paper, his mouth
+# shut; on the second, the long one (115.86), he draws one deep breath and holds it, and the
+# camera comes down to him, all the way, through the held note; he lets it go, sets his jaw,
+# and bends to the paper again before the bell. Nobody in an examination hall makes a sound:
+# the call is the song's, not his. (He was seen from behind, far off, and tipped his head
+# back a little: there was no face in it, and nothing was at stake; the owner, 2026-12-09:
+# the two looks up want more tension, and to go with the music and the story. Then he opened
+# his mouth and called out, here and at night alike; the owner, 2026-12-10: the two scenes
+# must not be the very same look up, and what normal person calls out in an examination?
+# At night he leans back and looks at the lamp: bo/senior.py.)
+# He with his desk is cut out of that picture, and what he does is drawn by codex
 # on copies of that very cutout: only his head, his shoulders and his hands change (a desk drawn
 # anew with him, as a strip of its own, never had the size or the slope of the desks beside
 # it). The twelve drawings (ask_hall_act: bx/strips.py `changed`) are the cutout itself
-# wherever nothing moves, so nothing of his desk stirs when a drawing changes; they lie where
-# he sat, on the hall's study with his place empty (stage.emptied).
+# wherever nothing moves. Each is laid back into the hall's study where he sat, and the hall
+# with him in it is painted as ONE canvas, state by state (acting.acted, a Tab's states,
+# `exact`): he is painted by the brush that paints the thirty round him, at their size and in
+# their colours, and when his drawing changes only what changed in it is painted again. (For
+# one round he was painted apart, as a strip, with a finer brush and in a strip's plain
+# colours: the owner, 2026-12-09: his colour, his manner and the way he sat were not those of
+# everything round him, and the nearer the camera came the plainer it was.) What a painter
+# adds last with a fine brush is added here too, and to him alone: the small dark marks of
+# his face (dabs' own rule for a figure's face), so that his eyes can be read.
 ASK_WIDE, ASK_TALL = 3000, 1688  # these two canvases are larger: the camera comes close
 ASK_K = ASK_WIDE / 1672.0  # (codex's pictures are 1672 wide)
 T_CALLS = (115.3050, 115.8606)  # the two calls, on two beats; the second is held
 HIS_PLACE = (0.365, 0.385, 0.505, 0.76)  # he, his desk and his chair, parts of the study
 HIS_ACT, ACT_BIG = "ask_hall_act", 1.5  # (his drawings are kept larger than the picture)
-AHEAD = [  # the head of the candidate in the row before him, which hides his desk's feet
-    (652, 760), (650, 652), (662, 612), (688, 590), (722, 583), (754, 592), (778, 616),
-    (790, 652), (788, 760),
-]  # fmt: skip
-# the drawings: 0, 1 writing; 2 the pen stops; 3 his head rises; 4 his face is up; 5 his lips
-# part; 6 his mouth opens; 7 the call at its fullest; 8 his mouth shuts; 9 his jaw is set;
-# 10 his eyes fall; 11 bent to the paper again
+HIS_FACE = (640, 380, 810, 560)  # where his face can be, px of the study
+# the drawings: 0, 1 writing; 2 the pen stops; 3 his head rises; 4 his eyes are on us from
+# under his brows; 5 wider, his lips pressed; 6 he draws a breath, his shoulders lifting;
+# 7 the breath held, his jaw clenched; 8 he lets it go; 9 his jaw is set; 10 his eyes fall;
+# 11 bent to the paper again
 ASKS = (
-    (114.19, 0), (114.61, 1), (115.00, 0), (115.14, 2), (115.24, 3), (115.31, 4), (115.60, 5),
-    (115.86, 6), (116.04, 7), (116.95, 8), (117.25, 9), (117.60, 10), (117.76, 11), (118.10, 0),
-    (118.40, 1),
+    (114.1939, 0), (114.61, 1), (115.00, 0), (115.14, 2), (115.24, 3), (115.31, 4),
+    (115.60, 5), (115.86, 6), (116.04, 7), (116.95, 8), (117.25, 9), (117.60, 10),
+    (117.76, 11), (118.10, 0), (118.40, 1),
 )  # fmt: skip
 
 
-def hall_motif() -> np.ndarray:
+@cache
+def hall_place() -> np.ndarray:
     """The hall from above its blackboard with his place empty, and on the blackboard at the
     back the last paper's name and its hours, either side of the teacher."""
     return written(
@@ -194,7 +207,7 @@ def hall_motif() -> np.ndarray:
     )
 
 
-hall_motif.rev = 6
+HALL = tuple(acted(hall_place, HIS_ACT, d, ACT_BIG) for d in range(12))
 
 
 def _hall_cam(t, shot, w, h):
@@ -206,18 +219,11 @@ def _hall_cam(t, shot, w, h):
 
 
 def _hall(c, t, shot):
-    k = ASK_K
     for box, n, seed in (((0.55, 0.25, 0.98, 0.80), 40, 2), ((0.05, 0.25, 0.45, 0.70), 22, 5)):
         x0, y0, x1, y1 = box
         air.motes(c, t, (x0 * ASK_WIDE, y0 * ASK_TALL, x1 * ASK_WIDE, y1 * ASK_TALL), n,
                   seed=seed, size=5.0)  # fmt: skip
-    dabs.shown(dabs.soft_strip(HIS_ACT, 2, True), c, 0, 0, k / ACT_BIG, drawing_at(t, ASKS),
-               detail=3)  # fmt: skip
-    front(c, shot.state(t)[0], [(px * k, py * k) for px, py in AHEAD])
-
-
-def _hall_ready() -> None:
-    dabs.soft_strip(HIS_ACT, 2, True)
+    finished(c, HALL[drawing_at(t, ASKS)], HIS_FACE, ASK_K)
 
 
 SHOTS = [
@@ -241,14 +247,14 @@ SHOTS = [
     Tab(
         114.1939,
         "hall",
-        (hall_motif,),
+        (HALL[ASKS[0][1]], *((t, HALL[d]) for t, d in ASKS[1:])),
         cam=_hall_cam,
         over=_hall,
-        also=_hall_ready,
         flat=True,
         par=0.0,
         breath=0.0,
         wide=ASK_WIDE,
         tall=ASK_TALL,
+        exact=True,
     ),
 ]

@@ -18,7 +18,7 @@ import skia
 from mv.engine.prims import hash01
 
 from . import air, dabs
-from .acting import drawing_at
+from .acting import acted, drawing_at, finished
 from .paint import Painting, painted
 from .scene import Take
 from .stage import (
@@ -173,35 +173,52 @@ def _night_ready() -> None:
 # What he looks up at, looking down at him: the same room from high on its front wall, above
 # the blackboard (ask_night: codex's picture of it from its other end): the dark, the rows of
 # empty desks under their towers of books, the one lit tube, and under it his face, lifted.
-# On the first call (the cut: 106.42) his face is coming up, near; on the second, the long one
-# (106.97), his mouth opens with it, and the camera draws back and up through the held note
-# until he is one small lit figure in the whole dark room: nothing answers. His mouth shuts,
-# he waits, his eyes fall, and he bends to the page again; then the blackboard, counting the
-# days. In the hall the same question is put the other way round: the whole hall first, and
-# the camera comes down to him (bo/exam.py). (He was seen from behind all through, far off,
-# tipping his head back a little: no face, and nothing at stake; the owner, 2026-12-09.)
+# He does what a pupil does who has written for hours: on the first call (the cut: 106.42) he
+# has laid the pen down and his face is coming up, near; on the second, the long one (106.97),
+# he is leaned back in his chair, his head tipped back, looking up at the lamp (at us), and
+# lets a long breath go; his eyes close, and the camera draws back and up through the held
+# note until he is one small lit figure in the whole dark room: nothing answers. He opens his
+# eyes, comes forward, takes the pen, and bends to the page again; then the blackboard,
+# counting the days. In the hall the same words are put the other way round, and are another
+# act: the whole hall first, the camera comes down to him, and he, who may not stir there,
+# only looks up over his paper and holds a breath (bo/exam.py). (He was seen from behind all
+# through, far off, tipping his head back a little: no face, and nothing at stake; the owner,
+# 2026-12-09. Then both times he lifted his face and called out, one act twice; the owner,
+# 2026-12-10: the two scenes must not be the very same look up; and, of a hand put up here
+# and a call in the hall: what normal person would do that?)
 ASK_WIDE, ASK_TALL = 3000, 1688  # this canvas is larger: the camera begins close
 ASK_K = ASK_WIDE / 1672.0  # (codex's picture is 1672 wide)
 T_CALLS = (106.4161, 106.9717)  # the two calls, on two beats; the second is held
 HIS_PLACE = (0.48, 0.355, 0.66, 0.79)  # he, his desk and his chair, parts of the study
 # He with his desk is cut out of that picture, and what he does is drawn by codex on copies of
 # that very cutout: only his head, his shoulders and his hands change; wherever nothing moves
-# the twelve drawings (ask_night_act: bx/strips.py `changed`) are the cutout itself, and they
-# lie where he sat, on the study with his place empty. The drawings: 0, 1 writing; 2 the pen
-# stops; 3 his head rises; 4 his face is up; 5 his lips part; 6 his mouth opens; 7 the call at
-# its fullest; 8 his mouth shuts; 9 he waits; 10 his eyes fall; 11 bent to the page again
+# the twelve drawings (ask_night_act: bx/strips.py `changed`) are the cutout itself. Each is
+# laid back into the room's study where he sat, and the room with him in it is painted as ONE
+# canvas, state by state (acting.acted, a Tab's states, `exact`): his desk is painted by the
+# brush that paints the desks round it, and when his drawing changes only what changed is
+# painted again; the small dark marks of his face are added last, with a fine brush
+# (acting.finished). (For one round he and his desk were a strip painted apart: finer and
+# paler than everything round them; the owner, 2026-12-09, of the same thing in the hall.)
+# The drawings: 0, 1 writing; 2 the pen stops; 3 his head rises; 4 he sits up, the pen laid
+# down; 5 leaning back, his eyes coming up; 6 leaned right back, his head tipped back, his
+# lips parted on the breath; 7 his eyes closed; 8 open again; 9 coming forward, his hand on
+# the pen; 10 leaning over the desk; 11 bent to the page again.
 ASK_ACT, ACT_BIG = "ask_night_act", 1.5  # (his drawings are kept larger than the picture)
+ASK_FACE = (858, 318, 988, 470)  # where his face can be, px of the study
 ASK_ASKS = (
-    (T_ASKS, 3), (106.47, 4), (106.75, 5), (106.97, 6), (107.15, 7), (108.30, 8), (108.60, 9),
-    (109.00, 10), (109.20, 11), (109.45, 0),
+    (T_ASKS, 4), (106.75, 5), (106.97, 6), (107.62, 7), (108.30, 8), (108.62, 9), (108.95, 10),
+    (109.20, 11), (109.45, 0),
 )  # fmt: skip
+# (The cut falls on drawing 4: seen from behind he has stopped and straightened; begun on
+# drawing 3, the pen was in his hand for two frames and then lay on the book.)
 
 
-def night_ask_motif() -> np.ndarray:
+@cache
+def night_ask_place() -> np.ndarray:
     return emptied("ask_night", "ask_night_nohim", HIS_PLACE)
 
 
-night_ask_motif.rev = 1
+ASKING = tuple(acted(night_ask_place, ASK_ACT, d, ACT_BIG) for d in range(12))
 
 
 def _ask_cam(t, shot, w, h):
@@ -209,19 +226,14 @@ def _ask_cam(t, shot, w, h):
     the whole room, and still going, barely, until the picture changes."""
     u = -0.04 * (1.0 - seg(t, T_ASKS, T_CALLS[1])) + 0.96 * ease(seg(t, T_CALLS[1], 108.75))
     u += 0.04 * seg(t, 108.4, 109.75)
-    return Cam(0.56 * w, 0.535 * h, 0.58 * w).mix(Cam(0.5 * w, 0.5 * h, 0.985 * w), u)
+    # (near, the frame leaves room over his head: it goes up the picture when he leans back)
+    return Cam(0.56 * w, 0.515 * h, 0.60 * w).mix(Cam(0.5 * w, 0.5 * h, 0.985 * w), u)
 
 
 def _ask(c, t, shot):
-    k = ASK_K
     air.motes(c, t, (0.40 * ASK_WIDE, 0.10 * ASK_TALL, 0.72 * ASK_WIDE, 0.55 * ASK_TALL), 18,
               col=(0.9, 0.95, 1.0), seed=7, size=4.0, alpha=0.30)  # fmt: skip
-    dabs.shown(dabs.soft_strip(ASK_ACT, 2, True), c, 0, 0, k / ACT_BIG, drawing_at(t, ASK_ASKS),
-               detail=3)  # fmt: skip
-
-
-def _ask_ready() -> None:
-    dabs.soft_strip(ASK_ACT, 2, True)
+    finished(c, ASKING[drawing_at(t, ASK_ASKS)], ASK_FACE, ASK_K)
 
 
 # ---- 118.64: the papers ---------------------------------------------------------------------
@@ -341,8 +353,9 @@ SHOTS = [
     Tab(100.36, "nightstudy", (night_class_motif, (T_LATER, night_alone_motif, 1.5)),
         cam=((0.5, 0.5, 1.0), (0.54, 0.52, 0.86)), over=_night, also=_night_ready, flat=True,
         par=0.0, breath=0.0),  # fmt: skip
-    Tab(T_ASKS, "nightask", (night_ask_motif,), cam=_ask_cam, over=_ask, also=_ask_ready,
-        flat=True, par=0.0, breath=0.0, wide=ASK_WIDE, tall=ASK_TALL),  # fmt: skip
+    Tab(T_ASKS, "nightask", (ASKING[ASK_ASKS[0][1]], *((t, ASKING[d]) for t, d in ASK_ASKS[1:])),
+        cam=_ask_cam, over=_ask, flat=True, par=0.0, breath=0.0, wide=ASK_WIDE, tall=ASK_TALL,
+        exact=True),  # fmt: skip
     Scene(118.64, "fling", fling, prep=_fling_ready),
     Tab(
         120.86,

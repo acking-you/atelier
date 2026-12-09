@@ -37,11 +37,12 @@ from scipy import ndimage
 
 from . import air, dabs, runners
 from .acting import SPRITES, K, drawing_at, indexed, played, ready
-from .stage import MOTIFS, TALL, WIDE, Cam, ease, seg
+from .layers import across
+from .stage import MOTIFS, TALL, WIDE, Cam, ease, motif, seg
 from .tableau import Tab, bright, glints
 
 # ---- 247.53 to 259.05: the office at midnight ----------------------------------------------------
-# The office without him (mid_empty, the boy far below on it) and over it, cut by their mattes,
+# The office without him and without the boy below (office_motif) and over it, cut by their mattes,
 # he (mid_act: mid_master and its edits) and the boy looking up (mid_boy, mid_b1): he types;
 # stops; looks to the window; rises; leans to the glass; turns away; is gone. On 251.90 the boy
 # looks up.
@@ -55,6 +56,28 @@ WORK = (
 )  # fmt: skip
 LOOKS = ((T_OFFICE, "mid_master"), (LOOK_UP, "mid_b1"))
 GLASS = (1330.0, 620.0)  # the office's window, from its left edge and top to here (picture px)
+
+
+def office_motif() -> np.ndarray:
+    """The office without him, and without the boy far below. The picture codex emptied of the
+    man (mid_empty) still has the boy on it, as he stands before he looks up; with the drawing
+    in which he looks up laid over it, the brim of that first boy's hat stood out beside the
+    second one's face (the owner, 2026-12-10: the small figure's hat is doubled and out of
+    place). He is taken out of it, the rails and the wet deck behind him carried across row by
+    row; his drawings (mid_boy) are laid there."""
+    m = motif("mid_empty")
+    meta = json.loads((SPRITES / "mid_boy.json").read_text())["frames"]
+    sheet = np.asarray(Image.open(SPRITES / "mid_boy.png").convert("RGBA"))
+    his = np.zeros(m.shape[:2], bool)
+    for f in meta:
+        x0, y0 = round(-f["ax"]), round(-f["ay"])
+        cell = sheet[f["y"] : f["y"] + f["h"], f["x"] : f["x"] + f["w"]]
+        his[y0 : y0 + f["h"], x0 : x0 + f["w"]] |= cell[..., 3] > 40
+    gone = ndimage.binary_dilation(his, iterations=6)
+    return np.clip(across(m, gone), 0, 255).astype(np.uint8)
+
+
+office_motif.rev = 1
 
 
 def _office(c, t, shot):
@@ -285,7 +308,7 @@ def _bridge_cam(t, shot, w, h):
     return kneel.mix(stand, up)
 
 
-OFFICE = Tab(T_OFFICE, "office", ("mid_empty",), cam=_office_cam, over=_office,
+OFFICE = Tab(T_OFFICE, "office", (office_motif,), cam=_office_cam, over=_office,
              also=ready("mid_act", "mid_boy"), flat=True)  # fmt: skip
 OFFICE.drawn = tuple(sorted({t for tb in (WORK, LOOKS) for t, _ in tb[1:]}))
 LANDING = Tab(T_BRIDGE, "landing", (_landing,), cam=_bridge_cam, over=_bridge,

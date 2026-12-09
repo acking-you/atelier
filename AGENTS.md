@@ -46,7 +46,7 @@ bo/                       《不重逢》 film, version 12: an album a person op
   gait.py walker.py       the end's walk: footfalls on the beat, hips, knees and ankles from them
   birds.py lettering.py   (gait.py); codex's body on our legs and arms (walker.py); the painted
                           birds; the sentence written into the picture with a brush
-  paint.py dabs.py tableau.py scene.py   the brush; painted drawings, Swing and Rig; shots from studies
+  paint.py dabs.py tableau.py scene.py   the brush; painted drawings, Swing, Rig and Bend; shots from studies
   film.py check.py        the cut and its joins (pages, the same place, on the beat); steps, sync, same frames,
                           the whole beside the approved clips
   road.py kit.py journey.py rides.py homeward.py   version 11's takes and puppets, no longer in the cut
@@ -68,7 +68,7 @@ assets/readme/            images used by the READMEs (four-toolchains.gif: one s
 | Work | Package | Status | Page |
 | --- | --- | --- | --- |
 | 《好想爱这个世界啊》 (华晨宇) | `hx/`, `gx/` | v4 delivered 2026-11-17 | [docs/works/haoxiang.md](docs/works/haoxiang.md) |
-| 《不重逢》 (华晨宇) | `bo/`, `bx/`, `bc/` | v12 (`bo/`, the album opened by a person) every segment approved (the last on 2026-12-08), rendered whole and checked; a pass of 2026-12-09 (the cover a book again, the bus's tyres, the two looks up, the station) awaits the owner's review; the owner's render with the real lyrics is next; v11, v10, v9, v8, v7, v6 rejected or not chosen, v5.1 (`bc/`) not chosen | [docs/works/buchongfeng.md](docs/works/buchongfeng.md) |
+| 《不重逢》 (华晨宇) | `bo/`, `bx/`, `bc/` | v12 (`bo/`, the album opened by a person) every segment approved (the last on 2026-12-08), rendered whole and checked; a pass of 2026-12-09 (the cover a book again, the buses' tyres, the two looks up, the station), reviewed by the owner twice and mended (2026-12-09: the station bus's tyres, his hair in the library, his manner in the looks up; 2026-12-10: his colours held from drawing to drawing, the two looks up two acts that such a boy would do, the grandmother's legs at the gate, the heads in the canteen, the boy's hat below the office) and approved whole by the owner on 2026-12-10; the owner's render with the real lyrics is next; v11, v10, v9, v8, v7, v6 rejected or not chosen, v5.1 (`bc/`) not chosen | [docs/works/buchongfeng.md](docs/works/buchongfeng.md) |
 
 A new work gets one top-level folder named by a short id (`hx` style), its
 source material under `reference/<slug>/`, and a page in `docs/works/` that

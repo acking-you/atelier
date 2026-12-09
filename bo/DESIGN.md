@@ -230,8 +230,9 @@ while it was being done (`bo/opening.py`, `bo/ending.py`, `bo/village.py`, `bo/l
   ground cannot be told from the ground by depth, and the card ended in a ragged flat line a
   third of the way up each wheel. Its two tyres are given to it whole
   (`village.ROAD_WHEELS`, `layers.Cut.plus`); the card now stands at the depth of the ground
-  under them. The bus going down the valley (68.45: codex's ten drawings) and the bus at the
-  county station (71.45: part of its study) were looked at at full size: their wheels are whole.
+  under them. The bus going down the valley (68.45: codex's ten drawings) was looked at at
+  full size: its wheels are whole. (So, I wrote, were the station's: they were not; see the
+  owner's review below.)
 - **The winter bus (46.45 to 51.4)** keeps the lower, wider framing of the pass before (its
   tyres stand on the ground in the picture and the family is seen to their feet: no leg is cut
   by the frame's edge), and what that framing showed is mended. The long side that wipes the
@@ -250,6 +251,7 @@ while it was being done (`bo/opening.py`, `bo/ending.py`, `bo/village.py`, `bo/l
   106.42 and 106.97; 115.31 and 115.86). Both times we now see what he looks up at, looking down
   at him: the room from high on its front wall, above the blackboard (`ask_night`, `ask_hall`:
   codex's pictures of the same two rooms from their other end).
+  (What he does in each was made again on 2026-12-10, below: he no longer calls out.)
   - The night: on the first call a cut, from behind him to his face, near, coming up
     (`nightask`, `film.MADE`: the one hard cut before the film's end); on the second his mouth
     opens with it, and the camera draws back and up through the held note until he is one small
@@ -306,6 +308,180 @@ does so in the render of 2026-12-08 too (to the bit the same frame as now), at t
 the sky. Not done on this file: loudness was not measured again (the sound's path is
 unchanged), the new cutouts were not put through `bx/who.py --holes` (its environment was not
 set up in this session), and nobody has watched it at speed.
+
+Then the owner's review of that render, the same day: three faults, and of the third, that it
+shows most where the camera has come close (`bo/school.py`, `bo/lastyear.py`, `bo/exam.py`,
+`bo/senior.py`, `bo/acting.py`, `bo/paint.py`, `bo/tableau.py`, `bo/film.py`, `bx/strips.py`).
+
+- **The station's bus (71.45 to 74.19): its tyres are still not whole.** They were not: I had
+  looked at the frame and called them whole, and each ended in a flat line a little above the
+  ground, as the roadside bus's had (the same cause: a card cut from the study by depth loses
+  a dark tyre's foot to the dark ground). The station is one piece now (`flat=True`): the bus
+  is painted with the ground it stands on, as the study has it.
+- **The library (191.40 to 195.02): his hair is cut out wrongly.** Three things, each found
+  only at full size, one behind the other. He is the first study's figure laid on the later
+  studies (codex drew him a little differently in each: he must not change while the room
+  empties). (1) He was laid inside a hand-made outline, which brought pieces of his
+  neighbours and the first study's paler ground with him: he is now his own shape, the
+  study's matte (`bx/matte.py`; `lastyear._figure`), parted from the neighbours who touch him
+  (`OTHERS`). (2) The later study's own figure of him was filled in only where ours would not
+  cover it, so the filling began at that figure's own hair and left a brown haze beside ours,
+  which the brush painted as grey lobes on his hair: that figure is now filled whole from the
+  room round it, then ours is laid (`lastyear._lib`). (3) The matte takes the lamp on his desk
+  with him, and filled with him its shade got a hole: the lamp is the room's (`LAMP`).
+- **The hall's look up (114.19 to 118.64), and the night's: his colours, his action and the
+  manner he is painted in are not the room's.** He was a strip played over the canvas: painted
+  apart with a finer brush than the room's (his drawings are kept half as large again), in a
+  model sheet's white shirt among lilac ones, and whiter still where his chest comes up.
+  Close, the room is broad dabs and he was a fine drawing on top of it.
+  - He is in the canvas now. Each of his twelve drawings is set into the room's motif where it
+    was cut from (`acting.acted`), and the twelve are states of one canvas (`Tab.exact`,
+    `paint.chain`): the room's own brush paints him, at its own dab and along its own sweep,
+    and from one drawing to the next only what differs is painted again (every px that
+    differs: his pen as much as his head). No dab of a later state leaves what changed
+    (`paint`, `held`): a broad dab begun at the edge lay half outside it, where nothing finer
+    came to cover it, and over twelve states pale blobs gathered round his head.
+  - A face painted at that size has no eyes. The small dark marks of his face (eyes, brows,
+    mouth, the rims of his glasses) are laid over the paint from the drawing that stands, as a
+    painter finishes a face with a fine brush (`acting.finished`).
+  - His colours (`bx/strips.py`, `changed`). One linear rule takes codex's colours to the
+    frame's (fitted on the copy that keeps the cutout's pose, px for px); the light that lies
+    on him is read only off what is light enough to show it (his hair gave a chest that came
+    up in its place the hair's share of light); and each drawing's cloth, as it stands in the
+    frame's colours, is brought to the first drawing's, all of the one to all of the other.
+    Measured on the hall's motifs, his shirt against itself bent over the desk (OKLab L and
+    a): the call was 0.865 and 0.022 against 0.813 and 0.034; it is 0.84 and 0.030, and the
+    drawings on either side of it within 0.01 of the first.
+  - `hall` is no longer among the shots that show one state (`film.ONLY`).
+
+The other vehicles of the film were looked at as crops at full size for the first fault (the
+winter bus, the roadside and valley buses, the scooter in the street, the taxi, the minibus of
+the run home): their wheels are whole. No other shot lays one study's figure on another study
+inside a hand-made outline. Rendered whole as `output/buchongfeng-mv-v12-check-1209b.mp4`
+(placeholder lines; the two renders before it are left as they were). On that file: 10125
+frames, 5:37.50, the recording from zero; `bo.check`: 56 jumps, all meant, the two repeated
+frames at 217.50 as before, no still stretch of 2 s, no hold of a third of a second in the
+shots of this round; sound lag 0.00 ms at 20, 150 and 300 s; 20 frames made twice in fresh
+processes the same; no shot looks past its canvas. Beside the approved clips it differs in the
+stretches listed above and in two more, both asked for: 71.27 to 74.57 (the station) and
+192.93 to 195.37 (the library; listed in two pieces). Every frame of the two looks up was read
+back from the file (105.6 to 109.9 and 114.0 to 118.8, laid out frame by frame): the drawings
+follow one another without a blob or a stray dab, and the marks of his face change with the
+drawing they belong to. Before and after, from the two files: `bo/_review/station_bus_1209b.jpg`,
+`library_1209b.jpg`, `asks_hall_1209b.jpg`, `asks_night_1209b.jpg`. Not done on this file:
+loudness, `bx/who.py --holes`, watching at speed.
+
+Then (2026-12-10) the owner's review of that render: in both looks up his colour still goes
+white all at once (the manner holds; the colour must not change oddly); the two scenes must
+not be the very same look up; and, of what I made next (a call in the hall, a hand put up at
+night): what normal person calls out in an examination hall, or lifts his face and puts his
+hand up at evening study? (`bx/strips.py`, `bx/art/spec/p18_asks.json`, `bo/exam.py`,
+`bo/senior.py`.)
+
+- **His colour.** Measured drawing by drawing on the motifs: codex does not keep its palette
+  from sheet to sheet. On the sheet where his head comes up his hair was a lighter, redder
+  brown, his shirt whiter and his face paler than on the sheet where he writes; I had held
+  only the shirt, and by a measure that changed with how much of it a pose showed. Now
+  (`strips.changed`, `_kinds`, `_tone`): what he is made of is told by colour in codex's
+  drawing (hair: warm and darker than the room's `dark`; skin: lighter, strongly coloured and
+  redder than wood; cloth: lighter and all but grey; the jacket's dark blue), the desk's top
+  apart (`desk`: its paper is no cloth, and of its strong colours only the reddest are his
+  hands); and each kind, in the frame's colours and light, is held to the colour that kind
+  has in the cutout itself, in every drawing (skin read where the light is on it: a face in
+  the shade of his own head and hands under the lamp are one skin). The light that is laid
+  over him is read broadly and only as much as there is of it: read closely, the shadow his
+  bent head threw on his forehead stayed where it was, and a face that came up was a dark
+  face. Measured on the motifs, the twelve drawings of each room against one another (OKLab
+  L, the widest gap): the hall's shirt 0.006, hair 0.010, skin 0.008; the night's jacket
+  front 0.020 (before: the hall's shirt 0.052 apart, the night's jacket front 0.055, the
+  night's hair 0.055 lighter on the sheet where his head is up).
+- **Two acts, and both what such a boy would do.** The words are a call; I had him call, twice
+  the same. Then, told they must differ, I had him put a hand up at night, as a pupil does to
+  be seen: mime, both. Now the call is the song's and he does what he would do.
+  - The hall (114.19 to 118.64): nobody in an examination makes a sound. He stops, looks up
+    over his paper, still leaned on his desk, his mouth shut (the first call, 115.31); draws
+    one deep breath and holds it (the second, 115.86: the camera comes down to him); lets it
+    go, sets his jaw, and writes on. `ask_hall_k2`, `k3` drawn again (their earlier sheets,
+    which showed the call, are no longer their reference).
+  - The night (106.40 to 109.75): a pupil worn out by hours of it. He has laid the pen down
+    and sits up (the first call, 106.42: the cut to his face, which falls on that drawing:
+    begun a drawing earlier, the pen was in his hand for two frames and then lay on the
+    book); leans back in his chair, his head
+    tipped back, looks up at the lamp and lets a long breath go (the second, 106.97); his
+    eyes close while the camera draws back; he opens them, comes forward, takes the pen, and
+    bends to the page. `ask_night_r2`, `r3` (new; `ask_night_k2`, `k3` are marked unused).
+    His cutout is cut with room above it now (`ask_night_unit`: its box began at his hair's
+    tuft, and a head that leans back goes up the picture), the outline round what moves
+    reaches up there, and the near frame leaves that room over his head.
+  - They differ in everything but the look itself: the hall is quick and held in (the body
+    never leaves the desk, the breath is held, a sixth of a second from the pen stopping to
+    his eyes on us); the night is slow and let go (the pen is put down, the back meets the
+    chair, the eyes close).
+
+Rendered whole as `output/buchongfeng-mv-v12-check-1210.mp4` (placeholder lines; the renders
+before it are left as they were). On that file: 10125 frames, 5:37.50, the recording from
+zero; `bo.check`: 56 jumps, all meant, the two repeated frames at 217.50 as before, no still
+stretch of 2 s, no hold of a third of a second in the two shots; sound lag 0.00 ms at 20, 150
+and 300 s; 20 frames made twice in fresh processes the same; no shot looks past its canvas. Beside the approved clips it differs in the same fourteen stretches
+as the render before it and in no other. Every frame of the two looks up was read back from
+the file (105.6 to 109.9 and 114.0 to 118.8, laid out frame by frame): no drawing is paler
+than the one before it, no blob, no stray dab. Before and after, from the last two files:
+`bo/_review/asks_hall_1210.jpg`, `asks_night_1210.jpg`. Not done on this file: loudness,
+`bx/who.py --holes`, watching at speed.
+
+Then, the same day, three faults the owner found elsewhere in that render, each in a segment
+approved before (`bo/village.py`, `bo/campus.py`, `bo/dabs.py`, `bo/meeting.py`). All three
+are one fault: a figure in two pieces that do not move as one.
+
+- **The grandmother at the gate (63.08 to 68.45): her legs are hidden.** The road is taken
+  apart by depth, and what stands up from the land becomes a card. Of her, the house's card
+  took the head and the jacket; her trousers and shoes, close to the ground, stayed in the
+  back, which moves otherwise as the camera goes along: her legs slid out from under her and
+  the card's lower edge lay across them. Her trousers and her shoes are given to the card
+  whatever the depth says (`village.GATE_LEGS`, `layers.Cut.plus`, as the bus's tyres were);
+  the card then stands at the depth of the ground under her feet.
+- **The canteen (154.19 to 157.53): the heads look torn as they shake.** Each head was cut
+  out along an outline and turned as a piece about its neck (`dabs.Rig`); the outlines ran
+  through the hair (the middle one left all the tufts at the left of his head on his
+  shoulders), so what stayed stood still and the head came away from it. Nothing is cut any
+  more: `dabs.Bend` (new) bends the one drawing over a mesh; what lies well inside a part's
+  outline turns with it whole, what lies outside stays, and across the outline one goes over
+  into the other. The three outlines now go round all of each head with its hair, over the
+  bare ground, and cross the figure only at the neck (the small one's at the hand under his
+  chin). Seen at three times the film's angles as well: nothing opens.
+- **The boy below the office window (251.90 to 259.05): his hat is doubled and out of
+  place.** The plate under him (`mid_empty`: the office emptied of the man) still had the
+  boy painted on it as he stands before he looks up; from 251.90 the drawing in which he
+  looks up lay over that boy, and the first one's hat brim stood out beside the second
+  one's face. He is taken out of the plate, the rails and the wet deck carried across behind
+  him (`meeting.office_motif`); only his drawings stand there.
+
+Looked for elsewhere: every cut-out figure of the film against the plate it is laid on (a
+script over `bx/art/spec`: is the figure still on the plate?): only this boy was; the
+people in the train's doorway come near by the measure, and are a whole doorway laid over a
+doorway. The other shots taken apart by depth with people in their studies (the kite, the
+grass, the winter bus, the two who stay) were looked at as frames: nobody is split. The
+other figures moved by `dabs.Rig` were looked at (the riders' heads: their outlines go round
+the whole head; the lean on the bench; the wavers, whose pieces overlap by design).
+
+Rendered whole as `output/buchongfeng-mv-v12-check-1210b.mp4` (placeholder lines; the renders
+before it are left as they were). On that file: 10125 frames, 5:37.50, the recording from
+zero; `bo.check`: 56 jumps, all meant, the two repeated frames at 217.50 as before, no still
+stretch of 2 s; sound lag 0.00 ms at 20, 150 and 300 s; 20 frames made twice in fresh
+processes the same; no shot looks past its canvas. Beside the approved clips it differs in
+the fourteen stretches of the render before it and in one more, asked for: 247.67 to 259.43
+(the office: its plate is painted again without the boy; by up to 7.9 levels). The canteen is
+not listed (what changed in it is under the measure's 2 levels). One hold the check lists has
+grown: 252.23, from 0.57 s to 0.80 s (the office with its camera at rest between two moves:
+rain and the city's lights go on in it). Read back from the file, laid out frame by frame:
+the road (63.2 to 68.4, five frames a second: her legs are under her in every one), the
+canteen (154.3 to 157.5: no head opens), the office (251.7 to 259: one hat). Before and
+after, from the last two files: `bo/_review/gate_legs_1210b.jpg`, `canteen_heads_1210b.jpg`,
+`office_boy_1210b.jpg`. Not done on this file: loudness, `bx/who.py --holes`, watching at
+speed.
+
+The owner, 2026-12-10, of that file: perfect now. The film is approved whole; the tree is
+committed, and the owner's render with the real lines is next.
 
 The owner's render, with the real lines, is the one command under "Commands"; it is checked and
 archived (AGENTS.md › Assets and storage) when it exists.
@@ -1035,10 +1211,18 @@ asked to have changed).
 
 ## Soft spots
 
-- The two looks up (2026-12-09): nobody else in the hall moves, nor the teacher; he is twelve
-  drawings, the call at its fullest held about a second while the camera moves; in the night's
-  picture his chair is a dark slab behind him; at the camera's nearest the hall's other
-  candidates are painted with a broader brush than he is.
+- The two looks up (2026-12-10): nobody else in the hall moves, nor the teacher; he is twelve
+  drawings in each room, the held breath one drawing for about a second while the camera comes
+  down, his closed eyes at night one drawing for 0.7 s; in the hall his look up is small (he
+  stays over his paper: it is his eyes that come up) and reads only once the camera is near;
+  at night his lips are parted on the breath for 0.65 s; in the night's picture his chair is
+  a dark slab behind him; the paper on the desk before him in the hall shows as two pale
+  shapes beside his hair; the small marks of his face are a drawing's lines on a painted face;
+  what he is made of is told by colour with two numbers for each room (`dark`, `desk`): a new
+  set of drawings wants its masks looked at.
+- The library (2026-12-09): where a neighbour has gone the room is painted in again with
+  broader dabs than the room round it; a lit desk's edge at his right shoulder reads as a
+  light streak.
 - The station (2026-12-09): his body and his face at the window are one drawing; her arm comes
   down in codex's drawings, about twelve a second.
 - The cover's smallest line is 15 px tall on the 1920 screen and is up for about a second and

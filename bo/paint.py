@@ -271,11 +271,15 @@ def paint(
     sweep: tuple[float, float] = (0.35, 1.0),
     tall: int | None = None,
     mask: np.ndarray | None = None,
+    held: bool = False,
 ) -> Painting:
     """Paint the motif src (h, w, 3 uint8 or float sRGB). on is a painting to paint over (the
     same size): dabs then go down only where it differs from the motif (and, with where, only
     inside that mask), which is how a figure changes its pose on a canvas that otherwise stays
-    stroke for stroke. dab scales the brushes (1 is right for a canvas WIDE across shown whole).
+    stroke for stroke. held: no dab leaves `where` (a broad dab begun at its edge otherwise lies
+    half outside it, where nothing finer comes to cover it: over a dozen drawings of a head
+    that is lifted, pale blobs gathered round the head). dab scales the brushes (1 is right
+    for a canvas WIDE across shown whole).
     sweep is the way the painter works across the canvas (a direction; the film replays the
     dabs in that order). tall forces the canvas's height (motifs of one view differ by a row).
     mask (h, w, true inside) paints a cut-out on bare cloth that stays transparent round it: no
@@ -332,6 +336,9 @@ def paint(
         relief.getCanvas().drawImage(
             skia.Image.fromarray(np.ascontiguousarray(np.dstack([grey, grey, grey, solid]))), 0, 0
         )
+    inside = None
+    if held and where is not None:  # how far inside what changed each place is, px
+        inside = ndimage.distance_transform_edt(where).astype(np.float32)
     out = Painting(canvas=None, flat=None, height=None)
     for li, (radius, grid, most, often, wrong) in enumerate(LAYERS):
         r, gsp = radius * sc, grid * sc
@@ -358,6 +365,9 @@ def paint(
         allow = None
         if deep is not None:
             allow = deep > min(0.85 * r, 0.5 * float(deep.max()))
+            go &= allow[cy.astype(int), cx.astype(int)]
+        elif inside is not None:
+            allow = inside > min(0.85 * r, 0.5 * float(inside.max()))
             go &= allow[cy.astype(int), cx.astype(int)]
         cx, cy = cx[go], cy[go]
         if len(cx) == 0:
@@ -554,10 +564,15 @@ def cut_out(name: str, src: np.ndarray, mask: np.ndarray, **how) -> Painting:
     )[0]
 
 
-def chain(name: str, srcs: list, strokes: bool = False, seed: int = 1, **how) -> list[Painting]:
+def chain(
+    name: str, srcs: list, strokes: bool = False, seed: int = 1, exact: bool = False, **how
+) -> list[Painting]:
     """One view in several states: the first motif painted whole, each next one painted over
     the state before only where the two motifs differ, so that everything else stays stroke for
-    stroke and only what changed changes."""
+    stroke and only what changed changes. exact: the motifs are one picture to the px but for
+    what changed (an action's drawings laid on one place): every px that differs counts, a pen
+    that moves a hand's breadth as much as a head that is lifted, and no dab leaves what
+    changed (paint's held)."""
 
     def make() -> list[Painting]:
         ps = [paint(_read(srcs[0]), seed=seed, **how)]
@@ -572,17 +587,24 @@ def chain(name: str, srcs: list, strokes: bool = False, seed: int = 1, **how) ->
                     Painting(canvas=old.canvas, flat=old.flat, height=old.height, arrive=old.arrive)
                 )
                 continue
+            where = changed(fit[i - 1], fit[i], sc)
+            if exact:
+                d = np.abs(fit[i - 1] - fit[i]).max(-1) > 0.04  # (the motifs are 0..1)
+                d = ndimage.binary_opening(d, iterations=1)
+                where = ndimage.binary_dilation(d, iterations=max(1, round(10 * sc)))
             nxt = paint(
                 _read(srcs[i]),
                 seed=seed + 17 * i,
                 on=ps[-1],
-                where=changed(fit[i - 1], fit[i], sc),
+                where=where,
+                held=exact,
                 **{**how, "tall": h, "wide": w, "keep_stages": False},
             )
             ps.append(nxt)
         return ps
 
-    return kept(name, ([_ident(s) for s in srcs], seed, sorted(how.items())), make, strokes)
+    ident = ([_ident(s) for s in srcs], seed, sorted(how.items()), *((("exact", 2),) * exact))
+    return kept(name, ident, make, strokes)
 
 
 def main() -> None:

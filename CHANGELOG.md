@@ -17,7 +17,24 @@ here; each work's page says which version was delivered when.
   whole arm (`dabs.Rig`) and his grandmother with her forearm (`dabs.Swing`). New: a `changed`
   asset in `bx/strips.py` (an action put together from one cut-out and codex's changed copies
   of it, so that what does not move does not stir), and `python -m bo.check FILE --approved`
-  (the whole film beside the clips the owner approved).
+  (the whole film beside the clips the owner approved). After the owner's review of that pass
+  (the same day): the county station is one canvas, so its bus keeps its tyres; in the library
+  he is his own matte's shape and the room is filled in behind him before he is laid; and in
+  the two looks up he is painted into the canvas, each drawing a state of it (`acting.acted`,
+  `Tab.exact`, `paint.chain`: every px that differs is painted again and no dab leaves what
+  changed), his face finished with a fine brush (`acting.finished`), his colours and light
+  taken from the frame (`bx/strips.py` `changed`). After a second review (2026-12-10): his
+  hair, skin, cloth and dark blue are told apart by colour in codex's drawings and each is
+  held, in every drawing, to the colour it has in the frame's own cutout (`_kinds`, `_tone`;
+  codex's sheets do not share a palette, and he went pale where the sheet changed); and the
+  two looks up are two acts that such a boy would do, not the song's call acted out: in the
+  hall a look up over his paper, his mouth shut, one breath held; at night the pen laid down,
+  his back against the chair, his eyes on the lamp, then shut (`ask_hall_k2`, `k3` drawn
+  again; `ask_night_r2`, `r3`). And three figures that were in two pieces: the grandmother
+  at the gate has her legs on the card with the rest of her (`village.GATE_LEGS`); the three
+  in the canteen laugh without their heads tearing (`dabs.Bend`, new: a drawing bent over a
+  mesh, nothing cut out of it); the boy below the office window is no longer on the plate
+  under his own drawings (`meeting.office_motif`).
 - **《不重逢》, version 11** (`bo/`, [design](bo/DESIGN.md)): the owner found version 10's whole
   draft dizzying (every camera floated, wind bent canvases, a near view was cut in at each of 37
   changes of pose, the opening cut abruptly, a study had a hand too many) and asked for smooth

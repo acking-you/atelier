@@ -13,7 +13,7 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage
 
-from mv.engine.palette import match_colour
+from mv.engine.palette import from_oklab, match_colour, to_oklab
 
 from . import tiles as ops
 from .where import KEYS, RAW, ROOT, SPRITES, out_path, rows_of
@@ -62,20 +62,54 @@ def atlas(key: str, e: dict, items: list, stand: float) -> str:
     )
 
 
+def _tone(lab: np.ndarray, lit: bool) -> np.ndarray:
+    """The colour of one kind of thing (px of it, OKLab): the middle one; or, lit, the colour
+    it has where the light is on it: the middle of its lighter half, its highest lights left
+    out. Skin is read so: a face in the shade of his own head and hands under the lamp are one
+    skin, and by the middle of all of it his hands went dark when his face came into view."""
+    if not lit:
+        return np.median(lab, 0)
+    lo, hi = np.percentile(lab[:, 0], [50, 90])
+    return np.median(lab[(lab[:, 0] >= lo) & (lab[:, 0] <= hi)], 0)
+
+
+def _kinds(rgb: np.ndarray, dark: float, desk: np.ndarray) -> dict:
+    """What a figure in one of codex's drawings is made of, told by colour (masks): its hair
+    (warm and darker than `dark`), its skin (lighter, strongly coloured, redder than wood),
+    its cloth (lighter and all but grey) and its dark blue. `dark` is the room's: by lamplight
+    a face is as dark as hair is in the sun. `desk` is where a desk's top lies with what is on
+    it: its paper is as pale as cloth and is none, and of what is strongly coloured there only
+    the reddest is skin (his hands; the wood is yellower, but not by much)."""
+    lab = to_oklab(rgb)
+    L, a, b = lab[..., 0], lab[..., 1], lab[..., 2]
+    strong = np.hypot(a, b) >= 0.062
+    red = b < np.where(desk, 2.14, 2.75) * a  # (a hue under 65 degrees on the desk, 70 off it)
+    return {
+        "hair": (L > 0.2) & (L < dark) & (b > 0.012),
+        "skin": (L >= dark) & strong & (b > 0) & red,
+        "cloth": (L >= dark) & ~strong & (b > -0.02) & ~desk,
+        "dark blue": (L < 0.6) & (b < -0.02),
+    }
+
+
 def changed(key: str, e: dict) -> str:
     """One cutout and what codex changed in copies of it, as the drawings of an action that lie
     where the cutout lay: e["unit"] is a cutout of one drawing (a boy at his desk, cut out of a
     frame); e["of"] are strips of changed copies of it (kind "strip" with "keys" and "change":
-    his head lifted, his mouth opened), their drawings taken in order. Codex keeps a copy's
+    his head lifted, his back against the chair), their drawings taken in order. Codex keeps a
+    copy's
     place, size and tone only nearly, and draws anew even what it was told to keep. So each
     drawing is laid on the cutout by what does not change in it (its lower part, from
     e["below"] of its height down: a desk's front and its legs), brought to the cutout's tone
     there, and only what lies inside the outline e["within"] (px of the picture: round all
     that moves) is taken from it: outside the outline every drawing is the cutout itself, to
-    the px, so that what does not move does not change from drawing to drawing. The drawings
-    are kept e["scale"] times as large as the picture (the copies were drawn larger than the
-    cutout: a face keeps what codex drew of it); each drawing's mark is the picture's top left
-    corner, as a cutout's is."""
+    the px, so that what does not move does not change from drawing to drawing. Its colours
+    are brought to the frame's and held from drawing to drawing (below; e["desk"]: boxes, px
+    of the picture, round his desk's top inside the outline, whose paper and wood are not his
+    cloth nor his skin; e["dark"]: the lightness under which what is warm is hair: _kinds).
+    The drawings are kept e["scale"] times as large as the picture (the copies were drawn
+    larger than the cutout: a face keeps what codex drew of it); each drawing's mark is the
+    picture's top left corner, as a cutout's is."""
     for need in (e["unit"], *e["of"]):
         if not (SPRITES / f"{need}.png").exists():
             return f"{need} is not made yet"
@@ -104,13 +138,15 @@ def changed(key: str, e: dict) -> str:
     cv2.fillPoly(inside, [np.round((np.array(e["within"]) - [x0, y0]) * big).astype(np.int32)], 1)
     soft = cv2.GaussianBlur(inside.astype(np.float32), (0, 0), 2.0 * big)[..., None]
     still = (unit_big[..., 3] > 0.8) & (inside == 0)  # where a copy must be the cutout again
-    items = []
+    copies = []
     for name in e["of"]:
         for _f, cell in cells(name):
             rows = np.flatnonzero((cell[..., 3] > 0.5).any(1))
             near = (float(np.ptp(rows)) + 1.0) / tall  # about how much larger the copy is
             best = None
-            for s_ in np.arange(0.93 * near, 1.07 * near, 0.003 * near):
+            # (a copy in which he reaches up is taller than the cutout's figure, and seems
+            # larger than it is: the search goes further down than up)
+            for s_ in np.arange(0.80 * near, 1.07 * near, 0.003 * near):
                 cw, ch = round(cell.shape[1] / s_), round(cell.shape[0] / s_)
                 small = cv2.resize(cell, (cw, ch), interpolation=cv2.INTER_AREA)
                 pad = 24
@@ -137,8 +173,71 @@ def changed(key: str, e: dict) -> str:
                 a, b = laid[..., ch_][both], unit_big[..., ch_][both]
                 gain = float(np.clip(b.std() / max(a.std(), 1e-4), 0.8, 1.25))
                 laid[..., ch_] = np.clip((laid[..., ch_] - a.mean()) * gain + b.mean(), 0, 1)
-            out = unit_big * (1.0 - soft) + laid * soft
-            items.append(({"ax": -x0 * big, "ay": -y0 * big, "src": name}, out))
+            copies.append((name, laid))
+    first = copies[0][1]
+    desk = np.zeros((H, W), np.uint8)  # the desk's top inside the outline, and what lies on it
+    for bx0, by0, bx1, by1 in e.get("desk", ()):
+        box = np.array([[bx0, by0], [bx1, by0], [bx1, by1], [bx0, by1]], np.float64)
+        cv2.fillPoly(desk, [np.round((box - [x0, y0]) * big).astype(np.int32)], 1)
+    desk = desk > 0
+
+    def kinds(laid):
+        his = (inside > 0) & (laid[..., 3] > 0.8)
+        dark = float(e.get("dark", 0.58))
+        return {k: his & m_ for k, m_ in _kinds(laid[..., :3], dark, desk).items()}
+
+    # Codex paints a copy in a model sheet's plain colours and plain light: a white shirt where
+    # the frame's shirt is lilac in shade and gold in the sun, and no bars of light across him.
+    # The first copy is the cutout's own pose (told to stay as it is): from the two, px for px,
+    # come the colours of the frame for codex's colours (one linear rule for all the copies),
+    # and the light that lies in that place (what is left between the two, broadly): the light
+    # stays where it is when he moves in it.
+    m = (inside > 0) & (first[..., 3] > 0.8) & (unit_big[..., 3] > 0.8)
+    src = np.c_[first[..., :3][m], np.ones(int(m.sum()), np.float32)]
+    rule, *_ = np.linalg.lstsq(src, unit_big[..., :3][m], rcond=None)
+    seen = unit_big[..., :3]
+
+    def framed(rgb):
+        flat = np.c_[rgb.reshape(-1, 3), np.ones(rgb.shape[0] * rgb.shape[1], np.float32)]
+        return np.clip(flat @ rule, 0, 1).reshape(rgb.shape).astype(np.float32)
+
+    # The light is read off what is light enough to show it (cloth, skin, wood, paper: dark
+    # hair shows next to none), and broadly, as much as there is of it: the sun that lies
+    # across him stays where it is when he moves in it, but the shadow his own bent head threw
+    # on his forehead must not stay there when he lifts his face (read closely, or from that
+    # shadow alone where nothing else told, it did: a face that came up was a dark face).
+    told = framed(first[..., :3])
+    tells = m & (told.max(-1) > 0.45)
+    lies = np.where(tells[..., None], (seen + 0.02) / (told + 0.02), 1.0).astype(np.float32)
+    light = np.clip(cv2.GaussianBlur(np.clip(lies, 0.5, 2.0), (0, 0), 40.0 * big), 0.72, 1.40)
+    # Codex does not keep its palette from sheet to sheet: on the sheet where he lifts his head
+    # his hair was a lighter brown, his shirt whiter and his face paler than on the sheet where
+    # he writes, and at the change of sheet he turned pale all at once (the owner, 2026-12-10:
+    # in both looks up his colour suddenly goes white). So every drawing, in the frame's
+    # colours and light, is held to the frame kind by kind: the colour of its hair, of its
+    # skin, of its cloth and of its dark blue (_tone) is the cutout's own (read where the
+    # first drawing, which is the cutout's pose, has that kind).
+    lab = to_oklab(seen).astype(np.float32)
+    tones = {
+        k: _tone(lab[m_ & m], k == "skin") for k, m_ in kinds(first).items()
+        if (m_ & m).sum() > 300 * big * big
+    }  # fmt: skip
+    items = []
+    for name, laid in copies:
+        laid = laid.copy()
+        of = kinds(laid)
+        laid[..., :3] = np.clip(framed(laid[..., :3]) * light, 0, 1)
+        lab = to_oklab(laid[..., :3]).astype(np.float32)
+        for k, tone in tones.items():
+            if of[k].sum() <= 300 * big * big:
+                continue
+            its = _tone(lab[of[k]], k == "skin")
+            on = cv2.GaussianBlur(of[k].astype(np.float32), (0, 0), 1.0 * big)
+            lab[..., 0] *= 1.0 + (float(np.clip(tone[0] / its[0], 0.75, 1.33)) - 1.0) * on
+            lab[..., 1:] += (tone[1:] - its[1:]) * on[..., None]
+        laid[..., :3] = np.clip(from_oklab(lab), 0, 1)
+        out = unit_big * (1.0 - soft) + laid * soft
+        items.append(({"ax": -x0 * big, "ay": -y0 * big, "src": name}, out))
     return atlas(key, e, items, e.get("stand") or float(H))
 
 
