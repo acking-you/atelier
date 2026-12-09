@@ -21,6 +21,18 @@ bo/_cache/
 bx/art/raw/
 # shots conformed to frames (bx/flow.py pick): made from the takes, about 2 GB
 bx/art/clips/
+# pictures of 《不重逢》 that the finished film does not read (studies, takes and drawings not
+# used, the pieces sheets were cut from), about 1.1 GB: on the maker's disk only (AGENTS.md)
+bx/art/_spare/
+
+# pictures of the versions of 《好想爱这个世界啊》 that were not chosen (version 3's generated
+# pictures, the anime cut's frames and references), about 270 MB: on the maker's disk only
+hx/art/**/*.png
+gx/**/*.jpg
+
+# stills of the film the owner gave as a style model for bc/ versions 3 and 4: another maker's
+# work; meta.json beside them says where it is from
+reference/style-getting-there/frames/
 
 # the frame interpolator bx/flow.py uses for held drawings (fetched, see bx/README.md)
 bx/_tools/

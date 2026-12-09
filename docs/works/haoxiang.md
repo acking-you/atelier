@@ -22,8 +22,8 @@ hand-drawn chalk texture ([AGENTS.md › Choosing a toolchain](../../AGENTS.md#c
 | Version | Where | Look | Outcome |
 | --- | --- | --- | --- |
 | 1-2 | `hx/_attic/kit_procedural`, `scenes_procedural` | code-drawn, semi-realistic paper-cut figures | rejected: looked wrong and dull |
-| anime cut | `gx/` | 53 generated video shots cut to the clock (`gx/plan.py`, `gx/assemble.py`); clips not kept | rejected: no coherence or logic between shots |
-| 3 | `hx/art/`, `hx/_attic/v3_pictures` | generated painted pictures composited with code-drawn weather | rejected: no continuity of animation |
+| anime cut | `gx/` | 53 generated video shots cut to the clock (`gx/plan.py`, `gx/assemble.py`); clips not kept, key frames and references on the maker's disk only (out of git since 2026-12-10) | rejected: no coherence or logic between shots |
+| 3 | `hx/art/`, `hx/_attic/v3_pictures` | generated painted pictures composited with code-drawn weather; the pictures are on the maker's disk only (out of git since 2026-12-10) | rejected: no continuity of animation |
 | **4** | `hx/` | chalk and crayon on dark paper, stick figures on a pose rig, one continuous drawing | **delivered 2026-11-17** |
 
 Version 4's soft spots are listed at the end of [hx/DESIGN.md](../../hx/DESIGN.md).

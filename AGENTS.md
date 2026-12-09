@@ -20,10 +20,12 @@ hx/                       《好想爱这个世界啊》 film, version 4: code-d
   chalk/                  the drawing kit (figures, gloom, weather, sets, colour world); doc/ per part
   scenes/                 eleven scene modules s01 ... s11, one time span each
   data/timeline.json      the recording's measured clock: sections, line stamps, beats, attacks
-  art/                    version 3 pictures (generated, painted pixel art); kept as reference
+  art/                    version 3's generation logs; its pictures (generated, painted pixel art) are
+                          on the maker's disk only (ignored)
   _attic/                 earlier versions' code; archived, does not run in place
 gx/                       《好想爱这个世界啊》 anime cut: generated shots assembled on the same clock
-  frames/ refs/ logs/     key frames, character and place references, generation logs (clips not kept)
+  frames/ refs/ logs/     generation logs; the key frames and the character and place references are on
+                          the maker's disk only (ignored), the clips were never kept
 bc/                       《不重逢》 film, version 5: an ink handscroll in one take, drawn in Python
   ink/                    the brush kit (strokes and washes, paper and hours, land, town, water, figures, gait, scroll)
   film/                   the journey's clock, the scenery along the scroll, the people, the inscriptions
@@ -56,6 +58,8 @@ bx/                       《不重逢》 versions 6 and 7 (rejected): Motion Ca
                           art/spec/*.json; strips.py, tiles.py, pose.py: joins, cut-outs, changed copies of a
                           cut-out, our pose guides);
                           art/depth and art/kinds: a depth map and a map of what is where, per study;
+                          in git: only the pictures version 12 reads when it renders and the cast's
+                          sheets (art/ref); every other one is on the maker's disk in art/_spare/ (ignored);
                           matte.py, who.py: the people of a picture (ISNet), and who is who (SAM 2.1),
                           each run in an environment of its own; who.py --holes checks cutouts
   flow.py                 takes from Google Flow's video model (version 7; retired with it)
@@ -115,7 +119,8 @@ Contracts: changing one needs the owner's explicit decision, never a side effect
 - **The picture is made by code** in the work's toolchain: stylised figures
   acting on a real rig, with continuity first. For 《好想爱这个世界啊》, generated
   video and generated pictures composited by code were both tried (`gx/`,
-  `hx/art/`) and rejected by the owner; they stay as reference. For 《不重逢》
+  `hx/art/`) and rejected by the owner; their pictures stay on the maker's
+  disk as reference, out of git. For 《不重逢》
   both were tried again on 2026-12-02 (`bx/`: codex drawings pasted on plates read as a slide
   show; a video model between key frames gave crude picture and motion) and the owner settled it:
   **the final picture is drawn by our own program** (`bo/`), in an impressionist manner, and a
@@ -194,14 +199,33 @@ present). Report what was looked at or measured, and what was not.
 
 ## Assets and storage
 
-- In git: source, docs, measured data, reference recordings and LRC files,
-  reference pictures and small review images used by the docs.
+- In git: source, docs, measured data, reference recordings and LRC files, the
+  pictures a work's current cut reads when it renders, the few design references
+  a later version would start from (a cast's sheets), and small review images
+  used by the docs.
 - Not in git: videos and other renders (`output/`, any `*.mp4`), review
-  stills, scratch, virtual environments. Keep single files under 50 MB. Two
-  exceptions, by the owner's decision of 2026-12-09: `bx/art/sprites/fb_act.png`
-  (73 MB) and `bx/art/sprites/fd_act.png` (50.5 MB), cut-out sheets of 《不重逢》 that
-  cannot be made again from what is in git (their pictures are in `bx/art/raw/`,
-  which is ignored).
+  stills, scratch, virtual environments, and every picture the finished cut
+  does not read: studies, takes and drawings that were not used, the pieces a
+  sheet was cut from, third-party stills. Keep single files under 50 MB. One
+  exception, by the owner's decision of 2026-12-09: `bx/art/sprites/fb_act.png`
+  (73 MB), a cut-out sheet of 《不重逢》 that cannot be made again from what is in
+  git (its pictures are in `bx/art/raw/`, which is ignored).
+- **A finished work is pushed lean** (the owner, 2026-12-10: the final work
+  keeps as few assets as it can, and only then does it go to the remote).
+  Before a work's commits are pushed:
+  1. Find what the cut reads by rendering the whole of it from an empty cache
+     with every file it opens logged (`sys.addaudithook`, and a wrapper round
+     native loaders such as `cv2.imread`); never guess from names.
+  2. Move every other picture out of the tracked folders into an ignored
+     `_spare/` beside them (for 《不重逢》: `bx/art/_spare/`), or ignore it where
+     it lies when a whole folder leaves (`hx/art/*.png`, `gx/**/*.jpg`), and
+     take it out of the commits that are not pushed yet, so that the remote
+     never receives it.
+  3. Render the slimmed tree from an empty cache in a clean folder and compare
+     it with the approved film frame by frame.
+  4. Then push. History that is already on the remote is rewritten only at the
+     owner's word (it needs a forced push; done once, on 2026-12-10, for the
+     pictures of `hx/art/` and `gx/`).
 - Delivered renders are archived in the owner's Google Drive under
   `atelier/<work>/` (for example `atelier/haoxiang/`), through the rclone
   remote `gdrive:` (scope `drive.file`: it sees only what rclone created).

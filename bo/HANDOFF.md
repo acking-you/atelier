@@ -22,9 +22,8 @@ what is open and where things stand.
 - **Approved by the owner on 2026-12-10**, of `...-check-1210b.mp4`, after four rounds of
   review: "perfect now". With that word the owner asked for the tree to be committed and for
   the command of their own render (below).
-- The tree: committed on `main` and pushed on 2026-12-10 (`82e4682`: everything up to the
-  first round of 2026-12-09; `6854058`: the three rounds after it; then the note of the
-  owner's render).
+- The tree: committed on `main` and pushed on 2026-12-10, lean: git holds only the pictures
+  the film reads when it renders and the cast's sheets (The push, below).
 
 ## Done on 2026-12-09
 
@@ -119,9 +118,32 @@ check renders beside it in `output/`). Its md5 is `6e916deb7708aaa66a8fdb9baaddf
 
 ### 2. The push
 
-Done on 2026-12-10, when the owner asked for everything to be committed and pushed: `main`
-is on the remote, the two sprite sheets over the 50 MB rule with it as named exceptions
-(`AGENTS.md` › Assets and storage).
+Done on 2026-12-10, lean, as the owner asked ("the final work keeps as few assets as it can,
+and only then is it pushed"; the rule is in `AGENTS.md` › Assets and storage):
+
+- What the film reads was found by rendering it whole from an empty cache with every file it
+  opens logged: 437 of the 2,682 files in the picture folders of `bx/art/` (379 MB of 1,514 MB).
+  The cast's sheets in `bx/art/ref/` stay with them as the design a later version would start
+  from (15 files, 21 MB).
+- Everything else left git, in every commit, so the remote never received it: 2,231 files of `bx/art/` (1,115 MB: studies, takes and
+  drawings that were not used, the pieces the sheets were cut from, `fd_act.png` of the first
+  field) and the 65 stills of the style model in `reference/style-getting-there/frames/`
+  (13 MB, another maker's work). They are on the maker's disk: `bx/art/_spare/`, laid out as
+  `bx/art/` is, and the stills where they were (both ignored). To make a sheet again with
+  `python -m bx.art`, move its pieces back from `_spare/` first.
+- The slimmed tree was rendered whole from an empty cache in a clean folder (19 minutes) and
+  compared with the render of the full tree: the two files are the same byte for byte (10,125
+  frames, placeholder lines). For the other film a sheet of 24 frames over 0 to 258 s, rendered
+  from a clean export that holds no picture at all, is the same file as from the full tree.
+- One file over the 50 MB rule is left as a named exception: `bx/art/sprites/fb_act.png`.
+- At the owner's word of the same day ("take them out and force the push") the pictures of the
+  other film's versions that were not chosen left git too, from every commit: `hx/art/`
+  (122 PNG, 217 MB) and `gx/` (174 JPG, 54 MB). They lie where they were, ignored. Neither
+  film reads them. All nine commits of `main` were made again (authors, dates and messages as
+  they were) and `main` was pushed with force; the history weighs 450 MB instead of 1,850 MB.
+- The history as it was is kept in this machine's repository under `refs/backup/pre-lean`
+  until the owner drops it (`git update-ref -d refs/backup/pre-lean`, then
+  `git reflog expire --expire=now --all && git gc --prune=now`).
 
 ### Decisions of mine in the approved film that were never spoken of
 

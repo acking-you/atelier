@@ -35,7 +35,7 @@ segment is approved. The owner's render exists since 2026-12-10
 | `reference/buchongfeng/buchongfeng.lrc` | time-stamped lyrics of the same recording (61 lines: 14 credits, 37 sung) |
 | `reference/buchongfeng/meta.json` | source metadata; the film reads the title and the artist's name from it |
 | `bc/data/timeline.json` | the measured clock: sections, cues, beats, bars, onsets, curves (`python -m bc.analyze` rebuilds it) |
-| `reference/style-getting-there/` | the storybook game film the owner gave as a style model for versions 3 and 4; not used by version 5 |
+| `reference/style-getting-there/` | the storybook game film the owner gave as a style model for versions 3 and 4; not used by version 5. Only `meta.json` (where it is from) is in git; its stills stay on the maker's disk |
 
 ## The owner's brief
 

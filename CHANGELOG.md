@@ -5,6 +5,15 @@ here; each work's page says which version was delivered when.
 
 ## Unreleased
 
+- **Lean before the push** (2026-12-10, the owner's rule, `AGENTS.md` › Assets and storage): a
+  finished work keeps in git only the pictures its cut reads when it renders (found by logging
+  a render from an empty cache) and the cast's sheets. For 《不重逢》 2,296 pictures (1,128 MB)
+  left git, and at the owner's word the pictures of the versions of 《好想爱这个世界啊》 that were
+  not chosen with them (`hx/art/`, `gx/`: 296 pictures, 270 MB), from every commit: the tree
+  went from 1,844 MB to 446 MB and the whole history from 1,850 MB to 450 MB (`main` pushed
+  with force). Render caches shared by several processes are written aside and moved into place
+  (`bo/dabs.py`, `bo/lastyear.py`, `bo/school.py`): a render from an empty cache read one half
+  written.
 - **《不重逢》, version 12** (`bo/`, [work page](docs/works/buchongfeng.md), [design](bo/DESIGN.md)):
   the album a person opens, made and approved segment by segment (2026-12-04 to 2026-12-08),
   then put together and gone over as a whole. Pass of 2026-12-09: the album's cover is the
