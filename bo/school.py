@@ -6,6 +6,7 @@ the first morning, the classroom, the dormitory nights, the morning reading, run
 from __future__ import annotations
 
 import math
+import os
 from functools import cache
 
 import cv2
@@ -127,7 +128,9 @@ def _gate_hero() -> skia.Image:
         cut = np.zeros(d.shape, bool)
         cut[box] = got
         CACHE.mkdir(exist_ok=True)
-        np.savez_compressed(keep, cut=cut)
+        tmp = keep.with_suffix(f".{os.getpid()}.part.npz")  # (moved into place when whole)
+        np.savez_compressed(tmp, cut=cut)
+        tmp.replace(keep)
     a = cv2.GaussianBlur(cv2.resize(cut.astype(np.float32), (w, h)), (0, 0), 1.6)
     rgba = np.dstack([canvas, (np.clip(a * 1.3 - 0.15, 0, 1) * 255).astype(np.uint8)])
     return skia.Image.frombytes(

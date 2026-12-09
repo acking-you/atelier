@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 from functools import cache
 from pathlib import Path
 
@@ -225,10 +226,14 @@ class Strip:
                     arrs[d].append(_finished(self._paint(box, lattice[: d + 1], noise, d), fine))
             CACHE.mkdir(exist_ok=True)
             for old in CACHE.glob(f"strip_{tag}.*.npz"):
-                old.unlink()
-            np.savez_compressed(
-                keep, **{f"{d}_{i}": a for d in arrs for i, a in enumerate(arrs[d])}
-            )
+                if old != keep and ".part." not in old.name:
+                    old.unlink(missing_ok=True)
+            # written aside and then moved into place: a strip several shots use is painted by
+            # several processes at once from an empty cache, and one of them read the file
+            # while another was still writing it (zipfile.BadZipFile)
+            tmp = keep.with_suffix(f".{os.getpid()}.part.npz")
+            np.savez_compressed(tmp, **{f"{d}_{i}": a for d in arrs for i, a in enumerate(arrs[d])})
+            tmp.replace(keep)
         self.poses = {
             d: [
                 skia.Image.frombytes(
