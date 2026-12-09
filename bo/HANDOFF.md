@@ -22,8 +22,9 @@ what is open and where things stand.
 - **Approved by the owner on 2026-12-10**, of `...-check-1210b.mp4`, after four rounds of
   review: "perfect now". With that word the owner asked for the tree to be committed and for
   the command of their own render (below).
-- The tree: two local commits on `main`: `82e4682` (everything up to the first round of
-  2026-12-09) and the one that carries this page (the three rounds after it). **Not pushed.**
+- The tree: committed on `main` and pushed on 2026-12-10 (`82e4682`: everything up to the
+  first round of 2026-12-09; `6854058`: the three rounds after it; then the note of the
+  owner's render).
 
 ## Done on 2026-12-09
 
@@ -94,17 +95,33 @@ handed over on 2026-12-10:
 .venv/bin/python -m bo.render --out output/buchongfeng-mv-v12.mp4 --audio --lyrics reference/buchongfeng/buchongfeng.lrc --workers 8
 ```
 
-Then: `bo.check`, `bo.check --sync` and `bo.check --approved` on that file, look at the lyric
-lines' legibility (never looked at with the real lines), upload and verify (`AGENTS.md` ›
-Assets and storage), record the link in `docs/works/buchongfeng.md`.
-`output/buchongfeng-mv.mp4` is version 1's render: do not write over it.
+The owner ran it on 2026-12-10: `output/buchongfeng-mv-v12.mp4`. Checked the same day: 10125
+frames, 5:37.50, 1920x1080, sound from zero; `bo.check` 55 jumps, all meant, no still stretch
+of 2 s; sound lag 0.00 ms at 20, 150 and 300 s; `bo.check --approved`: the same fifteen
+stretches as the approved render; its picture band against the approved render's, frame by
+frame: 61.6 dB on average, never under 38 dB (the towers' many small windows, 241 to 243 s:
+the encoder's, 1.4 levels a px). The lyric lines, measured on the file without a picture
+or a word of them being kept: all 37 lines are there, each in rows 974 to 1012 of the lower
+bar (the picture ends at 950), 38 to 39 px tall, 16.7:1 or better against the bar, the
+widest 891 px, none nearer than 513 px to a side. Not done: nobody but the owner has read
+the lines, loudness was not measured (the recording is muxed as it is).
+
+Still to do: upload and verify (`AGENTS.md` › Assets and storage), record the link in
+`docs/works/buchongfeng.md`. The owner asked for it on 2026-12-10 and it did not get done:
+this machine had no rclone (now installed with Homebrew, 1.76.0) and no `gdrive:` remote;
+the remote's entry is made (`rclone config create gdrive drive scope=drive.file`), but its
+sign-in in the browser was stopped by Google's limit on sign-ins, so it has no token yet.
+The owner set it aside. To go on: the owner runs that command again and signs in; then
+`rclone lsf gdrive:atelier/` (with `drive.file` a new sign-in may not see the folder an
+earlier one made), and only `buchongfeng-mv-v12.mp4` is copied, checked and linked (not the
+check renders beside it in `output/`). Its md5 is `6e916deb7708aaa66a8fdb9baaddfdff`,
+517,783,825 bytes. `output/buchongfeng-mv.mp4` is version 1's render: do not write over it.
 
 ### 2. The push
 
-Decided by the owner on 2026-12-09: everything is committed on `main`, the two sprite sheets
-over the 50 MB rule (`bx/art/sprites/fb_act.png`, `fd_act.png`) with it as named exceptions
-(`AGENTS.md` › Assets and storage), locally. Push only when the owner says so (about 1.5 GB;
-GitHub will warn about the two files and accept them).
+Done on 2026-12-10, when the owner asked for everything to be committed and pushed: `main`
+is on the remote, the two sprite sheets over the 50 MB rule with it as named exceptions
+(`AGENTS.md` › Assets and storage).
 
 ### Decisions of mine in the approved film that were never spoken of
 
